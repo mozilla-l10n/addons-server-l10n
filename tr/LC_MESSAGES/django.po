@@ -6129,7 +6129,7 @@ msgstr "Takip kodlarına, kimlik avı dolandırıcılıklarına ve diğer kötü
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1152
 msgid "Track the time you spend on specific websites and services."
-msgstr ""
+msgstr "Belirli web siteleri ve hizmetlerde ne kadar zaman geçirdiğinizi takip edin."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
