@@ -428,7 +428,7 @@ msgstr "Bu kısa ad kullanılamaz. Lütfen başka bir kısa ad seçin."
 
 #: src/olympia/addons/serializers.py:1357
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Temalarda simge desteği yoktur."
 
 #: src/olympia/addons/serializers.py:1987
 msgid "There is no rollback available in this channel."
@@ -3785,6 +3785,16 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Merhaba,\n"
+"\n"
+"Firefox için geliştirme yaptığınız için teşekkür ederiz! %(domain)s için yeni geliştirici API anahtarları talep ettiğinizden bu mesajı alıyorsunuz. Anahtarların kurulumunu tamamlamak için aşağıdaki bağlantıya tıklamanız yeterlidir:\n"
+"\n"
+"%(api_key_confirmation_link)s\n"
+"\n"
+"Bu anahtarları siz talep etmediyseniz bu e-postayı güvenle yok sayabilirsiniz. Bu durumda hiçbir anahtar oluşturulmayacaktır.\n"
+"\n"
+"\n"
+"Mozilla Eklentiler Ekibi"
 
 #: src/olympia/devhub/templates/devhub/emails/new-key-email.ltxt:14
 #, python-format
@@ -3804,6 +3814,20 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Merhaba,\n"
+"\n"
+"Hesabınıza az önce yeni bir API anahtarı eklendi:\n"
+"\n"
+"%(key)s\n"
+"\n"
+"Bu işlemi siz yaptıysanız başka bir işlem yapmanız gerekmez.\n"
+"Bu anahtarın yanlışlıkla oluşturulduğunu düşünüyorsanız buradan anahtarı kaldırıp erişimi devre dışı bırakabilirsiniz:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Firefox için geliştirme yaptığınız için teşekkür ederiz.\n"
+"\n"
+"Mozilla Eklentiler Ekibi"
 
 #: src/olympia/devhub/templates/devhub/emails/revoked-key-email.ltxt:14
 #, python-format
@@ -3823,6 +3847,20 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Merhaba,\n"
+"\n"
+"Aşağıdaki API anahtarı hesabınızdan kaldırıldı ve artık kullanılamaz:\n"
+"\n"
+"%(key)s\n"
+"\n"
+"Bu işlem beklediğiniz bir durumsa herhangi bir şey yapmanız gerekmez. \n"
+"Bu anahtarın yanlışlıkla kaldırıldığını düşünüyorsanız buradan yeni bir anahtar oluşturabilirsiniz:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Herhangi bir terslik olduğunu düşünüyorsanız size yardımcı olmaya hazırız.\n"
+"\n"
+"Mozilla Eklentileri Ekibi"
 
 #: src/olympia/devhub/templates/devhub/emails/submission_api_key_revocation.txt:9
 #, python-format
@@ -3868,6 +3906,16 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Merhaba,\n"
+"\n"
+"Firefox için geliştirme yaptığınız için teşekkürler! E-posta adresinizi doğrulama talebinde bulunduğunuz için bu iletiyi alıyorsunuz. İşlemi tamamlamak için aşağıdaki bağlantıya tıklamanız yeterli:\n"
+"\n"
+"%(confirmation_link)s\n"
+"\n"
+"Bu talepte bulunmadıysanız bu e-postayı güvenle yok sayabilirsiniz.\n"
+"\n"
+"\n"
+"Mozilla Eklentiler Ekibi"
 
 #: src/olympia/devhub/templates/devhub/includes/addon_details.html:6 src/olympia/devhub/templates/devhub/new-landing/components/my-addons.html:4
 msgid "Invisible"
@@ -6154,7 +6202,7 @@ msgstr "Uzantı Başlangıç Paketi"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: Profile Manager Pro"
-msgstr ""
+msgstr "Geliştirici Vitrini: Profile Manager Pro"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6164,7 +6212,7 @@ msgstr "Editörün seçtiklerini görün"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1171
 msgid "Read more"
-msgstr ""
+msgstr "Devamını oku"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1174
@@ -7344,6 +7392,15 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Merhaba,\n"
+"\n"
+"Bu mesaj, %(site_url)s sitesindeki %(name)s kullanıcı hesabınızın silindiğini bildirmek amacıyla gönderilmiştir. Mozilla hesabınızı kısa süre önce sildiyseniz bu işlem kapsamında kullanıcı hesabınız da otomatik olarak silinmiş olabilir.\n"
+"\n"
+"Firefox eklenti topluluğunun bir parçası olduğunuz için teşekkür ederiz. Hesabınızın yanlışlıkla silindiğini düşünüyorsanız veya herhangi bir sorunuz varsa lütfen bizimle iletişime geçin.\n"
+"\n"
+"Saygılarımızla,\n"
+"\n"
+"Mozilla Eklenti Ekibi"
 
 #: src/olympia/versions/models.py:1163
 #, python-format
