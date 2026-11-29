@@ -128,7 +128,7 @@ msgstr "Tu complemento fue validado sin errores ni advertencias."
 
 #: static/js/common/upload-addon.js:665
 msgid "Include detailed version notes (this can be done in the next step)."
-msgstr "Incluye notas detalladas de la versión (esto puede hacerse en el siguiente paso)."
+msgstr "Incluye notas detalladas de la versión (puedes hacerlo en el siguiente paso)."
 
 #: static/js/common/upload-addon.js:668
 msgid "If your add-on requires an account to a website in order to be fully tested, include a test username and password in the Notes to Reviewer (this can be done in the next step)."
