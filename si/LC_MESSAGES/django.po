@@ -5544,7 +5544,7 @@ msgstr ""
 #. editorial content for the discovery pane.
 #: src/olympia/discovery/strings.jinja2:608
 msgid "Mask your email address. Firefox Relay protects your identity & prevents junk mail."
-msgstr ""
+msgstr "ඔබගේ වි-තැපැල් ලිපිනය වසන් කරන්න. ෆයර්ෆොක්ස් රිලේ ඔබගේ අනන්‍යතාවය රකින අතර අයාචිත තැපැල් වළක්වයි."
 
 #. editorial content for the discovery pane.
 #: src/olympia/discovery/strings.jinja2:612
