@@ -5486,7 +5486,7 @@ msgstr "Lee con más claridad y facilidad. Elimina el desorden alrededor del tex
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:497 src/olympia/discovery/strings.jinja2:765
 msgid "Block ads and get enhanced protection against malware and ad tracking."
-msgstr "Bloquea los anuncios y obtén una protección mejorada contra el malware y el seguimiento de anuncios."
+msgstr "Bloquea anuncios y obtén una protección mejorada contra el malware y el rastreo publicitario."
 
 #. editorial content for the discovery pane.
 #. editorial content for the primary hero shelves.

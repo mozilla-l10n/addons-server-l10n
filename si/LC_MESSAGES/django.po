@@ -5794,7 +5794,7 @@ msgstr ""
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1020
 msgid "Mask your email to protect your identity & prevent junk mail. New updates make Firefox Relay even easier to use."
-msgstr ""
+msgstr "අයාචිත තැපැල් වැළැක්වීමට වි-තැපෑල වසන් කරන්න සහ ඔබගේ අනන්‍යතාවය රැකගන්න. නව යාවත්කාල ෆයර්ෆොක්ස් රිලේ භාවිතය පහසු කරයි."
 
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1023
