@@ -1520,7 +1520,7 @@ msgstr "Wobdźělće so na našim krótkim naprašowanju"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Čehodla sće so wróćił?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
