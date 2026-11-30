@@ -1501,11 +1501,11 @@ msgstr "Izpolnite kratko anketo"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Zakaj ste preklopili nazaj?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Sporočite nam, da se lahko izboljšamo"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"

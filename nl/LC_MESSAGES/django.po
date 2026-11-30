@@ -1507,11 +1507,11 @@ msgstr "Vul onze snelle enquête in"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Waarom bent u teruggeschakeld?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Laat het ons weten, zodat we kunnen verbeteren"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"

@@ -1503,11 +1503,11 @@ msgstr "Participe de nossa rápida pesquisa de opinião"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Por que você mudou de endereço?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Nos informe para podermos melhorar"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
