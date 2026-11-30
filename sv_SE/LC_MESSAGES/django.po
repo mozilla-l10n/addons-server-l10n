@@ -1517,11 +1517,11 @@ msgstr "Gör vår snabba undersökning"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Vad fick dig att byta tillbaka?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Hör av dig så att vi kan förbättra oss"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
