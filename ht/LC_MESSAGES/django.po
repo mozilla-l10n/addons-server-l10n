@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-26 14:01+0000\n"
+"POT-Creation-Date: 2026-11-30 14:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -540,7 +540,7 @@ msgstr ""
 msgid "CIDR"
 msgstr ""
 
-#: src/olympia/amo/middleware.py:261 src/olympia/devhub/templates/devhub/index.html:56 src/olympia/templates/base.html:64
+#: src/olympia/amo/middleware.py:261 src/olympia/devhub/templates/devhub/index.html:65 src/olympia/templates/base.html:64
 msgid "Some features are temporarily disabled while we perform website maintenance. We'll be back to full capacity shortly."
 msgstr ""
 
@@ -1455,6 +1455,22 @@ msgstr ""
 
 #: src/olympia/constants/base.py:161
 msgid "Deprecated Site Permissions"
+msgstr ""
+
+#: src/olympia/constants/base.py:442
+msgid "Help us make things better!"
+msgstr ""
+
+#: src/olympia/constants/base.py:443
+msgid "Take our quick survey"
+msgstr ""
+
+#: src/olympia/constants/base.py:447
+msgid "Why did you switch back?"
+msgstr ""
+
+#: src/olympia/constants/base.py:448
+msgid "Let us know so we can improve"
 msgstr ""
 
 #: src/olympia/constants/blocklist.py:30
@@ -2376,16 +2392,8 @@ msgstr ""
 msgid "Firefox Add-on Distribution Agreement"
 msgstr ""
 
-#: src/olympia/devhub/templates/devhub/base.html:43
-msgid "Help us make things better!"
-msgstr ""
-
-#: src/olympia/devhub/templates/devhub/base.html:44
-msgid "Take our quick survey"
-msgstr ""
-
 #. {0} is an application, like Firefox.
-#: src/olympia/devhub/templates/devhub/index.html:21 src/olympia/templates/base.html:17
+#: src/olympia/devhub/templates/devhub/index.html:22 src/olympia/templates/base.html:17
 #, python-brace-format
 msgid "{0} Add-ons"
 msgstr ""
@@ -7057,29 +7065,29 @@ msgstr ""
 msgid "Firefox user {id}"
 msgstr ""
 
-#: src/olympia/users/models.py:931
+#: src/olympia/users/models.py:938
 msgid "Multiple submissions violating our policies have been sent from your location. The IP address has been blocked."
 msgstr ""
 
-#: src/olympia/users/models.py:1165
+#: src/olympia/users/models.py:1172
 msgid "The email address used for your account is not allowed for submissions."
 msgstr ""
 
-#: src/olympia/users/models.py:1352
+#: src/olympia/users/models.py:1359
 msgid "The software or device you are using is not allowed for submissions."
 msgstr ""
 
-#: src/olympia/users/models.py:1416
+#: src/olympia/users/models.py:1423
 msgid "You have reached the submission limit for this type of content, please try again later."
 msgstr ""
 
-#: src/olympia/users/models.py:1569
+#: src/olympia/users/models.py:1576
 msgid ""
 "Before starting, please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules. The Firefox Add-on Distribution Agreement also links to our Privacy "
 "Notice which explains how we handle your information."
 msgstr ""
 
-#: src/olympia/users/models.py:1583
+#: src/olympia/users/models.py:1590
 #, python-brace-format
 msgid "Please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules by visiting {url}"
 msgstr ""
