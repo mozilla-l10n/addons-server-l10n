@@ -1524,7 +1524,7 @@ msgstr "Čehodla sće so wróćił?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Zdźělće nam swoje měnjenje, zo bychmy so polěpšować móhli"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
