@@ -1514,11 +1514,11 @@ msgstr "Take our quick survey"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Why did you switch back?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Let us know so we can improve"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
