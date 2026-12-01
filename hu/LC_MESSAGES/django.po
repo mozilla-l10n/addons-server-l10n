@@ -1519,7 +1519,7 @@ msgstr "Miért váltott vissza?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Ossza meg velünk, hogy javíthassunk rajta"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
