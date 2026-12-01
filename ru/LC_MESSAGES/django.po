@@ -1516,11 +1516,11 @@ msgstr "Пройдите наш быстрый опрос"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Почему вы переключились обратно?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Сообщите нам, чтобы мы могли улучшить"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
