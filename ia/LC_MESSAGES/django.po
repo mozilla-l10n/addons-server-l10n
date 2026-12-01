@@ -1519,11 +1519,11 @@ msgstr "Responde a un breve questionario"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Perque habeva tu retornate al version anterior?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Face nos saper assi nos pote meliorar"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
