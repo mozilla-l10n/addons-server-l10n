@@ -1508,11 +1508,11 @@ msgstr "Folje ús flugge enkête yn"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Wêrom binne jo wer werom gean?"
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Lit it ús witte, sadat wy ús ferbetterje kinne"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
