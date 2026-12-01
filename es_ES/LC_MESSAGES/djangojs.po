@@ -15,15 +15,15 @@ msgstr ""
 
 #: static/js/common/upload-addon.js:54 static/js/common/upload-image.js:136
 msgid "There was a problem contacting the server."
-msgstr "Hubo un problema al contactar con el servidor."
+msgstr "Se produjo un problema al conectarse con el servidor."
 
 #: static/js/common/upload-addon.js:78
 msgid "Select a file..."
-msgstr "Seleccionar un archivo..."
+msgstr "Seleccione un archivo..."
 
 #: static/js/common/upload-addon.js:82
 msgid "Your add-on should end with .zip, .xpi or .crx"
-msgstr "Tu complemento debería terminar con .zip, .xpi o .crx"
+msgstr "El complemento debe tener la extensión .zip, .xpi o .crx al final"
 
 #. L10n: {0} is the percent of the file that has been uploaded.
 #: static/js/common/upload-addon.js:118
