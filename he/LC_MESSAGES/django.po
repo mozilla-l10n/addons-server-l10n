@@ -1472,11 +1472,11 @@ msgstr "הרשאות אתר שהוצאו משימוש"
 
 #: src/olympia/constants/base.py:442
 msgid "Help us make things better!"
-msgstr ""
+msgstr "עזרו לנו להשתפר!"
 
 #: src/olympia/constants/base.py:443
 msgid "Take our quick survey"
-msgstr ""
+msgstr "השתתפות בסקר קצר"
 
 #: src/olympia/constants/base.py:447
 msgid "Why did you switch back?"
@@ -1484,7 +1484,7 @@ msgstr ""
 
 #: src/olympia/constants/base.py:448
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "נשמח לשמוע כדי שנוכל להשתפר"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
