@@ -6386,7 +6386,7 @@ msgstr "[狀態：%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "您的附加元件已使用此附加元件 ID。"
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
