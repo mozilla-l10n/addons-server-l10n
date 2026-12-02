@@ -556,11 +556,11 @@ msgstr "Integre positive"
 
 #: src/olympia/amo/fields.py:80
 msgid "Incorrect, please try again."
-msgstr "Error, per favor reproba."
+msgstr "Error, retenta."
 
 #: src/olympia/amo/fields.py:81
 msgid "Error verifying input, please try again."
-msgstr "Error verificante le entrata, per favor prova ancora."
+msgstr "Error verificante le entrata, retenta."
 
 #: src/olympia/amo/fields.py:90 src/olympia/amo/fields.py:97
 msgid "Enter a valid IP4 or IP6 network."
@@ -689,7 +689,7 @@ msgstr "Iste function es temporarimente disactivate pro mantenentia del sito web
 
 #: src/olympia/amo/templates/amo/read-only.html:14
 msgid "Some features on this page are temporarily disabled while we perform website maintenance. Please try again a little later."
-msgstr "Alcun functiones sur iste pagina es temporarimente disactivate pro mantenentia del sito web. Per favor reveni un poco plus tarde."
+msgstr "Alcun functiones sur iste pagina es temporarimente disactivate pro mantenentia del sito web. Retenta un poco plus tarde."
 
 #: src/olympia/amo/templates/amo/submissions_disabled.html:3
 msgid "Add-on uploads temporarily disabled"
@@ -811,7 +811,7 @@ msgstr "Confirmation pro le claves API de disveloppator"
 
 #: src/olympia/api/throttling.py:113
 msgid "You have submitted this form too many times recently. Please try again after some time."
-msgstr "Tu ha inviate iste formulario troppe vices recentemente. Reproba post alcun tempore."
+msgstr "Tu ha inviate iste formulario troppe vices recentemente. Retenta post alcun tempore."
 
 #: src/olympia/bandwagon/serializers.py:75
 msgid "This custom URL is already in use by another one of your collections."
@@ -1994,7 +1994,7 @@ msgstr "Il necesse al minus un application compatibile."
 
 #: src/olympia/devhub/forms.py:1092 src/olympia/devhub/forms.py:1150
 msgid "There was an error with your upload. Please try again."
-msgstr "Ha occurrite un error con tu incargamento. Per favor tenta lo de novo."
+msgstr "Ha occurrite un error con tu incargamento. Retenta."
 
 #: src/olympia/devhub/forms.py:1097
 msgid "Override failed validation"
