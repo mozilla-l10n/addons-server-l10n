@@ -2006,7 +2006,7 @@ msgstr "Il es necesse al minus eliger un application compatibile."
 
 #: src/olympia/devhub/forms.py:1112
 msgid "You have submitted too many uploads recently. Please try again after some time."
-msgstr "Tu ha incargate troppo de files recentemente. Reproba post alcun tempore."
+msgstr "Tu ha inviate troppo de files recentemente. Retenta post alcun tempore."
 
 #: src/olympia/devhub/forms.py:1161 src/olympia/signing/views.py:156
 #, python-brace-format
@@ -6490,7 +6490,7 @@ msgstr "[stato:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Iste ID de additivo es jam usate per tu additivo."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
