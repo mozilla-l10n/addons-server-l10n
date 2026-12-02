@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  addons\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-30 14:50+0000\n"
+"POT-Creation-Date: 2026-12-02 11:04+0000\n"
 "PO-Revision-Date: 2009-02-26 15:08-0800\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -6522,8 +6522,8 @@ msgstr "Extension Starter Pack"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
-msgid "Developer Spotlight: Profile Manager Pro"
-msgstr "Developer Spotlight: Profile Manager Pro"
+msgid "Developer Spotlight: WebBrain"
+msgstr "Developer Spotlight: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
