@@ -6252,7 +6252,7 @@ msgstr "Erweiterungen-Starterpaket"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Entwickler-Highlight: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6512,7 +6512,7 @@ msgstr "[Status: %s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Ihr Add-on verwendet diese Add-on-ID bereits."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
