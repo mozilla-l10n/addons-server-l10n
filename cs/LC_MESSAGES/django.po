@@ -6211,7 +6211,7 @@ msgstr "Základní sada rozšíření"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Vývojář Spotlight: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
