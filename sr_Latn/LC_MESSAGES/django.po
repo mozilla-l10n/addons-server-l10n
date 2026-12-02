@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: addons-server 1.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-02 11:04+0000\n"
+"POT-Creation-Date: 2026-12-02 13:11+0000\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -343,7 +343,7 @@ msgstr "Prekoračen je najveći broj kategorija po programu ({MAX_CATEGORIES})"
 msgid "The \"other\" category cannot be combined with another category"
 msgstr "Kategorija „drugo” ne može biti kombinovana sa drugom kategorijom"
 
-#: src/olympia/addons/fields.py:76 src/olympia/addons/serializers.py:1348
+#: src/olympia/addons/fields.py:76 src/olympia/addons/serializers.py:1336
 msgid "Invalid category name."
 msgstr "Neispravan naziv kategorije."
 
@@ -371,7 +371,7 @@ msgid "Unsupported file type, please upload an archive file ({extensions})."
 msgstr "Nepodržana vrsta datoteke, otpremite arhivnu datoteku ({extensions})."
 
 #: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809
-#: src/olympia/files/utils.py:771
+#: src/olympia/files/utils.py:773
 msgid "Invalid or broken archive."
 msgstr "Neispravna ili polomljena arhiva."
 
@@ -388,7 +388,7 @@ msgid "Unknown min app version specified"
 msgstr "Navedeno najniže izdanje programa je nepoznato."
 
 #: src/olympia/addons/fields.py:307 src/olympia/addons/fields.py:325
-#: src/olympia/addons/serializers.py:703
+#: src/olympia/addons/serializers.py:691
 #, python-format
 msgid ""
 "Can not override compatibility information set in the manifest for this "
@@ -415,19 +415,19 @@ msgstr ""
 msgid "Listed"
 msgstr "U listi"
 
-#: src/olympia/addons/serializers.py:351
+#: src/olympia/addons/serializers.py:352
 msgid "Built in licenses can not be updated."
 msgstr "Ugrađene dozvole ne mogu biti ažurirane."
 
-#: src/olympia/addons/serializers.py:553
+#: src/olympia/addons/serializers.py:554
 msgid "Upload is not valid."
 msgstr "Otpremanje nije ispravno."
 
-#: src/olympia/addons/serializers.py:569
+#: src/olympia/addons/serializers.py:570
 msgid "File is already disabled."
 msgstr "Datoteka je već onemogućena."
 
-#: src/olympia/addons/serializers.py:573 src/olympia/addons/views.py:819
+#: src/olympia/addons/serializers.py:574 src/olympia/addons/views.py:819
 #, python-format
 msgid ""
 "The latest approved version of this %s add-on cannot be deleted because the "
@@ -438,25 +438,17 @@ msgstr ""
 "prethodno izdanje nije odobreno za %s promociju. Kontaktirajte AMO "
 "administratore ako vam je potrebna pomoć oko ovoga."
 
-#: src/olympia/addons/serializers.py:595
+#: src/olympia/addons/serializers.py:596
 msgid ""
 "Please add two-factor authentication to your account to submit extensions."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:630
-msgid "Listed versions cannot be submitted while add-on is disabled."
-msgstr "Navedena izdanja ne mogu biti podneta dok je dodatak onemogućen."
-
-#: src/olympia/addons/serializers.py:637 src/olympia/signing/views.py:227
-msgid "Listed versions cannot be submitted while add-on listing is rejected."
-msgstr "Navedena izdanja ne mogu biti podneta dok je upis dodatka odbijen."
-
-#: src/olympia/addons/serializers.py:678
+#: src/olympia/addons/serializers.py:666
 #, python-format
 msgid "%(addon_type_plural)s are not supported by %(app_name)s"
 msgstr "%(app_name)s ne podržava %(addon_type_plural)s"
 
-#: src/olympia/addons/serializers.py:717 src/olympia/devhub/forms.py:963
+#: src/olympia/addons/serializers.py:705 src/olympia/devhub/forms.py:963
 #, python-format
 msgid ""
 "Invalid version range. For Firefox for Android, you may only pick a range "
@@ -467,46 +459,46 @@ msgstr ""
 "koji počinje izdanjem %(max)s ili višim, ili se završava izdanjem nižim od "
 "%(min)s."
 
-#: src/olympia/addons/serializers.py:972
+#: src/olympia/addons/serializers.py:960
 msgid "Add-ons need at least one owner."
 msgstr "Dodacima je potreban najmanje jedan vlasnik."
 
-#: src/olympia/addons/serializers.py:987
+#: src/olympia/addons/serializers.py:975
 msgid "Add-ons need at least one listed author."
 msgstr "Dodacima je potreban najmanje jedan navedeni autor."
 
-#: src/olympia/addons/serializers.py:1019
+#: src/olympia/addons/serializers.py:1007
 msgid "Account not found."
 msgstr "Nalog nije pronađen."
 
-#: src/olympia/addons/serializers.py:1032 src/olympia/devhub/forms.py:463
+#: src/olympia/addons/serializers.py:1020 src/olympia/devhub/forms.py:463
 #: src/olympia/devhub/forms.py:533
 msgid "An author can only be present once."
 msgstr "Ključ se može koristiti samo jednom."
 
-#: src/olympia/addons/serializers.py:1043 src/olympia/devhub/forms.py:475
+#: src/olympia/addons/serializers.py:1031 src/olympia/devhub/forms.py:475
 msgid "The account needs a display name before it can be added as an author."
 msgstr ""
 "Nalogu je potrebno ime za prikaz pre nego što može biti dodat kao autor."
 
-#: src/olympia/addons/serializers.py:1328
+#: src/olympia/addons/serializers.py:1316
 msgid "This slug cannot be used. Please choose another."
 msgstr "Ovaj slag ne može da se koristi. Izaberite drugi."
 
-#: src/olympia/addons/serializers.py:1357
+#: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1987
+#: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
 msgstr "U ovom kanalu nije dostupno vraćanje."
 
-#: src/olympia/addons/serializers.py:1997
+#: src/olympia/addons/serializers.py:1985
 #, python-format
 msgid "Rollback is only available for version %s in this channel."
 msgstr "Vraćanje je u ovom kanalu dostupno samo za izdanje %s."
 
-#: src/olympia/addons/serializers.py:2006
+#: src/olympia/addons/serializers.py:1994
 msgid ""
 "Only approved versions can be rolled back, except the most recent version."
 msgstr "Samo odobrena izdanja mogu biti vraćena, izuzev najnovijeg izdanja."
@@ -8106,39 +8098,43 @@ msgstr "Nepregledano"
 msgid "[status:%s]"
 msgstr "[status:%s]"
 
+#: src/olympia/files/serializers.py:118
+msgid "This add-on ID is already used by your add-on."
+msgstr ""
+
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
 msgstr "Ovo otpremanje je već poslato."
 
-#: src/olympia/files/utils.py:157 src/olympia/files/utils.py:191
-#: src/olympia/files/utils.py:878
+#: src/olympia/files/utils.py:159 src/olympia/files/utils.py:193
+#: src/olympia/files/utils.py:880
 msgid "Could not parse the manifest file."
 msgstr "Nije bilo moguće raščlaniti datoteku manifesta."
 
-#: src/olympia/files/utils.py:338
+#: src/olympia/files/utils.py:340
 #, python-brace-format
 msgid "Lowest supported \"strict_min_version\" is {min_version}."
 msgstr "Najniže podržano \"strict_min_version\" je {min_version}."
 
-#: src/olympia/files/utils.py:367
+#: src/olympia/files/utils.py:369
 #, python-brace-format
 msgid "Unknown \"strict_min_version\" {appver} for {app}"
 msgstr "Nepoznato \"strict_min_version\" {appver} za {app}"
 
-#: src/olympia/files/utils.py:379
+#: src/olympia/files/utils.py:381
 #, python-brace-format
 msgid "Unknown \"strict_max_version\" {appver} for {app}"
 msgstr "Nepoznato \"strict_max_version\" {appver} za {app}"
 
-#: src/olympia/files/utils.py:558
+#: src/olympia/files/utils.py:560
 msgid "Unsupported compression method in archive."
 msgstr "Nepodržana metoda sažimanja u arhivi."
 
-#: src/olympia/files/utils.py:561
+#: src/olympia/files/utils.py:563
 msgid "Unsupported archive type."
 msgstr "Nepodržana vrsta arhive."
 
-#: src/olympia/files/utils.py:570
+#: src/olympia/files/utils.py:572
 msgid ""
 "Invalid file name in archive. Please make sure all filenames are utf-8 or "
 "latin1 encoded."
@@ -8147,18 +8143,18 @@ msgstr ""
 "kodirani u utf-8 ili latin1."
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:584
+#: src/olympia/files/utils.py:586
 #, python-brace-format
 msgid "Invalid file name in archive: {0}"
 msgstr "Neispravan naziv datoteke u arhivi: {0}"
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:592
+#: src/olympia/files/utils.py:594
 #, python-brace-format
 msgid "File exceeding size limit in archive: {0}"
 msgstr "Datoteka koja prelazi ograničenje veličine u arhivi: {0}"
 
-#: src/olympia/files/utils.py:612
+#: src/olympia/files/utils.py:614
 msgid ""
 "This archive contains a forbidden special file (symbolic / hard link or "
 "device / block file)"
@@ -8166,23 +8162,23 @@ msgstr ""
 "Ova arhiva sadrži zabranjenu posebnu datoteku (simboličku / oštru vezu ili "
 "datoteku uređaja / blok datoteku)"
 
-#: src/olympia/files/utils.py:647
+#: src/olympia/files/utils.py:649
 msgid "Uncompressed size is too large"
 msgstr "Nekompresovana veličina je prevelika"
 
-#: src/olympia/files/utils.py:679
+#: src/olympia/files/utils.py:681
 msgid "Invalid archive."
 msgstr "Nevažeća arhiva."
 
-#: src/olympia/files/utils.py:866
+#: src/olympia/files/utils.py:868
 msgid "No manifest.json found"
 msgstr "Nije pronađen manifest.json"
 
-#: src/olympia/files/utils.py:871
+#: src/olympia/files/utils.py:873
 msgid "Invalid or corrupted file."
 msgstr "Neispravna ili oštećena datoteka."
 
-#: src/olympia/files/utils.py:911
+#: src/olympia/files/utils.py:913
 #, python-format
 msgid ""
 "The add-on ID in your manifest.json (%s) does not match the ID of your add-"
@@ -8191,16 +8187,16 @@ msgstr ""
 "ID dodatka u vašem manifest.json-u (%s) se ne poklapa sa ID-om vašeg dodatka "
 "na AMO-u (%s)"
 
-#: src/olympia/files/utils.py:919
+#: src/olympia/files/utils.py:921
 msgid "Duplicate add-on ID found."
 msgstr "Pronađen duplikat ID-a dodatka."
 
-#: src/olympia/files/utils.py:925
+#: src/olympia/files/utils.py:927
 #, python-brace-format
 msgid "Version numbers should have at most {max_length} characters."
 msgstr "Brojevi izdanja trebalo bi da imaju najviše {max_length} znakova."
 
-#: src/olympia/files/utils.py:931
+#: src/olympia/files/utils.py:933
 msgid ""
 "Version numbers should only contain letters, numbers, and these punctuation "
 "characters: +*.-_."
@@ -8208,54 +8204,54 @@ msgstr ""
 "Brojevi izdanja trebalo bi da sadrže samo slova, brojeve i ove znakove "
 "interpunkcije: +*.-_."
 
-#: src/olympia/files/utils.py:940
+#: src/olympia/files/utils.py:942
 #, python-brace-format
 msgid "Maximum size for WebExtension themes is {0}."
 msgstr "Maksimalna veličina WebExtension-ovih tema je {0}."
 
-#: src/olympia/files/utils.py:954
+#: src/olympia/files/utils.py:956
 msgid "You cannot submit this type of add-on"
 msgstr "Ne možete poslati ovaj tip dodatka"
 
-#: src/olympia/files/utils.py:958
+#: src/olympia/files/utils.py:960
 msgid "You cannot submit an add-on using an ID ending with this suffix"
 msgstr "Ne možete poslati dodatak koristeći ID koji se završava ovim sufiksom"
 
-#: src/olympia/files/utils.py:963
+#: src/olympia/files/utils.py:965
 msgid "You cannot submit a Mozilla Signed Extension"
 msgstr "Ne možete poslati Mozilla-om potpisan dodatak"
 
-#: src/olympia/files/utils.py:967
+#: src/olympia/files/utils.py:969
 msgid "You cannot submit a language pack"
 msgstr "Ne možete da pošaljete paket jezika"
 
-#: src/olympia/files/utils.py:976
+#: src/olympia/files/utils.py:978
 msgid "The locale of an existing dictionary/language pack cannot be changed"
 msgstr "Lokalitet postojećeg rečnika/paketa jezika ne može se promeniti"
 
-#: src/olympia/files/utils.py:1019
+#: src/olympia/files/utils.py:1021
 #, python-brace-format
 msgid "Unsupported file type, please upload a supported file {extensions}."
 msgstr "Nepodržana vrsta datoteke, otpremite podržanu datoteku {extensions}."
 
-#: src/olympia/files/utils.py:1027
+#: src/olympia/files/utils.py:1029
 msgid "Unexpected error."
 msgstr "Neočekivana greška."
 
-#: src/olympia/files/utils.py:1032
+#: src/olympia/files/utils.py:1034
 #, python-format
 msgid "The type (%s) does not match the type of your add-on on AMO (%s)"
 msgstr "Vrsta (%s) ne odgovara vrsti vašeg dodatka na AMO-u (%s)"
 
-#: src/olympia/files/utils.py:1037
+#: src/olympia/files/utils.py:1039
 msgid "Unknown"
 msgstr "Nepoznato"
 
-#: src/olympia/files/views.py:83 src/olympia/signing/views.py:128
+#: src/olympia/files/views.py:99 src/olympia/signing/views.py:128
 msgid "Missing \"upload\" key in multipart file data."
 msgstr "Nedostaje ključ \"upload\" u multipart podacima o datoteci."
 
-#: src/olympia/files/views.py:89
+#: src/olympia/files/views.py:105
 msgid "Missing \"channel\" arg."
 msgstr "Nedostaje argument \"channel\"."
 
@@ -8431,6 +8427,10 @@ msgid "You cannot add listed versions to an add-on set to \"Invisible\" state."
 msgstr ""
 "Ne možete da dodate navedena izdanja dodatku koji je postavljen na stanje "
 "\"Nevidljivo\"."
+
+#: src/olympia/signing/views.py:227 src/olympia/versions/utils.py:212
+msgid "Listed versions cannot be submitted while add-on listing is rejected."
+msgstr "Navedena izdanja ne mogu biti podneta dok je upis dodatka odbijen."
 
 #: src/olympia/signing/views.py:236
 msgid ""
@@ -9149,7 +9149,11 @@ msgstr "Izdanje {version_string} je ranije poslato i obrisano."
 msgid "Version {version_string} already exists."
 msgstr "Izdanje {version_string} već postoji."
 
-#: src/olympia/versions/utils.py:222
+#: src/olympia/versions/utils.py:209
+msgid "Listed versions cannot be submitted while add-on is disabled."
+msgstr "Navedena izdanja ne mogu biti podneta dok je dodatak onemogućen."
+
+#: src/olympia/versions/utils.py:232
 #, python-brace-format
 msgid ""
 "Version {version_string} must be greater than the previous approved version "
