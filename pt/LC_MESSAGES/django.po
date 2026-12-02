@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-30 14:50+0000\n"
+"POT-Creation-Date: 2026-12-02 11:04+0000\n"
 "PO-Revision-Date: 2015-10-15 01:01+0000\n"
 "Last-Translator: Cláudio <cesperanc@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6238,7 +6238,7 @@ msgstr ""
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
-msgid "Developer Spotlight: Profile Manager Pro"
+msgid "Developer Spotlight: WebBrain"
 msgstr ""
 
 #. editorial content for the secondary hero shelves.
