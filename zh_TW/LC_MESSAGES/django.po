@@ -6126,7 +6126,7 @@ msgstr "擴充套件新手包"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "聚焦開發者：WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
