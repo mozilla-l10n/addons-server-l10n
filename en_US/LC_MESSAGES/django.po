@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  addons\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-02 13:11+0000\n"
+"POT-Creation-Date: 2026-12-02 16:00+0000\n"
 "PO-Revision-Date: 2009-02-26 15:08-0800\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1544,19 +1544,19 @@ msgstr "Themes"
 msgid "Deprecated Site Permissions"
 msgstr "Deprecated Site Permissions"
 
-#: src/olympia/constants/base.py:442
+#: src/olympia/constants/base.py:443
 msgid "Help us make things better!"
 msgstr "Help us make things better!"
 
-#: src/olympia/constants/base.py:443
+#: src/olympia/constants/base.py:444
 msgid "Take our quick survey"
 msgstr "Take our quick survey"
 
-#: src/olympia/constants/base.py:447
+#: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
 msgstr "Why did you switch back?"
 
-#: src/olympia/constants/base.py:448
+#: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
 msgstr "Let us know so we can improve"
 
