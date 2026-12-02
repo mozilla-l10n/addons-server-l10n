@@ -6059,7 +6059,7 @@ msgstr "ערכת הרחבות למתחילים"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "מפתחים מספרים: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6319,7 +6319,7 @@ msgstr "[מצב:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "מזהה התוספת הזה כבר נמצא בשימוש על־ידי התוספת שלך."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."

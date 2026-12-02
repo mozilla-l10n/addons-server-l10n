@@ -6473,7 +6473,7 @@ msgstr "[status:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Deze add-on-ID wordt al door uw add-on gebruikt."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
