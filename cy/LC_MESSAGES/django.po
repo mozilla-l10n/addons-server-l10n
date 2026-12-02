@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: addons-server 1.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-02 11:04+0000\n"
+"POT-Creation-Date: 2026-12-02 13:11+0000\n"
 "Language: cy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -272,7 +272,7 @@ msgstr ""
 msgid "The \"other\" category cannot be combined with another category"
 msgstr ""
 
-#: src/olympia/addons/fields.py:76 src/olympia/addons/serializers.py:1348
+#: src/olympia/addons/fields.py:76 src/olympia/addons/serializers.py:1336
 msgid "Invalid category name."
 msgstr ""
 
@@ -299,7 +299,7 @@ msgstr ""
 msgid "Unsupported file type, please upload an archive file ({extensions})."
 msgstr ""
 
-#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:771
+#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:773
 msgid "Invalid or broken archive."
 msgstr ""
 
@@ -315,7 +315,7 @@ msgstr ""
 msgid "Unknown min app version specified"
 msgstr ""
 
-#: src/olympia/addons/fields.py:307 src/olympia/addons/fields.py:325 src/olympia/addons/serializers.py:703
+#: src/olympia/addons/fields.py:307 src/olympia/addons/fields.py:325 src/olympia/addons/serializers.py:691
 #, python-format
 msgid "Can not override compatibility information set in the manifest for this application (%s)"
 msgstr ""
@@ -335,83 +335,75 @@ msgstr ""
 msgid "Listed"
 msgstr "Rhestrwyd"
 
-#: src/olympia/addons/serializers.py:351
+#: src/olympia/addons/serializers.py:352
 msgid "Built in licenses can not be updated."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:553
+#: src/olympia/addons/serializers.py:554
 msgid "Upload is not valid."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:569
+#: src/olympia/addons/serializers.py:570
 msgid "File is already disabled."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:573 src/olympia/addons/views.py:819
+#: src/olympia/addons/serializers.py:574 src/olympia/addons/views.py:819
 #, python-format
 msgid "The latest approved version of this %s add-on cannot be deleted because the previous version was not approved for %s promotion. Please contact AMO Admins if you need help with this."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:595
+#: src/olympia/addons/serializers.py:596
 msgid "Please add two-factor authentication to your account to submit extensions."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:630
-msgid "Listed versions cannot be submitted while add-on is disabled."
-msgstr ""
-
-#: src/olympia/addons/serializers.py:637 src/olympia/signing/views.py:227
-msgid "Listed versions cannot be submitted while add-on listing is rejected."
-msgstr ""
-
-#: src/olympia/addons/serializers.py:678
+#: src/olympia/addons/serializers.py:666
 #, python-format
 msgid "%(addon_type_plural)s are not supported by %(app_name)s"
 msgstr ""
 
-#: src/olympia/addons/serializers.py:717 src/olympia/devhub/forms.py:963
+#: src/olympia/addons/serializers.py:705 src/olympia/devhub/forms.py:963
 #, python-format
 msgid "Invalid version range. For Firefox for Android, you may only pick a range that starts with version %(max)s or higher, or ends with lower than version %(min)s."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:972
+#: src/olympia/addons/serializers.py:960
 msgid "Add-ons need at least one owner."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:987
+#: src/olympia/addons/serializers.py:975
 msgid "Add-ons need at least one listed author."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1019
+#: src/olympia/addons/serializers.py:1007
 msgid "Account not found."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1032 src/olympia/devhub/forms.py:463 src/olympia/devhub/forms.py:533
+#: src/olympia/addons/serializers.py:1020 src/olympia/devhub/forms.py:463 src/olympia/devhub/forms.py:533
 msgid "An author can only be present once."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1043 src/olympia/devhub/forms.py:475
+#: src/olympia/addons/serializers.py:1031 src/olympia/devhub/forms.py:475
 msgid "The account needs a display name before it can be added as an author."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1328
+#: src/olympia/addons/serializers.py:1316
 msgid "This slug cannot be used. Please choose another."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1357
+#: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1987
+#: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:1997
+#: src/olympia/addons/serializers.py:1985
 #, python-format
 msgid "Rollback is only available for version %s in this channel."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:2006
+#: src/olympia/addons/serializers.py:1994
 msgid "Only approved versions can be rolled back, except the most recent version."
 msgstr ""
 
@@ -6383,139 +6375,143 @@ msgstr ""
 msgid "[status:%s]"
 msgstr ""
 
+#: src/olympia/files/serializers.py:118
+msgid "This add-on ID is already used by your add-on."
+msgstr ""
+
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
 msgstr ""
 
-#: src/olympia/files/utils.py:157 src/olympia/files/utils.py:191 src/olympia/files/utils.py:878
+#: src/olympia/files/utils.py:159 src/olympia/files/utils.py:193 src/olympia/files/utils.py:880
 msgid "Could not parse the manifest file."
 msgstr ""
 
-#: src/olympia/files/utils.py:338
+#: src/olympia/files/utils.py:340
 #, python-brace-format
 msgid "Lowest supported \"strict_min_version\" is {min_version}."
 msgstr ""
 
-#: src/olympia/files/utils.py:367
+#: src/olympia/files/utils.py:369
 #, python-brace-format
 msgid "Unknown \"strict_min_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:379
+#: src/olympia/files/utils.py:381
 #, python-brace-format
 msgid "Unknown \"strict_max_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:558
+#: src/olympia/files/utils.py:560
 msgid "Unsupported compression method in archive."
 msgstr ""
 
-#: src/olympia/files/utils.py:561
+#: src/olympia/files/utils.py:563
 msgid "Unsupported archive type."
 msgstr ""
 
-#: src/olympia/files/utils.py:570
+#: src/olympia/files/utils.py:572
 msgid "Invalid file name in archive. Please make sure all filenames are utf-8 or latin1 encoded."
 msgstr ""
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:584
+#: src/olympia/files/utils.py:586
 #, python-brace-format
 msgid "Invalid file name in archive: {0}"
 msgstr ""
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:592
+#: src/olympia/files/utils.py:594
 #, python-brace-format
 msgid "File exceeding size limit in archive: {0}"
 msgstr ""
 
-#: src/olympia/files/utils.py:612
+#: src/olympia/files/utils.py:614
 msgid "This archive contains a forbidden special file (symbolic / hard link or device / block file)"
 msgstr ""
 
-#: src/olympia/files/utils.py:647
+#: src/olympia/files/utils.py:649
 msgid "Uncompressed size is too large"
 msgstr ""
 
-#: src/olympia/files/utils.py:679
+#: src/olympia/files/utils.py:681
 msgid "Invalid archive."
 msgstr ""
 
-#: src/olympia/files/utils.py:866
+#: src/olympia/files/utils.py:868
 msgid "No manifest.json found"
 msgstr ""
 
-#: src/olympia/files/utils.py:871
+#: src/olympia/files/utils.py:873
 msgid "Invalid or corrupted file."
 msgstr ""
 
-#: src/olympia/files/utils.py:911
+#: src/olympia/files/utils.py:913
 #, python-format
 msgid "The add-on ID in your manifest.json (%s) does not match the ID of your add-on on AMO (%s)"
 msgstr ""
 
-#: src/olympia/files/utils.py:919
+#: src/olympia/files/utils.py:921
 msgid "Duplicate add-on ID found."
 msgstr ""
 
-#: src/olympia/files/utils.py:925
+#: src/olympia/files/utils.py:927
 #, python-brace-format
 msgid "Version numbers should have at most {max_length} characters."
 msgstr ""
 
-#: src/olympia/files/utils.py:931
+#: src/olympia/files/utils.py:933
 msgid "Version numbers should only contain letters, numbers, and these punctuation characters: +*.-_."
 msgstr ""
 
-#: src/olympia/files/utils.py:940
+#: src/olympia/files/utils.py:942
 #, python-brace-format
 msgid "Maximum size for WebExtension themes is {0}."
 msgstr ""
 
-#: src/olympia/files/utils.py:954
+#: src/olympia/files/utils.py:956
 msgid "You cannot submit this type of add-on"
 msgstr ""
 
-#: src/olympia/files/utils.py:958
+#: src/olympia/files/utils.py:960
 msgid "You cannot submit an add-on using an ID ending with this suffix"
 msgstr ""
 
-#: src/olympia/files/utils.py:963
+#: src/olympia/files/utils.py:965
 msgid "You cannot submit a Mozilla Signed Extension"
 msgstr ""
 
-#: src/olympia/files/utils.py:967
+#: src/olympia/files/utils.py:969
 msgid "You cannot submit a language pack"
 msgstr ""
 
-#: src/olympia/files/utils.py:976
+#: src/olympia/files/utils.py:978
 msgid "The locale of an existing dictionary/language pack cannot be changed"
 msgstr ""
 
-#: src/olympia/files/utils.py:1019
+#: src/olympia/files/utils.py:1021
 #, python-brace-format
 msgid "Unsupported file type, please upload a supported file {extensions}."
 msgstr ""
 
-#: src/olympia/files/utils.py:1027
+#: src/olympia/files/utils.py:1029
 msgid "Unexpected error."
 msgstr ""
 
-#: src/olympia/files/utils.py:1032
+#: src/olympia/files/utils.py:1034
 #, python-format
 msgid "The type (%s) does not match the type of your add-on on AMO (%s)"
 msgstr ""
 
-#: src/olympia/files/utils.py:1037
+#: src/olympia/files/utils.py:1039
 msgid "Unknown"
 msgstr ""
 
-#: src/olympia/files/views.py:83 src/olympia/signing/views.py:128
+#: src/olympia/files/views.py:99 src/olympia/signing/views.py:128
 msgid "Missing \"upload\" key in multipart file data."
 msgstr ""
 
-#: src/olympia/files/views.py:89
+#: src/olympia/files/views.py:105
 msgid "Missing \"channel\" arg."
 msgstr ""
 
@@ -6682,6 +6678,10 @@ msgstr ""
 
 #: src/olympia/signing/views.py:221
 msgid "You cannot add listed versions to an add-on set to \"Invisible\" state."
+msgstr ""
+
+#: src/olympia/signing/views.py:227 src/olympia/versions/utils.py:212
+msgid "Listed versions cannot be submitted while add-on listing is rejected."
 msgstr ""
 
 #: src/olympia/signing/views.py:236
@@ -7335,7 +7335,11 @@ msgstr ""
 msgid "Version {version_string} already exists."
 msgstr ""
 
-#: src/olympia/versions/utils.py:222
+#: src/olympia/versions/utils.py:209
+msgid "Listed versions cannot be submitted while add-on is disabled."
+msgstr ""
+
+#: src/olympia/versions/utils.py:232
 #, python-brace-format
 msgid "Version {version_string} must be greater than the previous approved version {previous_version_string}."
 msgstr ""
