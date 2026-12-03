@@ -4482,7 +4482,7 @@ msgstr "ایجاد شده در %(created)s و تغییر یافته به %(statu
 
 #: src/olympia/devhub/templates/devhub/versions/list.html:3
 msgid "Status & Versions"
-msgstr "وضعیت و نسخه‌ها"
+msgstr "وضعیت و نگارش‌ها"
 
 #: src/olympia/devhub/templates/devhub/versions/list.html:46
 msgid "Edit this version"
