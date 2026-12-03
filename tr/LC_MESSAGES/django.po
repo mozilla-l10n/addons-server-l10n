@@ -1511,7 +1511,7 @@ msgstr ""
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Kendimizi geliştirebilmemiz için bize bildirin"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -6471,7 +6471,7 @@ msgstr "[durum:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Eklentiniz zaten bu eklenti kimliğini kullanıyor."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
