@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messages\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 11:39+0000\n"
+"POT-Creation-Date: 2026-12-03 14:22+0000\n"
 "PO-Revision-Date: 2024-01-15 13:27+0000\n"
 "Last-Translator: Bund10z <abu.avila@gmail.com>\n"
 "Language-Team: Español (España) <nave@elistas.net>\n"
@@ -351,7 +351,7 @@ msgstr ""
 msgid "File is already disabled."
 msgstr ""
 
-#: src/olympia/addons/serializers.py:574 src/olympia/addons/views.py:841
+#: src/olympia/addons/serializers.py:574 src/olympia/addons/views.py:856
 #, python-format
 msgid "The latest approved version of this %s add-on cannot be deleted because the previous version was not approved for %s promotion. Please contact AMO Admins if you need help with this."
 msgstr ""
@@ -6625,11 +6625,11 @@ msgstr "El formato (%s) no se corresponde con la clasificación de tu complement
 msgid "Unknown"
 msgstr "Desconocido"
 
-#: src/olympia/files/views.py:99 src/olympia/signing/views.py:128
+#: src/olympia/files/views.py:112 src/olympia/signing/views.py:128
 msgid "Missing \"upload\" key in multipart file data."
 msgstr "Falta la clave \"upload\" en los datos del fichero multipart."
 
-#: src/olympia/files/views.py:105
+#: src/olympia/files/views.py:118
 msgid "Missing \"channel\" arg."
 msgstr ""
 
