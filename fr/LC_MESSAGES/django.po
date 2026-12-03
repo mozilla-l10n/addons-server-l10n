@@ -1521,7 +1521,7 @@ msgstr ""
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Faites-le-nous savoir pour nous aider à nous améliorer"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -6292,7 +6292,7 @@ msgstr "Extensions pour démarrer"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Pleins feux sur les développeurs : WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6552,7 +6552,7 @@ msgstr "[état :%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Cet identifiant de module complémentaire est déjà associé à votre module complémentaire."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
