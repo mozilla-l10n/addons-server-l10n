@@ -1506,11 +1506,11 @@ msgstr "შეავსეთ მცირე კითხვარი"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "რატომ დაუბრუნდით წინას?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "გვაცნობეთ, რომ შევძლოთ გაუმჯობესება"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"

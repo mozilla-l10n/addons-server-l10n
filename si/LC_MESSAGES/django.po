@@ -2035,7 +2035,7 @@ msgstr ""
 
 #: src/olympia/devhub/forms.py:1609
 msgid "Something went wrong, please contact developer support."
-msgstr ""
+msgstr "යමක් වැරදී ඇත. කරුණාකර සංවර්ධක සහාය අමතන්න."
 
 #: src/olympia/devhub/forms.py:1688
 msgid "Release notes"
