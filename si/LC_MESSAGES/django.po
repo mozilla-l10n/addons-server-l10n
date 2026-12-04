@@ -6171,12 +6171,12 @@ msgstr "යූටියුබ් දිගු සඳහා තවත් මා�
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1234
 msgid "Trending themes"
-msgstr "නැගී එන තේමා"
+msgstr "නැඟී එන තේමා"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1236
 msgid "See more trending themes"
-msgstr "තවත් නැගී එන තේමා බලන්න"
+msgstr "තවත් නැඟී එන තේමා බලන්න"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1239 src/olympia/discovery/strings.jinja2:1284
@@ -6191,12 +6191,12 @@ msgstr ""
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1244
 msgid "Trending extensions"
-msgstr ""
+msgstr "නැඟී එන දිගු"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1246
 msgid "See more trending extensions"
-msgstr ""
+msgstr "තවත් නැඟී එන දිගු බලන්න"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1249
