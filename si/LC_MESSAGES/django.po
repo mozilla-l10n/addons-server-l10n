@@ -20,7 +20,7 @@ msgstr ""
 
 #: src/olympia/abuse/forms.py:30
 msgid "Email address"
-msgstr ""
+msgstr "වි-තැපැල් ලිපිනය"
 
 #: src/olympia/abuse/forms.py:45
 msgid "Invalid email provided."
@@ -36,7 +36,7 @@ msgstr ""
 
 #: src/olympia/abuse/models.py:1133
 msgid "User profile"
-msgstr ""
+msgstr "පරිශීලක පැතිකඩ"
 
 #: src/olympia/abuse/models.py:1590
 #, python-brace-format
@@ -71,7 +71,7 @@ msgstr "හරි"
 
 #: src/olympia/abuse/templates/abuse/appeal.html:33 src/olympia/abuse/templates/abuse/appeal.html:41
 msgid "Thank you for your report."
-msgstr ""
+msgstr "ඔබගේ වාර්තාවට ස්තූතියි."
 
 #: src/olympia/abuse/templates/abuse/appeal.html:37
 msgid ""
