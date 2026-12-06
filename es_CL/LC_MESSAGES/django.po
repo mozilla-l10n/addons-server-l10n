@@ -424,7 +424,7 @@ msgstr "Este slug no puede ser usado. Por favor, elige otro."
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Los temas no admiten íconos."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
@@ -1514,11 +1514,11 @@ msgstr "Responde nuestra breve encuesta"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "¿Por qué volviste a la versión anterior?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Cuéntanos para que podamos mejorar"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -6262,7 +6262,7 @@ msgstr "Paquete de inicio de extensiones"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Desarrollador destacado: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6272,7 +6272,7 @@ msgstr "Visualizar selecciones del personal"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1171
 msgid "Read more"
-msgstr ""
+msgstr "Leer más"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1174
@@ -6522,7 +6522,7 @@ msgstr "[status:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Este ID de complemento ya está siendo utilizado por tu complemento."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
