@@ -6218,7 +6218,7 @@ msgstr "Štartovací balíček rozšírení"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Vývojár v centre pozornosti: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6478,7 +6478,7 @@ msgstr "[status:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Váš doplnok už používa toto ID."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
