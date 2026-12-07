@@ -427,7 +427,7 @@ msgstr "Slugul nu poate fi folosit. Te rugăm să alegi altul."
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Temele nu acceptă pictograme."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
@@ -1517,11 +1517,11 @@ msgstr "Participă la sondajul nostru scurt"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "De ce ai revenit?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Spune-ne, ca să putem face îmbunătățiri"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -6251,7 +6251,7 @@ msgstr "Pachet starter de extensii"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1165
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Dezvoltator promovat: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
@@ -6260,9 +6260,8 @@ msgstr "Vezi recomandările echipei"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1171
-#, fuzzy
 msgid "Read more"
-msgstr "Salvează și adaugă mai multe"
+msgstr "Citește mai multe"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1174
@@ -6512,7 +6511,7 @@ msgstr "[status:%s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Acest ID de supliment este deja utilizat de supliment."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
