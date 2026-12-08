@@ -6196,7 +6196,7 @@ msgstr "Folgje de tiid dy’t jo besteegje oan spesifike websites en tsjinsten."
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Iepenboarne wachtwurdbehearder mei ein-ta-ein-fersifering."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
