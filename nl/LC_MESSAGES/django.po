@@ -6193,7 +6193,7 @@ msgstr "Volg de tijd die u op specifieke websites en services doorbrengt."
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr "Wachtwoordenbeheerder is opensource en end-to-end-versleuteld gebouwd."
+msgstr "Opensource wachtwoordbeheerder met end-to-endversleuteling."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158

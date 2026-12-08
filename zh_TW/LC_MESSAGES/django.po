@@ -6106,7 +6106,7 @@ msgstr "追蹤您在特定網站與服務所花的時間。"
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "以開放原始碼打造，具備端到端加密的密碼管理工具。"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
