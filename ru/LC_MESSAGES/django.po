@@ -6222,7 +6222,7 @@ msgstr "Отслеживайте время, проведенное на кон�
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Менеджер паролей с открытым исходным кодом и сквозным шифрованием."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
