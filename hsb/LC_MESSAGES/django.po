@@ -6224,7 +6224,7 @@ msgstr "Slědujće časej, kotryž na wěstych websydłach a při wěstych słu�
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Zrjadowak hesłow wotewrjeneho žórła a kónc do kónca zaklučowany."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
