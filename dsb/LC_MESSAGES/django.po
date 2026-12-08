@@ -6224,7 +6224,7 @@ msgstr "Slědujśo casoju, kótaryž na wěstych websedłach a pśi wěstych sł
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Zastojnik gronidłow wótwórjonego žrědła a kóńc do kóńca skoděrowany."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
