@@ -6218,7 +6218,7 @@ msgstr "Kövesse nyomon az időt, amit egyes weboldalakon és szolgáltatásokba
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Nyílt forráskódú jelszókezelő végpontok közti titkosítással."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158

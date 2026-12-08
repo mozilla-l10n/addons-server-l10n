@@ -6198,7 +6198,7 @@ msgstr "Majte prehľad o čase strávenom na konkrétnych webových stránkach a
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Správca hesiel s otvoreným zdrojovým kódom a obojstranným šifrovaním."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
