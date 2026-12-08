@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version:  addons\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 14:22+0000\n"
+"POT-Creation-Date: 2026-12-08 10:01+0000\n"
 "PO-Revision-Date: 2009-02-26 15:08-0800\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1636,7 +1636,7 @@ msgid "Download Firefox extensions that enhance photo, music and video experienc
 msgstr "Download Firefox extensions that enhance photo, music and video experiences. Extensions in this category modify audio and video, reverse image search, and more."
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/constants/categories.py:139 src/olympia/discovery/strings.jinja2:1163
+#: src/olympia/constants/categories.py:139 src/olympia/discovery/strings.jinja2:1166
 #, fuzzy
 msgid "Privacy & Security"
 msgstr "Privacy Policy"
@@ -6490,303 +6490,308 @@ msgstr "Get extra protection against trackers, phishing scams & more malicious c
 msgid "Track the time you spend on specific websites and services."
 msgstr "Track the time you spend on specific websites and services."
 
-#. editorial content for the secondary hero shelves.
+#. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
+msgid "Password manager built open-source and end-to-end encrypted."
+msgstr "Password manager built open-source and end-to-end encrypted."
+
+#. editorial content for the secondary hero shelves.
+#: src/olympia/discovery/strings.jinja2:1158
 #, fuzzy
 msgid "Extensions are like apps for Firefox."
 msgstr "Legacy extensions are no longer supported in Firefox."
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1157
+#: src/olympia/discovery/strings.jinja2:1160
 msgid "They add features to Firefox to make browsing faster, safer, or just plain fun."
 msgstr "They add features to Firefox to make browsing faster, safer, or just plain fun."
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1159
+#: src/olympia/discovery/strings.jinja2:1162
 #, fuzzy
 msgid "See all extensions"
 msgstr "Browse all add-ons"
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1161
+#: src/olympia/discovery/strings.jinja2:1164
 msgid "Extension Starter Pack"
 msgstr "Extension Starter Pack"
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1165
+#: src/olympia/discovery/strings.jinja2:1168
 msgid "Developer Spotlight: WebBrain"
 msgstr "Developer Spotlight: WebBrain"
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1167 src/olympia/discovery/strings.jinja2:1169
+#: src/olympia/discovery/strings.jinja2:1170 src/olympia/discovery/strings.jinja2:1172
 msgid "See staff picks"
 msgstr "See staff picks"
 
 #. editorial content for the secondary hero shelves.
-#: src/olympia/discovery/strings.jinja2:1171
+#: src/olympia/discovery/strings.jinja2:1174
 msgid "Read more"
 msgstr "Read more"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1174
+#: src/olympia/discovery/strings.jinja2:1177
 #, fuzzy
 msgid "Recommended extensions"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1176
+#: src/olympia/discovery/strings.jinja2:1179
 #, fuzzy
 msgid "See more recommended extensions"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1179
+#: src/olympia/discovery/strings.jinja2:1182
 msgid "Popular themes"
 msgstr "Popular themes"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1181
+#: src/olympia/discovery/strings.jinja2:1184
 #, fuzzy
 msgid "See more popular themes"
 msgstr "Select colors for your Theme."
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1184
+#: src/olympia/discovery/strings.jinja2:1187
 msgid "Privacy & security"
 msgstr "Privacy & security"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1186
+#: src/olympia/discovery/strings.jinja2:1189
 msgid "See more privacy staff picks"
 msgstr "See more privacy staff picks"
 
 # Plural in this context means many of the add-on type
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1189
+#: src/olympia/discovery/strings.jinja2:1192
 #, fuzzy
 msgid "Popular extensions"
 msgstr "Extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1191
+#: src/olympia/discovery/strings.jinja2:1194
 #, fuzzy
 msgid "See more popular extensions"
 msgstr "Browse all add-ons"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1194
+#: src/olympia/discovery/strings.jinja2:1197
 #, fuzzy
 msgid "Recommended themes"
 msgstr "Recommended ({0})"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1196
+#: src/olympia/discovery/strings.jinja2:1199
 msgid "See more recommended themes"
 msgstr "See more recommended themes"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1199
+#: src/olympia/discovery/strings.jinja2:1202
 #, fuzzy
 msgid "Strong password managers"
 msgstr "Recommended password managers"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1201
+#: src/olympia/discovery/strings.jinja2:1204
 #, fuzzy
 msgid "See more password manager staff picks"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1204
+#: src/olympia/discovery/strings.jinja2:1207
 #, fuzzy
 msgid "Translation tools"
 msgstr "Tab organizers and tools"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1206
+#: src/olympia/discovery/strings.jinja2:1209
 #, fuzzy
 msgid "See more translation tool staff picks"
 msgstr "by Add-on Version"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1209
+#: src/olympia/discovery/strings.jinja2:1212
 #, fuzzy
 msgid "Social streaming"
 msgstr "Social Networking"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1211
+#: src/olympia/discovery/strings.jinja2:1214
 #, fuzzy
 msgid "See more social streaming staff picks"
 msgstr "Browse all add-ons"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1214
+#: src/olympia/discovery/strings.jinja2:1217
 msgid "Tab managers"
 msgstr "Tab managers"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1216
+#: src/olympia/discovery/strings.jinja2:1219
 #, fuzzy
 msgid "See more tab management staff picks"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1219
+#: src/olympia/discovery/strings.jinja2:1222
 #, python-brace-format
 msgid "“{tag}” tagged extensions"
 msgstr "“{tag}” tagged extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1221
+#: src/olympia/discovery/strings.jinja2:1224
 #, fuzzy, python-brace-format
 msgid "See more extensions tagged \"{tag}\""
 msgstr "Browse all add-ons"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1224
+#: src/olympia/discovery/strings.jinja2:1227
 #, fuzzy
 msgid "Elite ad blockers"
 msgstr "Update add-on block"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1226
+#: src/olympia/discovery/strings.jinja2:1229
 #, fuzzy
 msgid "See more ad blocker staff picks"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1229
+#: src/olympia/discovery/strings.jinja2:1232
 msgid "YouTube customization"
 msgstr "YouTube customization"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1231
+#: src/olympia/discovery/strings.jinja2:1234
 #, fuzzy
 msgid "See more YouTube extension staff picks"
 msgstr "by Add-on Version"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1234
+#: src/olympia/discovery/strings.jinja2:1237
 #, fuzzy
 msgid "Trending themes"
 msgstr "Recommended ({0})"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1236
+#: src/olympia/discovery/strings.jinja2:1239
 #, fuzzy
 msgid "See more trending themes"
 msgstr "See more recommended themes"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1239 src/olympia/discovery/strings.jinja2:1284
+#: src/olympia/discovery/strings.jinja2:1242 src/olympia/discovery/strings.jinja2:1287
 #, fuzzy
 msgid "Top rated themes"
 msgstr "Recommended ({0})"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1241 src/olympia/discovery/strings.jinja2:1286
+#: src/olympia/discovery/strings.jinja2:1244 src/olympia/discovery/strings.jinja2:1289
 #, fuzzy
 msgid "See more top rated themes"
 msgstr "See more recommended themes"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1244
+#: src/olympia/discovery/strings.jinja2:1247
 #, fuzzy
 msgid "Trending extensions"
 msgstr "Recommended ({0})"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1246
+#: src/olympia/discovery/strings.jinja2:1249
 #, fuzzy
 msgid "See more trending extensions"
 msgstr "Recommended Extensions program"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1249
+#: src/olympia/discovery/strings.jinja2:1252
 msgid "Steam enhancers"
 msgstr "Steam enhancers"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1251
+#: src/olympia/discovery/strings.jinja2:1254
 #, fuzzy
 msgid "See more Steam staff picks"
 msgstr "Browse all add-ons"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1254
+#: src/olympia/discovery/strings.jinja2:1257
 #, fuzzy
 msgid "Creativity extensions"
 msgstr "Recommended ({0})"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1256
+#: src/olympia/discovery/strings.jinja2:1259
 #, fuzzy
 msgid "See more creativity staff picks"
 msgstr "by Add-on Version"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1259
+#: src/olympia/discovery/strings.jinja2:1262
 msgid "Social media extensions"
 msgstr "Social media extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1261
+#: src/olympia/discovery/strings.jinja2:1264
 msgid "See more social media staff picks"
 msgstr "See more social media staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1264
+#: src/olympia/discovery/strings.jinja2:1267
 msgid "Top download managers"
 msgstr "Top download managers"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1266
+#: src/olympia/discovery/strings.jinja2:1269
 msgid "See more download manager staff picks"
 msgstr "See more download manager staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1269
+#: src/olympia/discovery/strings.jinja2:1272
 msgid "Accessibility extensions"
 msgstr "Accessibility extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1271
+#: src/olympia/discovery/strings.jinja2:1274
 msgid "See more accessibility staff picks"
 msgstr "See more accessibility staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1274
+#: src/olympia/discovery/strings.jinja2:1277
 msgid "Extension starter pack"
 msgstr "Extension starter pack"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1276
+#: src/olympia/discovery/strings.jinja2:1279
 msgid "See more starter extension staff picks"
 msgstr "See more starter extension staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1279
+#: src/olympia/discovery/strings.jinja2:1282
 msgid "Twitch extensions"
 msgstr "Twitch extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1281
+#: src/olympia/discovery/strings.jinja2:1284
 msgid "See more Twitch extension staff picks"
 msgstr "See more Twitch extension staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1289
+#: src/olympia/discovery/strings.jinja2:1292
 msgid "Gaming & media extensions"
 msgstr "Gaming & media extensions"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1291 src/olympia/discovery/strings.jinja2:1296
+#: src/olympia/discovery/strings.jinja2:1294 src/olympia/discovery/strings.jinja2:1299
 msgid "See more staff picks"
 msgstr "See more staff picks"
 
 #. editorial content for the homepage shelves.
-#: src/olympia/discovery/strings.jinja2:1294
+#: src/olympia/discovery/strings.jinja2:1297
 msgid "Essential extensions"
 msgstr "Essential extensions"
 
