@@ -1517,7 +1517,7 @@ msgstr "Répondre à notre court sondage"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Pourquoi avez-vous fait marche arrière ?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
