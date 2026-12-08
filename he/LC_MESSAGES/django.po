@@ -6039,7 +6039,7 @@ msgstr "לעקוב אחר הזמן שמבזבזים באתרים ושירותי�
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "מנהל סיסמאות בנוי בקוד פתוח ומוצפן מקצה לקצה."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
