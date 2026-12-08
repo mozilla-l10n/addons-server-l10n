@@ -6136,7 +6136,7 @@ msgstr "Acompanhe o tempo que você gasta em sites e serviços específicos."
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Gerenciador de senhas integrado de código aberto e criptografado de ponta a ponta."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158

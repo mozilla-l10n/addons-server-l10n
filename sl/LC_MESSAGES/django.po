@@ -6141,7 +6141,7 @@ msgstr "Sledite času, ki ga preživite na določenih spletnih mestih in storitv
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Upravitelj gesel je odprtokoden in šifriran od konca do konca."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
