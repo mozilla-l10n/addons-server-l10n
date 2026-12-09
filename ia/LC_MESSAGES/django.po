@@ -6210,7 +6210,7 @@ msgstr "Tracia le tempore que tu passa sur sitos web e servicios specific."
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Gestor de contrasignos producite open-source e cryptate de extremo a extremo."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
