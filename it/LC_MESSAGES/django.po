@@ -6272,7 +6272,7 @@ msgstr "Tieni traccia del tempo che trascorri su determinati siti web e servizi.
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Gestore di password open source con crittografia end-to-end."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
