@@ -6211,7 +6211,7 @@ msgstr "Håll koll på hur mycket tid du lägger på olika webbplatser och tjän
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Lösenordshanterare byggd med öppen källkod och end-to-end krypterad."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
