@@ -1576,7 +1576,7 @@ msgstr "Baixe extensões do Firefox que melhoram a experiência com fotos, músi
 #. editorial content for the secondary hero shelves.
 #: src/olympia/constants/categories.py:139 src/olympia/discovery/strings.jinja2:1166
 msgid "Privacy & Security"
-msgstr "Privacidade e Segurança"
+msgstr "Privacidade e segurança"
 
 #: src/olympia/constants/categories.py:141
 msgid "Download Firefox extensions to browse privately and securely. This category includes extensions to block annoying ads, prevent tracking, manage redirects, and more."
