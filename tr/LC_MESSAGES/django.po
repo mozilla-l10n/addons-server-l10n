@@ -6191,7 +6191,7 @@ msgstr "Belirli web siteleri ve hizmetlerde ne kadar zaman geçirdiğinizi takip
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Açık kaynaklı ve uçtan uca şifrelenmiş parola yöneticisi."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
@@ -6216,7 +6216,7 @@ msgstr "Uzantı Başlangıç Paketi"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1168
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Öne Çıkan Geliştirici: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1170 src/olympia/discovery/strings.jinja2:1172
