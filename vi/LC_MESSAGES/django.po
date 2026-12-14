@@ -422,7 +422,7 @@ msgstr "Không thể sử dụng slug này. Vui lòng chọn slug khác."
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Chủ đề không hỗ trợ biểu tượng."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
@@ -1509,11 +1509,11 @@ msgstr "Tham gia khảo sát nhanh của chúng tôi"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Tại sao bạn lại quay trở lại?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Hãy cho chúng tôi biết để chúng tôi có thể cải thiện"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
