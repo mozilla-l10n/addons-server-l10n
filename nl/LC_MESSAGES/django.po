@@ -2592,7 +2592,7 @@ msgid ""
 "folder."
 msgstr ""
 "Er is een e-mailbericht met een bevestigingskoppeling verzonden naar uw e-mailadres: %(email)s. Klik op de koppeling om uw e-mailadres te bevestigen. Als u het e-mailbericht niet hebt ontvangen, "
-"controleer dan uw map Ongewenst."
+"controleer dan uw map Spam."
 
 #: src/olympia/devhub/templates/devhub/verify_email.html:39
 #, python-format
@@ -5723,7 +5723,7 @@ msgstr "Al uw emoji-behoeften – altijd via een muisklik."
 #. editorial content for the discovery pane.
 #: src/olympia/discovery/strings.jinja2:608
 msgid "Mask your email address. Firefox Relay protects your identity & prevents junk mail."
-msgstr "Maskeer uw e-mailadres. Firefox Relay beschermt uw identiteit en voorkomt ongewenste berichten."
+msgstr "Maskeer uw e-mailadres. Firefox Relay beschermt uw identiteit en voorkomt spamberichten."
 
 #. editorial content for the discovery pane.
 #: src/olympia/discovery/strings.jinja2:612
@@ -5973,7 +5973,7 @@ msgstr "Verkrijg de muisscrollbalk die u altijd al wilde – geef de breedte en 
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1020
 msgid "Mask your email to protect your identity & prevent junk mail. New updates make Firefox Relay even easier to use."
-msgstr "Maskeer uw e-mailadres om uw identiteit te beschermen en ongewenste berichten te voorkomen. Nieuwe updates maken Firefox Relay nog gebruiksvriendelijker."
+msgstr "Maskeer uw e-mailadres om uw identiteit te beschermen en spamberichten te voorkomen. Nieuwe updates maken Firefox Relay nog gebruiksvriendelijker."
 
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1023
