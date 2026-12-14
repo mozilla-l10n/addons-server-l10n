@@ -3660,7 +3660,7 @@ msgstr "Phiên bản này tương thích với những ứng dụng nào?"
 
 #: src/olympia/devhub/templates/devhub/addons/submit/upload.html:69
 msgid "Administrative overrides"
-msgstr ""
+msgstr "Ghi đè bởi quản trị viên"
 
 #: src/olympia/devhub/templates/devhub/addons/submit/upload.html:82
 msgid "Create a Theme Version"
@@ -4049,7 +4049,7 @@ msgstr "Xem lại chính sách và quy tắc"
 
 #: src/olympia/devhub/templates/devhub/includes/agreement.html:13
 msgid "(Addendum for Enterprise Add-ons)"
-msgstr ""
+msgstr "(Phụ lục dành cho các tiện ích bổ sung dành cho doanh nghiệp)"
 
 #: src/olympia/devhub/templates/devhub/includes/agreement.html:18
 msgid "I have read and accept this Agreement and the Rules and Policies"
@@ -6186,12 +6186,12 @@ msgstr "Tăng cường khả năng bảo vệ chống lại các trình theo dõ
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1152
 msgid "Track the time you spend on specific websites and services."
-msgstr ""
+msgstr "Theo dõi thời gian bạn dành cho các trang web và dịch vụ cụ thể."
 
 #. editorial content for the primary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1155
 msgid "Password manager built open-source and end-to-end encrypted."
-msgstr ""
+msgstr "Trình quản lý mật khẩu được xây dựng theo mã nguồn mở và mã hóa đầu cuối."
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1158
@@ -6216,7 +6216,7 @@ msgstr "Gói tiện ích mở rộng khởi đầu"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1168
 msgid "Developer Spotlight: WebBrain"
-msgstr ""
+msgstr "Gương mặt nhà phát triển tiêu biểu: WebBrain"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1170 src/olympia/discovery/strings.jinja2:1172
@@ -6226,7 +6226,7 @@ msgstr "Xem lựa chọn của nhân viên"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1174
 msgid "Read more"
-msgstr ""
+msgstr "Xem thêm"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1177
@@ -6476,7 +6476,7 @@ msgstr "[trạng thái: %s]"
 
 #: src/olympia/files/serializers.py:118
 msgid "This add-on ID is already used by your add-on."
-msgstr ""
+msgstr "Mã ID tiện ích mở rộng này đã được tiện ích mở rộng của bạn sử dụng."
 
 #: src/olympia/files/utils.py:85
 msgid "This upload has already been submitted."
