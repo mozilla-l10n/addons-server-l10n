@@ -2773,15 +2773,15 @@ msgstr "המשתמשים עדיין לא מקבלים את הגרסה החדשה
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "זה צפוי. Firefox בודק אחר עדכונים מעת לעת, כך שבדרך כלל לוקח כ־24 עד 48 שעות עד שגרסה מאושרת תגיע למשתמשים."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "יצירת קשר"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "השאלה שלי לא מכוסה בשאלות הנפוצות לעיל, ואני רוצה לשלוח בקשה לתמיכה."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""

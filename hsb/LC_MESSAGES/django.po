@@ -2749,11 +2749,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Lisćinowe zapiski, wersije a adresowe mjena"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Sym mylnje wersiju zhašał. Móžeće ju wobnowić?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
@@ -2782,7 +2782,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Moja wersija je so schwaliła, ale njeje widźomna"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -2798,7 +2798,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "Adresowe mjeno, kotrež chcu wužiwać, so hižo wužiwa, ale jeho strona so njenamaka"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
@@ -2810,7 +2810,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Wužiwarjo moju nowu wersiju hišće njedóstawaja"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
