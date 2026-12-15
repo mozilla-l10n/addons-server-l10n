@@ -2475,19 +2475,19 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "קישור לשאלה הזו"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "לשאלות רבות יש תשובה מהירה. נא לעיין תחילה בשאלות הנפוצות שלהלן. אם השאלה שלך אינה מופיעה כאן, באפשרותך ליצור איתנו קשר באמצעות הטופס שבסוף הדף זה."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "סקירות וזמני סקירה"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "למה התוספת שלי ממתינה לסקירה ידנית?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
