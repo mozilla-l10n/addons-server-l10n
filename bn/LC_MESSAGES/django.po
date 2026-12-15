@@ -24,15 +24,15 @@ msgstr ""
 
 #: src/olympia/abuse/forms.py:45
 msgid "Invalid email provided."
-msgstr ""
+msgstr "ভুল ইমেইল প্রদান করা হয়েছে।"
 
 #: src/olympia/abuse/forms.py:61
 msgid "Reason for appeal"
-msgstr ""
+msgstr "আপিলের কারণ"
 
 #: src/olympia/abuse/forms.py:63
 msgid "Please explain why you believe that this decision was made in error, and/or does not align with the applicable policy or law."
-msgstr ""
+msgstr "অনুগ্রহ করে ব্যাখ্যা করুন কেন আপনি বিশ্বাস করেন যে এই সিদ্ধান্তটি ত্রুটিপূর্ণ এবং/অথবা প্রযোজ্য নীতিমালা বা আইনের সাথে সামঞ্জস্যপূর্ণ নয়।"
 
 #: src/olympia/abuse/models.py:1174
 msgid "User profile"
