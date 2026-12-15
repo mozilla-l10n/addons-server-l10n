@@ -2529,7 +2529,7 @@ msgstr "Pomoc za rozšěrjenja a drasty dóstać"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Wotkaz na tute prašenje"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
@@ -2537,11 +2537,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Přepruwowanja a časy přepruwowanjow"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Čehodla mój přidatk na manuelne přepruwowanje čaka?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
@@ -2551,7 +2551,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Kak dołho budźe manuelne přepruwowanje trać?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
@@ -2572,7 +2572,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Najwjace wersijow so signuje a awtomatisce wozjewja, zwjetša za mjeńšiny."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
@@ -2580,7 +2580,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Móžu swoje přepruwowanje pospěšić?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2595,7 +2595,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Kak móžu ze swojim pruwowarjom do zwiska stajić?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""

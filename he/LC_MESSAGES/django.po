@@ -2551,49 +2551,53 @@ msgstr "איך אוכל לשלוח הודעה לסוקר שלי?"
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
-msgstr ""
+msgstr "יש להשתמש באפשרות <strong>תגובה</strong> בהיסטוריית הסקירות. בדף התוספת שלך במרכז המפתחים, יש לפתוח את <strong>ניהול סטטוס וגרסאות</strong> ולהגיב מהיסטוריית הסקירות של הגרסה הרלוונטית."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "סוקרים אינם עוקבים אחר Discourse או אחר דלפק התמיכה, כך שהודעות שיישארו שם לא יגיעו אליהם."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "הגרסה החיה שלי שבורה, והתיקון תקוע בסקירה. מה ניתן לעשות?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"יש להשתמש ב<a href=\"#contact\">טופס ליצירת הקשר למטה</a> כדי להגיש בקשה לסקירה מזורזת. יש לכלול את מזהה התוספת, בערך כמה משתמשים מושפעים ומה לא עובד. נוודא שחומרת הבעיה תהיה גלויה בצד שלנו וננסה "
+"לטפל בסקירה במהירות האפשרית."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "האם יש דרך להימנע מהתור לסקירה ציבורית?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "אם התוספת שלך מיועדת רק למשתמשים שלך, באפשרותך להפיץ אותה באופן עצמאי דרך הערוץ הלא רשום. רוב ההגשות הלא רשומות נחתמות מיד."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
-msgstr ""
+msgstr "גרסאות לא רשומות עדיין יכולות להיבחר לסקירה ידנית אם סורקי האבטחה שלנו מזהים משהו, ובמקרה זה החתימה תתעכב. ושוב, אין בכך כדי להעיד שהתוספת שלך בעייתית."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "מפתחות API, חתימה והעלאות"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "הדוא״ל אישור מפתח ה־API שלי מעולם לא הגיע, או שהגיע ללא קישור"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "יש לבדוק את תיקיית הזבל. אם הודעת הדוא״ל אינה נמצאת שם, יש להמתין מספר שעות ולאחר מכן לבקש הודעה חדשה."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"שימוש במערכת ״Hide My Email״ של Apple עשוי לגרום לכך שההודעות דוא״ל שלנו לא יגיעו אליך. יש לשנות את כתובת הדוא״ל בחשבון ה־Mozilla שלך לכתובת שמקבלת הודעות דוא״ל באופן ישיר, ולאחר מכן לבקש הודעה "
+"חדשה."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
