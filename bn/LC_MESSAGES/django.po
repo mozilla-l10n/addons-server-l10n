@@ -54,16 +54,16 @@ msgstr ""
 
 #: src/olympia/abuse/templates/abuse/appeal.html:10 src/olympia/abuse/templates/abuse/appeal.html:15
 msgid "Appeal reviewer decision"
-msgstr ""
+msgstr "আপিল পর্যালোচকের সিদ্ধান্ত"
 
 #: src/olympia/abuse/templates/abuse/appeal.html:16
 #, python-brace-format
 msgid "Decision {0}"
-msgstr ""
+msgstr "সিদ্ধান্ত {0}"
 
 #: src/olympia/abuse/templates/abuse/appeal.html:20
 msgid "Thank you. Your appeal has been recorded."
-msgstr ""
+msgstr "ধন্যবাদ। আপনার আপিলটি রেকর্ড করা হয়েছে।"
 
 #: src/olympia/abuse/templates/abuse/appeal.html:31
 msgid "OK"
@@ -71,7 +71,7 @@ msgstr ""
 
 #: src/olympia/abuse/templates/abuse/appeal.html:33 src/olympia/abuse/templates/abuse/appeal.html:41
 msgid "Thank you for your report."
-msgstr ""
+msgstr "আপনার রিপোর্টের জন্য ধন্যবাদ।"
 
 #: src/olympia/abuse/templates/abuse/appeal.html:37
 msgid ""
@@ -92,11 +92,11 @@ msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/base_reporter.txt:1
 msgid "Hello,"
-msgstr ""
+msgstr "হ্যালো,"
 
 #: src/olympia/abuse/templates/abuse/emails/base_reporter.txt:7
 msgid "Mozilla Add-ons Team"
-msgstr ""
+msgstr "মোজিলা অ্যাড-অন টিম"
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_appeal_approve.txt:8
 #, python-format
@@ -217,7 +217,7 @@ msgstr "সাহায্য প্রয়োজন?"
 #: src/olympia/accounts/views.py:791
 #, python-format
 msgid "Notification [%s] does not exist"
-msgstr ""
+msgstr "নোটিফিকেশন [%s] এর অস্তিত্ব বিদ্যমান নেই"
 
 #: src/olympia/activity/models.py:42
 #, fuzzy
