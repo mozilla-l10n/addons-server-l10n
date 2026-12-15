@@ -2678,93 +2678,98 @@ msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"לאחר מכן, נא לבדוק במרכז המפתחים אם מופיע באנר בראש הדף המציין כי לא ניתן לשלוח את ההודעות שלנו לכתובת שלך. אם הבאנר מופיע, יש לעקוב אחרי הקישור שלו כדי לעדכן את כתובת הדוא״ל שלך. אם אין באנר, "
+"הודעות הדוא״ל שלנו נשלחו בהצלחה לכתובת שלך. באפשרותך להשתמש בטופס יצירת הקשר למטה כדי לחקור את הבעיה לעומק."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "הגשה חוזרת נותנת לי את ההודעה ״נמצא מזהה תוספת כפול״"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
-msgstr ""
+msgstr "זה צפוי. למרות שהתוספת המקורית מושבתת, הגשה חדשה עם אותו מזהה חסומה, כך שהגשה חוזרת לא תעקוף אותה. הערעור הוא הדרך הנכונה."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "לא ניתן לעשות שימוש חוזר במזהים שהיו שייכים לתוספת שנמחקה. יש השתמש במזהה חדש במניפסט שלך."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "התוספת שלי ספגה מבול של סקירות מזויפות של כוכב אחד"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"פרץ פתאומי של סקירות שליליות שכמעט זהות אחת לשניה נראה כמו מתקפה מתואמת, לא משוב אמיתי. יש לדווח על כל אחת מהן באמצעות האפשרות <strong>סימון בדגל</strong> בסקירה, כדי שהן יגיעו לאנשים הנכונים."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "רישומים, גרסאות ו־slugs"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "מחקתי גרסה בטעות. האם באפשרותכם לשחזר אותה?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "לא, ואנחנו מצטערים. מחיקת גרסה ב־AMO היא לצמיתות, ולכן תהליך המחיקה מזהיר על כך פעמיים לפני האישור."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "מספר הגרסה נשאר נעול לאחר מכן, כך שלא ניתן להעלות אותה מחדש."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "העליתי לערוץ הפרטי (ולא רשום) אבל רציתי שתהיה ציבורית"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "לא ניתן להעביר העלאה קיימת בין ערוצים. יש להעלות גרסה חדשה לערוץ המופיע ברשימה של אותה התוספת, והיא תהפוך לציבורית לאחר שתעבור סקירה."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "הסתרתי את התוספת שלי ועכשיו אין באפשרותי לגרום לה להיות גלויה שוב"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
-msgstr ""
+msgstr "ניתן להפוך תוספת לגלויה רק כאשר יש לה גרסה מאושרת בערוץ הרשום. אם הגרסה החדשה שלך עדיין ממתינה לסקירה, האפשרות תישאר לא זמינה עד להשלמת הסקירה."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "הגרסה שלי אושרה, אך היא אינה גלויה"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"ראשית, יש לבדוק לאיזה ערוץ הגשת את הגרסה. בדף מרכז המפתחים של התוספת שלך, יש לפתוח את <strong>ניהול סטטוס וגרסאות</strong>. גרסאות שנשלחו להפצה <strong>בעצמך</strong> (הערוץ הלא רשום) נחתמות עבורך "
+"להפצה עצמית, ולעולם אינן מוצגות ב־AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
-msgstr ""
+msgstr "אם זה המצב, לא ניתן להעביר את הגרסה לרישום הציבורי. יש להעלות גרסה חדשה עם מספר גרסה גבוה יותר, ולבחור <strong>באתר זה</strong> כשתופיע שאלה כיצד להפיץ אותה. היא תופיע ב־AMO לאחר שתאושר."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "ה־slug שאני רוצה אומר שהוא תפוס, אבל הדף שלו לא נמצא"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
-msgstr ""
+msgstr "דף שלא נמצא לא אומר שה־slug פנוי. הם נשארים שמורים על־ידי התוספת שמכילה אותם, לרבות תוספות שאינן רשומות, לא שלמות או מושבתות."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "בדרך כלל אנחנו לא לוקחים slug מתוספת של מפתח אחר, אפילו כזה שנראה לא פעיל."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "המשתמשים עדיין לא מקבלים את הגרסה החדשה שלי"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
