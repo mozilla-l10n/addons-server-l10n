@@ -2691,158 +2691,173 @@ msgstr "Создайте новый аккаунт Mozilla, подтвердит
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "В Центре разработчика откройте страницу редактирования дополнения и перейдите в раздел <strong>Управление авторами &amp; Лицензия</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Добавить новый аккаунт в качестве автора."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Когда новый аккаунт появится, удалите старый."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Повторите эти действия для каждого дополнения."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "С моего адреса электронной почты не разрешено отправлять дополнения"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
+"Отправка с некоторых почтовых доменов запрещена. Если вы считаете, что ваш домен заблокировали по ошибке, обратитесь к нам через <a href=\"#contact\">форму обратной связи ниже</a>, указав свой адрес"
+" электронной почты и идентификатор пользователя, и мы разберёмся."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "Отключённые, отклонённые и обжалование"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "Моё дополнение отключили или отклонили. Как обжаловать это решение?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "Вам должно было прийти письмо с объяснением причины и ссылкой для обжалования решения. Перейдите по этой ссылке, и команда рассмотрит вашу апелляцию."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "Чтобы отправить изменения или примечания на повторную проверку, воспользуйтесь разделом <strong>Управление статусом &amp; Версии</strong> на странице дополнения в Центре разработчика."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "Я вообще не получил письма"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Сначала проверьте, что на ваш адрес эл. почты приходят другие электронные письма, и поищите в папке «Спам»."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Затем проверьте Центр разработчиков на наличие баннера в верхней части страницы, сообщающего, что наши электронные письма не могут быть доставлены на ваш адрес. Если вы его увидите, перейдите по его"
+" ссылке, чтобы обновить свой адрес эл. почты. Если баннера нет, наши письма были успешно отправлены на ваш адрес. Вы можете использовать контактную форму ниже для дальнейшего расследования этой "
+"проблемы."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "При повторной отправке появляется сообщение «Обнаружен повторяющийся идентификатор дополнения»"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"Так и должно быть. Пока исходное дополнение отключено, отправка нового дополнения с тем же идентификатором блокируется, поэтому повторная отправка не поможет обойти ограничение. Правильный путь — "
+"подать апелляцию."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "Идентификаторы удалённого дополнения также нельзя использовать повторно. Укажите в манифесте новый идентификатор."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Моё дополнение завалили фальшивыми отзывами с одной звездой"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"Внезапный поток почти одинаковых негативных отзывов похож на скоординированную атаку, а не на реальные отклики. Сообщите о каждом из них с помощью функции <strong>Пожаловаться</strong> в отзыве, "
+"чтобы информация попала к нужным специалистам."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Листинги, версии и слаги"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Я случайно удалил версию. Можете её восстановить?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Нет, к сожалению. Удаление версии на AMO необратимо, поэтому перед подтверждением вы дважды увидите соответствующее предупреждение."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "После этого номер версии блокируется, поэтому повторно загрузить её не получится."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Я загрузил дополнение в приватный (непубличный) канал, хотя хотел опубликовать его для всех"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Нельзя перенести уже загруженную версию в другой канал. Загрузите новую версию того же дополнения в указанный канал, и после успешной проверки она станет общедоступной."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Я скрыл своё дополнение и теперь не могу снова сделать его видимым"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
-msgstr ""
+msgstr "Дополнение можно сделать видимым, только если в указанном канале есть одобренная версия. Если новая версия ещё ожидает проверки, эта возможность станет доступна лишь после её завершения."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Моя версия одобрена, но её не видно"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Сначала проверьте, в какой канал была отправлена версия. На странице дополнения в Центре разработчика откройте раздел <strong>Управление статусом &amp; Версии</strong>. Версии, отправленные для "
+"распространения <strong>самостоятельно</strong> (через канал без публикации), подписываются для самостоятельного распространения и никогда не отображаются на AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"В этом случае версию нельзя опубликовать в общем каталоге. Загрузите новую версию с более высоким номером и при выборе способа распространения укажите <strong>На этом сайте</strong>. После одобрения"
+" она появится на AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "Нужный мне слаг помечен как занятый, но соответствующая страница не найдена"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Если страница не найдена, это ещё не значит, что её идентификатор свободен. Идентификаторы остаются зарезервированными за соответствующими дополнениями, в том числе не опубликованными в каталоге, "
+"незавершёнными или отключёнными."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Как правило, мы не передаём идентификатор дополнения другого разработчика, даже если это дополнение кажется неактивным."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Моя новая версия пока недоступна пользователям"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Это нормально. Firefox периодически проверяет наличие обновлений, поэтому одобренная версия обычно становится доступна пользователям в течение 24–48 часов."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Связаться с нами"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "В приведённом выше разделе часто задаваемых вопросов нет ответа на мой вопрос, поэтому я хочу обратиться в службу поддержки."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
