@@ -2509,35 +2509,39 @@ msgstr "Získejte podporu pro rozšíření a motivy"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Odkaz na tento dotaz"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "Mnoho otázek má rychlou odpověď. Podívejte se prosím nejprve na často kladené otázky níže. Pokud tam nejsou, můžete nás kontaktovat pomocí formuláře na konci této stránky."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Recenze a časy kontrol"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Proč můj doplněk čeká na ruční kontrolu?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Všechny příspěvky procházejí automatizovanými kontrolami, které pomáhají udržet náš ekosystém v bezpečí. Některé odeslané položky jsou pak přidány do fronty pro ruční kontrolu, kde si může skutečná "
+"osoba prohlédnout, například když naše kontroly naleznou něco, co potřebuje blíže prozkoumání."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Jak dlouho bude ruční kontrola trvat?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"V tuto chvíli nemáme pevně daný čas a je nám za to líto. Jsme svědky velkého přílivu nových příspěvků, z nichž mnohé jsou škodlivých. Proto může ruční kontrola trvat od několika dnů do několika "
+"týdnů."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2545,22 +2549,25 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"U konkrétního doplňku nemůžeme uvést datum. O tom, co se právě děje, a co pro to děláme, jsme psali zde: <a href=\"%(url)s\" %(external_link_attrs)s>Důležitá aktualizace: Řešení dlouhé doby ruční "
+"kontroly</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Bude každá aktualizace, kterou publikuji, projít procesem ruční kontroly?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Většina verzí je podepsána a publikována automaticky, obvykle během několika minut."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Pro osobu jsou odloženy pouze příspěvky, které jsou označeny jako kontrolní znak. První přidání od nového vývojáře má větší šanci získat tento vzhled než rutinní aktualizace, které budou následovat."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Mohu kontrolu zrychlit?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2568,241 +2575,261 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Jedna věc, která opravdu pomáhá, je vložení zdrojového kódu spolu s budovacím skriptem, který redaktor může spustit, aby přesně reprodukoval váš balíček. Tento průvodce vás provede tímto: <a "
+"href=\"%(url)s\" %(external_link_attrs)s>Pomůžete nám s procesem kontroly zdrojového kódu, přidáním scénáře pro AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Nahrání nových verzí, opětovné přidání nebo opakovaná kontrola neposune doplněk ve frontě."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Jak mohu napsat svému redaktorovi?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Použijte funkci <strong>Odpovědět</strong> v historii recenzí. Na stránce doplňku v Centru pro vývojáře otevřete <strong>Správa stavu &amp; Verze</strong>a odpovídejte z historie recenzí příslušné "
+"verze."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Redaktoři nemonitorují Discourse ani podporu, takže se k nim zprávy, které tam zůstali, nedostanou."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Moje aktuální verze je rozbitá a oprava zaseká v kontrole. Co mám dělat?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Pro odeslání žádosti o urychlenou kontrolu použijte <a href=\"#contact\">kontaktní formulář níže</a>. Uveďte ID doplňku a počet uživatelů, kterých se to týká. Ujistíme se, že je dopad na naší straně"
+" viditelný, a pokusíme se hodnocení vyřešit co nejrychleji."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Existuje způsob, jak se vyhnout veřejné frontě na schválení?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Pokud je váš doplněk určen pouze pro vaše vlastní uživatele, můžete jej distribuovat skrze neveřejný kanál. Většina neveřejných příspěvků je podepsána rovnou."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
-msgstr ""
+msgstr "Nezveřejněné verze mohou být stále vybrány pro ruční kontrolu, pokud naše bezpečnostní skenery něco označí, a v tom případě s podpisem čeká. Opět, toto není verdikt nad vaším doplňkem."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "API klíče, podepisování a nahrávání"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "E-mail s potvrzením o mém API klíči vůbec nepřišel nebo byl doručen bez odkazu"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Zkontrolujte jednou složku s nevyžádanou poštou. Pokud e-mail nemůžete najít, počkejte několik hodin a poté požádejte o nový."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Pokud používáte službu Hide My Email od společnosti Apple, naše e-maily vám nemusí doručit. Změňte e-mailovou adresu u vašeho účtu Mozilla na adresu, na kterou chcete e-maily přímo přijímat, a poté "
+"si vyžádejte novou e-mailovou adresu."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "Stránka požadavku na API klíč píše: \"V poslední době jste tento formulář odeslali příliš mnohokrát\""
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
-msgstr ""
+msgstr "Opakovaným pokusem o odeslání e-mailu pomalu překročíte povolenou rychlost. Přestaňte prosím znovu odesílat, protože každý pokus prodlužuje čekání. Počkejte několik hodin až jeden den."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Účty"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Jak přesunu své doplňky do nového účtu Mozilly?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Můžete to udělat sami, pokud se stále můžete přihlásit pomocí starého účtu."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Vytvořte nový účet Mozilly, ověřte jeho e-mailovou adresu a nastavte zobrazované jméno."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "V Centru pro vývojáře otevřete stránku pro úpravy doplňku a vyberte možnost <strong>Správa autorů &amp; Licence</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Přidat nový účet jako autora."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Jakmile se zobrazí, odstraňte starý účet."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Opakujte pro každý doplněk."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Má e-mailová adresa nemá povoleno odesílat doplňky"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
+"Odesílání zpráv z některých e-mailových domén je zablokováno. Pokud si myslíte, že byl váš účet zablokován omylem, kontaktujte nás pomocí <a href=\"#contact\">kontaktního formuláře</a> s uvedením "
+"adresy a vašeho uživatelského ID a my se na případ podívat."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "Zakázané, zamítnuté a odvolání"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "Můj doplněk byl zakázán nebo zamítnut. Jak se mohu odvolat?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "Měli byste obdržet e-mail s vysvětlením důvodu a včetně odkazu, jak se proti rozhodnutí odvolat. Použijte prosím tento odkaz a tým jej zkontroluje."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "Pro odeslání změn nebo poznámek k jiné recenzi použijte <strong>Správa stavu &amp; Verze</strong> svého doplňku na stránce centra pro vývojáře."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "Neobdržel(a) jsem žádný e-mail"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Nejprve zkontrolujte, že na vaši e-mailovou adresu dostáváme další e-maily, a podívejte se do složky s nevyžádanou poštou."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Podívejte se v horní části stránky na banner s upozorněním, že naše e-maily nemohou být doručovány na vaši adresu. Pokud ji vidíte, klepněte na odkaz a aktualizujte svou e-mailovou adresu. Pokud zde"
+" žádný banner není, naše e-maily byly úspěšně odeslány na vaši adresu. Pro bližší prošetření problému můžete použít kontaktní formulář níže."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Po opětovném odeslání hlášení „Nalezeno duplicitní ID doplňku“"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
-msgstr ""
+msgstr "Toto je očekáváno. Po dobu, kdy je zakázán původní doplněk, je zablokováno přidání nového doplňku se stejným ID, takže opětovné přidání se nevynechá. Odvolání je správná cesta."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "ID, které patřilo smazanému doplňku, také nemohou být znovu použity. Použijte v manifestu nové ID."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Můj doplněk byl zasažen záplavou falešných recenzí s jednou hvězdičkou"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"Náhlý příval téměř stejných negativních recenzí vypadá jako koordinovaný útok, nikoliv skutečná zpětná vazba. Nahlaste je pomocí možnosti <strong>Označit</strong> u recenze, ať se dostanou ke "
+"správným lidem."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Výpis, verze a slugs"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Omylem jsem smazal verzi. Můžete ji obnovit?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Ne a omlouváme se. Smazání verze na AMO je trvalé, proto vás na ně při smazání dvakrát upozorní."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "Číslo verze zůstává uzamčeno, takže ho nelze znovu nahrát."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Nahrál jsem do soukromého (neveřejného) kanálu, ale chci, aby byl veřejný"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Stávající nahrávání nelze přepínat mezi kanály. Nahrajte novou verzi stejného doplňku na uvedený kanál a bude veřejná, jakmile projde kontrolou."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Skryl(a) jsem svůj doplněk a nyní jej nemohu znovu nastavit jako viditelný"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Můžete nastavit doplněk jako viditelný pouze v případě, že má schválenou verzi v uvedeném kanálu. Pokud vaše nová verze stále čeká na kontrolu, zůstane volba nedostupná, dokud nebude kontrola "
+"dokončena."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Má verze byla schválena, ale není viditelná"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Nejprve zkontrolujte, kterému kanálu jste verzi nahráli. Na stránce doplňku pro vývojáře otevřete <strong>Správa stavu &amp; Verze</strong>. Verze odeslané k distribuci <strong>Sama o sobě</strong> "
+"(neveřejný kanál) jsou podepsány k distribuci a nikdy nejsou na AMO zobrazeny."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"Pokud je tomu tak, verzi nelze přesunout do veřejné stránky. Nahrajte novou verzi s vyšším číslem verze a při dotazu jak ji distribuovat zvolte <strong>Na této stránce</strong>. Na AMO se objeví "
+"jakmile bude schválen."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "URL, které chci říci, že je přejato, ale jeho stránka nebyla nalezena"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
-msgstr ""
+msgstr "Nenalezená stránka ještě neznamená, že je slug volný. Slugy zůstávají rezervovány vlastním doplňkem, včetně těch neveřejných, nekompletních nebo zakázaných."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Z doplňku jiného vývojáře obvykle nestahujeme žádnou chybu, a to ani z doplňku, který vypadá jako neaktivní."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Uživatelé mou novou verzi zatím nesbírají"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Toto je očekáváno. Firefox pravidelně kontroluje dostupnost aktualizací, takže obvykle trvá okolo 24 až 48 hodin, než se schválená verze dostane k uživatelům."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Kontakt"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Má otázka není pokryta FAQ výše, a proto chci poslat žádost o podporu."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""

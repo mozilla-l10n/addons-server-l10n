@@ -2508,35 +2508,41 @@ msgstr "Ondersteuning voor extensies en thema’s verkrijgen"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Koppeling naar deze vraag"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Veel vragen hebben een snel antwoord. Controleer eerst de veelgestelde vragen hieronder. Als de uwe er niet tussen staat, kunt u contact met ons opnemen via het formulier aan het einde van deze "
+"pagina."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Beoordelingen en beoordelingstijden"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Waarom wacht mijn add-on op handmatige beoordeling?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Alle inzendingen doorlopen geautomatiseerde controles die helpen ons ecosysteem veilig te houden. Sommige inzendingen worden vervolgens toegevoegd aan de wachtrij voor handmatige beoordeling, zodat "
+"ze kunnen worden bekeken, bijvoorbeeld wanneer onze controles iets vinden dat nader moet worden bekeken."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Hoe lang duurt een handmatige beoordeling?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"We hebben op dit moment geen vaste doorlooptijd, en dat spijt ons. We zien een grote toestroom van nieuwe inzendingen, veelal kwaadwillend, dus een handmatige beoordeling kan van enkele dagen tot "
+"enkele weken duren."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2544,22 +2550,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Voor een specifieke add-on kunnen we geen datum geven. We schreven hier over wat er gebeurde en wat we eraan doen: <a href=\"%(url)s\" %(external_link_attrs)s>Belangrijke update: de lange handmatige"
+" beoordelingstijden worden aangepakt</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Doorloopt elke update die ik publiceer het handmatige beoordelingsproces?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "De meeste versies worden automatisch ondertekend en gepubliceerd, meestal binnen enkele minuten."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Alleen inzendingen die door onze cheques worden gemarkeerd, worden voor een persoon opzij gezet. De kans dat een eerste inzending van een nieuwe ontwikkelaar dat doet, is groter dan de routinematige"
+" updates die erop volgen."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Kan ik mijn beoordeling versnellen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2567,241 +2577,269 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Het enige dat echt helpt, is uw broncode opnemen, met een buildscript dat de beoordelaar kan uitvoeren om uw pakket exact te reproduceren. Deze gids leidt u erdoorheen: <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Help ons broncodebeoordelingsproces, voeg een build voor AMO-script toe</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Door herhaaldelijk nieuwe versies te uploaden, opnieuw in te dienen of op te volgen, wordt een add-on niet hoger in de wachtrij geplaatst."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Hoe stuur ik mijn beoordelaar een bericht?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"De functie <strong>Beantwoorden</strong> in de beoordelingsgeschiedenis gebruiken. Open op de pagina van uw add-on in de Ontwikkelaarshub <strong>Status beheren &amp; Versies</strong> en antwoord "
+"vanuit de beoordelingsgeschiedenis van de relevante versie."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Beoordelaars houden Discourse of de ondersteuningsdesk niet in de gaten, dus berichten die daar worden achtergelaten zullen hen niet bereiken."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Mijn liveversie is defect, en de oplossing blijft beoordelen. Wat kan ik doen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Gebruik het <a href=\"#contact\">contactformulier hieronder</a> om een versneld beoordelingsverzoek in te dienen. Voeg de add-on-ID toe, ongeveer hoeveel gebruikers het betreft en wat niet werkte. "
+"We zullen ervoor zorgen dat de impact aan onze kant zichtbaar is en proberen de beoordeling zo snel mogelijk af te handelen."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Is er een manier om de openbare beoordelingswachtrij te vermijden?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Als uw add-on alleen voor uw eigen gebruikers is, kunt u deze zelf verspreiden via het niet-vermelde kanaal. De meeste niet-vermelde inzendingen worden direct ondertekend."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"Niet-vermelde versies kunnen nog steeds worden opgehaald voor handmatige beoordeling als onze beveiligingsscanners iets markeren, en ondertekening in dat geval wacht. Nogmaals, dat is geen oordeel "
+"over uw add-on."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "API-sleutels, ondertekening en uploads"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "De bevestigingsmail van mijn API-sleutel is nooit aangekomen, of zonder koppeling aangekomen"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Controleer uw spammap eens. Als u het e-mailbericht niet kunt vinden, wacht dan een paar uur en vraag dan een nieuw aan."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Als u de Relay Mijn e-mail verbergen van Apple gebruikt, kan het zijn dat onze e-mailberichten u niet bereiken. Wijzig het e-mailadres van uw Mozilla-account naar een account waarmee u "
+"e-mailberichten rechtstreeks ontvangt en vraag vervolgens een nieuw e-mailbericht aan."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "De API-sleutelaanvraagpagina meldt: ‘U hebt dit formulier de laatste tijd te vaak ingediend’"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
 msgstr ""
+"Opnieuw proberen terwijl het e-mailbericht langzaam is, overschrijdt een snelheidslimiet. Stop met het opnieuw indienen, aangezien elke poging de wachttijd verlengt. Wacht enkele uren tot een dag."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Accounts"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Hoe verplaats ik mijn add-ons naar een nieuwe Mozilla-account?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "U kunt het zelf doen, zolang u zich nog kunt aanmelden bij de oude account."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Maak de nieuwe Mozilla-account aan, verifieer het e-mailadres en stel een weergavenaam in."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "Open in de Ontwikkelaarshub de bewerkingspagina van uw add-on en ga naar <strong>Schrijvers &amp; beheren Licentie</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Voeg de nieuwe account toe als schrijver."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Verwijder de oude account zodra deze verschijnt."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Herhaal dit voor elke add-on."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Mijn e-mailadres mag geen add-ons indienen"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
+"Sommige e-maildomeinen kunnen niet worden ingediend. Als u denkt dat uw account ten onrechte is geblokkeerd, neem dan contact met ons op via het <a href=\"#contact\">contactformulier hieronder</a> "
+"en vermeld het adres en uw gebruikers-ID, en we zullen het onderzoeken."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "Uitgeschakeld, afgewezen en bezwaarschriften"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "Mijn add-on is uitgeschakeld of afgewezen. Hoe kan ik bezwaar maken?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "U hebt een e-mailbericht ontvangen met een uitleg van de reden en een koppeling om in beroep te gaan tegen de beslissing. Gebruik die koppeling, en het team zal deze beoordelen."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "Gebruik <strong>Status beheren &amp; om wijzigingen of opmerkingen voor beoordeling te verzenden Versies</strong> op de Ontwikkelaarshub-pagina van uw add-on."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "Ik heb helemaal geen e-mailbericht ontvangen"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Controleer eerst of uw e-mailadres andere e-mailberichten ontvangt en kijk in uw map Ongewenst."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Controleer dan de Ontwikkelaarshub voor een banner bovenaan de pagina die zegt dat onze e-mailberichten niet op uw adres kunnen worden afgeleverd. Als u dit ziet, volg dan de koppeling om uw "
+"e-mailadres bij te werken. Als er geen banner is, zijn onze e-mailberichten met succes naar uw adres verzonden. U kunt het onderstaande contactformulier gebruiken om het probleem verder te "
+"onderzoeken."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Opnieuw indienen geeft ‘Dubbele add-on-ID gevonden’"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"Dit wordt verwacht. Hoewel de oorspronkelijke add-on is uitgeschakeld, wordt een nieuwe inzending met dezelfde ID geblokkeerd, dus een nieuwe indiening zal de add-on niet omzeilen. Het beroep is de "
+"juiste weg."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "ID’s die bij een verwijderde add-on hoorden kunnen ook niet opnieuw worden gebruikt. Gebruik een nieuwe ID in uw manifest."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Mijn add-on werd getroffen door een stroom van valse éénsterbeoordelingen"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"Een plotselinge uitbarsting van bijna identieke negatieve beoordelingen lijkt op een gecoördineerde aanval, niet op echte feedback. Rapporteer ze allemaal via de optie <strong>Markeren</strong> bij "
+"de beoordeling, zodat ze de juiste mensen bereiken."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Listings, versies en identificatoren"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Ik heb per ongeluk een versie verwijderd. Kunt u deze herstellen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Nee, en dat spijt ons. Het verwijderen van een versie op AMO is blijvend, daarom waarschuwt het verwijderingsproces er twee keer voor voordat u bevestigt."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "Het versienummer blijft daarna vergrendeld, dus u kunt het niet opnieuw uploaden."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Ik heb naar het privékanaal (niet vermeld) geüpload, maar wilde het openbaar maken"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Een bestaande upload kan niet tussen kanalen worden omgeschakeld. Upload een nieuwe versie naar het vermelde kanaal van dezelfde add-on, en deze wordt na beoordeling openbaar."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Ik heb mijn add-on verborgen en kan deze nu niet meer zichtbaar maken"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"U kunt een add-on alleen zichtbaar maken als deze een goedgekeurde versie in het vermelde kanaal heeft. Als uw nieuwe versie nog op beoordeling wacht, blijft de optie niet beschikbaar totdat die "
+"beoordeling is voltooid."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Mijn versie is goedgekeurd, maar deze is niet zichtbaar"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Controleer eerst bij welk kanaal u de versie hebt ingediend. Open op de Ontwikkelaarshubpagina van uw add-on <strong>Status beheren &amp; Versies</strong>. Versies die <strong>Op uw eigen</strong> "
+"(het niet-vermelde kanaal) worden verspreid voor verspreiding, worden ondertekend voor uzelf distribueren, en worden nooit op AMO getoond."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"Als dat het geval is, kan de versie niet naar de openbare lijst worden verplaatst. Upload een nieuwe versie met een hoger versienummer, en kies <strong>Op deze website</strong> wanneer u wordt "
+"gevraagd hoe u deze wilt verspreiden. Deze verschijnt op AMO zodra deze is goedgekeurd."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "De gewenste slug zegt dat deze in gebruik is, maar de pagina ervan is niet gevonden"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Een pagina die niet is gevonden, betekent niet dat de identificator vrij is. Slugs blijven gereserveerd door de add-on die ze bevat, inclusief add-ons die niet worden vermeld, onvolledig of "
+"uitgeschakeld."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Over het algemeen verwijderen we geen slug van een add-on van een andere ontwikkelaar, zelfs niet van een add-on die er inactief uitziet."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Gebruikers ontvangen mijn nieuwe versie nog niet"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Dit wordt verwacht. Firefox controleert periodiek op updates, dus het duurt meestal ongeveer 24 tot 48 uur voordat een goedgekeurde versie gebruikers bereikt."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Contact"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Mijn vraag valt niet onder de bovenstaande FAQ, en ik wil een ondersteuningsverzoek indienen."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
