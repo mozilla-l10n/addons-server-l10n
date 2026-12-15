@@ -2665,7 +2665,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Κλειδιά API, υπογραφή και μεταφορτώσεις"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
@@ -2717,7 +2717,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Επαναλάβετε τη διαδικασία για κάθε πρόσθετο."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
@@ -2731,7 +2731,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "Απενεργοποιήσεις, απορρίψεις και ενστάσεις"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
