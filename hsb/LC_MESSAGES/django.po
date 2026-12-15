@@ -2667,7 +2667,7 @@ msgstr "Móžeće to sam činić, dołhož móžeće so hišće pola stareho kon
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Załožće nowe konto Mozilla, přepruwujće jeho e-mejlowu adresu a postajće pokazowanske mjeno."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
@@ -2765,7 +2765,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Sym do priwatneho (njenalistowaneho) kanala nahrał, ale sym zjawny kanal chcył"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."

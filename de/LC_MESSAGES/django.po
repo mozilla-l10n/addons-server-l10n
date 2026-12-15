@@ -2755,112 +2755,129 @@ msgstr "Ich habe gar keine E-Mail bekommen"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Prüfen Sie zunächst, ob andere E-Mails an Ihre E-Mail-Adresse zugestellt werden, und kontrollieren Sie Ihren Spam-Ordner."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Prüfen Sie anschließend, ob oben im Entwickler-Hub ein Banner darauf hinweist, dass unsere E-Mails nicht an Ihre Adresse zugestellt werden können. Falls es angezeigt wird, öffnen Sie den darin "
+"enthaltenen Link, um Ihre E-Mail-Adresse zu aktualisieren. Ist kein Banner vorhanden, wurden unsere E-Mails erfolgreich an Ihre Adresse gesendet. Über das unten stehende Kontaktformular können Sie "
+"das Problem gerne weiter untersuchen lassen."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Beim erneuten Einreichen erhalte ich die Meldung „Doppelte Add-on-ID gefunden“"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"Das ist so vorgesehen. Solange das ursprüngliche Add-on deaktiviert ist, wird eine neue Einreichung mit derselben ID blockiert. Eine erneute Einreichung kann diese Sperre daher nicht umgehen. Der "
+"richtige Weg ist ein Einspruch."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "Auch IDs gelöschter Add-ons können nicht erneut verwendet werden. Verwenden Sie in Ihrem Manifest eine neue ID."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Mein Add-on wurde mit gefälschten Ein-Stern-Bewertungen überschwemmt"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"Eine plötzliche Welle nahezu identischer negativer Bewertungen deutet auf einen koordinierten Angriff statt auf echtes Feedback hin. Melden Sie jede einzelne über die Option "
+"<strong>Markieren</strong> bei der jeweiligen Bewertung, damit sie an die zuständigen Personen weitergeleitet wird."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Einträge, Versionen und Adressnamen"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Ich habe versehentlich eine Version gelöscht. Können Sie sie wiederherstellen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Nein, das tut uns leid. Das Löschen einer Version auf AMO kann nicht rückgängig gemacht werden. Deshalb werden Sie vor der Bestätigung zweimal darauf hingewiesen."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "Die Versionsnummer ist anschließend gesperrt und kann daher nicht erneut hochgeladen werden."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Ich habe das Add-on im privaten (nicht gelisteten) Kanal hochgeladen, wollte es aber öffentlich veröffentlichen"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
 msgstr ""
+"Ein bereits vorhandener Upload kann nicht in einen anderen Kanal verschoben werden. Laden Sie eine neue Version desselben Add-ons in den angegebenen Kanal hoch. Nach erfolgreicher Überprüfung wird "
+"sie veröffentlicht."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Ich habe mein Add-on ausgeblendet und kann es jetzt nicht wieder einblenden"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Ein Add-on kann nur sichtbar gemacht werden, wenn im aufgeführten Kanal eine genehmigte Version vorliegt. Falls Ihre neue Version noch geprüft wird, bleibt diese Option bis zum Abschluss der Prüfung"
+" nicht verfügbar."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Meine Version wurde genehmigt, wird aber nicht angezeigt"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Prüfen Sie zunächst, über welchen Kanal Sie die Version eingereicht haben. Öffnen Sie dazu auf der Entwicklerseite Ihres Add-ons <strong>Status &amp; Versionen verwalten</strong>. Versionen, die zur"
+" Verbreitung <strong>Auf eigene Faust</strong> (über den nicht gelisteten Kanal) eingereicht werden, werden für die eigenständige Verteilung signiert und niemals auf AMO angezeigt."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"In diesem Fall kann die Version nicht in die öffentliche Auflistung übernommen werden. Laden Sie eine neue Version mit einer höheren Versionsnummer hoch und wählen Sie bei der Frage nach der "
+"Verteilung <strong>Auf dieser Website</strong>. Nach der Freigabe wird sie auf AMO angezeigt."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "Der gewünschte Adressname ist angeblich bereits vergeben, aber die zugehörige Seite ist nicht auffindbar"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Wenn eine Seite nicht gefunden wird, bedeutet das nicht, dass der Adressname verfügbar ist. Adressnamen bleiben für das jeweilige Add-on reserviert, auch wenn dieses nicht gelistet, unvollständig "
+"oder deaktiviert ist."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "In der Regel entziehen wir einem Add-on eines anderen Entwicklers keinen Adressnamen, selbst wenn es inaktiv zu sein scheint."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Meine neue Version ist für Benutzer noch nicht verfügbar"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Das ist normal. Firefox sucht regelmäßig nach Updates, daher dauert es in der Regel etwa 24 bis 48 Stunden, bis eine freigegebene Version bei den Nutzern ankommt."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Kontakt"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Meine Frage wird in den obigen FAQ nicht beantwortet, und ich möchte eine Supportanfrage stellen."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
