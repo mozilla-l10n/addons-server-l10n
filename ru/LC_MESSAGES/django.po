@@ -2528,35 +2528,40 @@ msgstr "Получите поддержку для расширений и те�
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Ссылка на этот вопрос"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Многие вопросы имеют быстрый ответ. Пожалуйста, сначала ознакомьтесь с часто задаваемыми вопросами ниже. Если ваш не покрывается, вы можете связаться с нами, используя форму в конце этой страницы."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Отзывы и время проверок"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Почему мое дополнение ожидает проверки вручную?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Все отправленные материалы проходят автоматические проверки, помогающие поддерживать безопасность нашей экосистемы. Некоторые из них затем попадают в очередь на ручную проверку специалистом — "
+"например, если автоматические проверки обнаруживают что-то, требующее более пристального внимания."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Сколько времени займёт ручная проверка?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Сейчас у нас нет зафиксированного времени обработки, и мы сожалеем об этом. Мы видим большой приток новых представлений, многие из которых вредоносны, поэтому проверка вручную может занять от "
+"нескольких дней до нескольких недель."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2564,22 +2569,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Мы не можем дать дату для конкретного дополнения. Мы писали о том, что происходит и что мы делаем, здесь: <a href=\"%(url)s\" %(external_link_attrs)s>Важное обновление: уменьшено количество времени,"
+" требуемое для проверки вручную</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Будет ли каждое опубликованное мною обновление подвергаться проверке вручную?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Большинство версий подписываются и публикуются автоматически, обычно в течение нескольких минут."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"На ручную проверку направляются только те материалы, в которых наши проверки выявили возможные проблемы. Первая публикация нового разработчика с большей вероятностью попадёт на такую проверку, чем "
+"последующие плановые обновления."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Могу ли я ускорить проверку?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2587,86 +2596,98 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Что действительно помогает, так это предоставление исходного кода вместе со скриптом сборки, который проверяющий сможет запустить, чтобы в точности воспроизвести ваш пакет. Подробные инструкции "
+"приведены в этом руководстве: <a href=\"%(url)s\" %(external_link_attrs)s>Упростите проверку исходного кода: добавьте скрипт сборки для AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Загрузка новых версий, повторная отправка или повторное отслеживание не перемещает дополнение вверх по очереди."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Как мне отправить сообщение проверяющему?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Воспользуйтесь функцией <strong>Ответить</strong> в истории проверок. На странице дополнения в Центре разработчика откройте раздел <strong>Управление статусом и версиями</strong> и ответьте через "
+"историю проверки нужной версии."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Проверяющие не следят за сообщениями в Discourse и службе поддержки, поэтому обращения через эти каналы до них не дойдут."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Моя опубликованная версия не работает, а исправление всё ещё ожидает проверки. Что мне делать?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Чтобы запросить ускоренную проверку, воспользуйтесь <a href=\"#contact\">формой обратной связи ниже</a>. Укажите идентификатор дополнения, примерное число затронутых пользователей и опишите "
+"возникшую проблему. Мы учтём масштаб последствий и постараемся провести проверку как можно скорее."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Можно ли не ждать проверки перед публикацией?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Если дополнение предназначено только для ваших пользователей, вы можете распространять его самостоятельно через канал без публикации. Большинство таких дополнений подписываются сразу."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"Версии, не представленные в каталоге, всё равно могут быть направлены на ручную проверку, если наши сканеры безопасности обнаружат что-то подозрительное. В таком случае подписание будет "
+"приостановлено. Ещё раз: это не означает, что ваше дополнение признано небезопасным."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Ключи API, подписание и загрузка"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "Письмо с подтверждением ключа API не пришло или в нём не было ссылки"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Проверьте папку «Спам». Если письма там нет, подождите несколько часов, а затем запросите его повторно."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Если вы пользуетесь функцией Apple «Скрыть e-mail», наши письма могут до вас не доходить. Укажите в аккаунте Mozilla адрес эл. почты, на который письма доставляются напрямую, а затем запросите новое"
+" письмо."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "На странице запроса ключа API указано: «За последнее время вы отправляли эту форму слишком много раз»"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
 msgstr ""
+"Повторные попытки при задержке доставки письма приводят к срабатыванию ограничения частоты запросов. Не отправляйте запрос снова: каждая попытка увеличивает время ожидания. Подождите от нескольких "
+"часов до суток."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Аккаунты"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Как перенести дополнения в новый аккаунт Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Вы можете сделать это сами, если у вас ещё есть возможность войти в старый аккаунт."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Создайте новый аккаунт Mozilla, подтвердите адрес эл. почты и укажите отображаемое имя."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
