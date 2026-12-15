@@ -2631,7 +2631,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Kluče API, signowanje a nahraća"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
@@ -2659,11 +2659,11 @@ msgstr "Konta"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Kak móžu swoje přidatki do noweho konta Mozilla přesunyć?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Móžeće to sam činić, dołhož móžeće so hišće pola stareho konta přizjewić."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
@@ -2675,19 +2675,19 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Přidajće konto jako awtor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Hdyž so zjewi, wotstrońće stare konto."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Wospjetujće to za kóždy přidatk."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Njeje dowolene, z tutej e-mejlowej adresu přidatk zapodać"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
