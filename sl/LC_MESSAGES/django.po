@@ -2787,8 +2787,6 @@ msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
-"Najprej preverite, na kateri kanal ste oddali različico. Na strani razvojnega središča za dodatek odprite <strong>Upravljanje stanja in Različice</strong>. Različice, poslane za samostojno "
-"razširjanje</strong> (nenavedeni kanal), so podpisane, da jih boste razširjali sami in se na AMO nikoli ne prikazujejo."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""

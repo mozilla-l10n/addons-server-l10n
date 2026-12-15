@@ -2494,39 +2494,41 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"כל ההגשות עוברות בדיקות אוטומטיות המסייעות לשמור על אבטחת הסביבה האקולוגית שלנו. חלק מההגשות מתווספות לתור הסקירה הידנית כדי שאדם אמיתי יוכל לעיין בהן, לדוגמה כאשר הבדיקות שלנו מוצאות משהו הדורש "
+"בדיקה מדוקדקת יותר."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "כמה זמן אורכת סקירה ידנית?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
-msgstr ""
+msgstr "אין לנו זמן תגובה קבוע כרגע, ואנו מצטערים על כך. אנו רואים שטף גדול של הגשות חדשות, רבות מהן זדוניות, כך שסקירה ידנית יכולה להימשך בין מספר ימים למספר שבועות."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
 msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
-msgstr ""
+msgstr "איננו יכולים לתת תאריך עבור תוספת ספציפית. כתבנו על מה שקורה ומה אנחנו עושים בנידון כאן: <a href=\"%(url)s\" %(external_link_attrs)s>עדכון חשוב: טיפול בזמני הסקירה הידניים הארוכים</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "האם כל עדכון שאפרסם יעבור תהליך סקירה ידני?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "רוב הגרסאות נחתמות ומתפרסמות באופן אוטומטי, בדרך כלל תוך דקות."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
-msgstr ""
+msgstr "רק הגשות שהבדיקות שלנו מסמנות, מוקצות עבור אדם מסוים לסקירה ידנית. הגשה ראשונה ממפתח חדש צפויה לקבל סקירה כזו יותר מאשר העדכונים השוטפים הבאים אחריה."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "האם אוכל לזרז את הסקירה שלי?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2534,14 +2536,16 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"הדבר היחיד שעוזר באמת הוא הכללת קוד המקור שלך, עם תסריט בנייה שהסורק יכול להריץ כדי לשחזר את החבילה שלך במדויק. מדריך זה ידריך אותך בתהליך: <a href=\"%(url)s\" %(external_link_attrs)s>עזרו לנו "
+"בתהליך סקירת קוד המקור, הוסיפו תסריט בנייה עבור AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "העלאת גרסאות חדשות, שליחה מחדש או שאלות חוזרות ונשנות לא מקדמות את התוספת בתור לסקירה."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "איך אוכל לשלוח הודעה לסוקר שלי?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
