@@ -2568,7 +2568,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Přeběži kóžda aktualizacija, kotruž wozjewjam, manuelny přepruwowanski proces?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
@@ -2619,7 +2619,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Je móžno, čakanski rynk za zjawne přepruwowanje wobeńć?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
@@ -2635,7 +2635,7 @@ msgstr "Kluče API, signowanje a nahraća"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "Wobkrućenska mejlka za mój kluč API njeje dóšła, abo je bjez wotkaz dóšła"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
@@ -2773,7 +2773,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Sym swój přidatk schował a nětko njemóžu jón zaso pokazać"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
