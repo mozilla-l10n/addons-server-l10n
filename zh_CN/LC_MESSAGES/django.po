@@ -6,9 +6,11 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: addons-server 1.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 16:09+0000\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Pontoon\n"
@@ -104,7 +106,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for taking the time to share more about your concerns.\n"
 "\n"
-"After carefully reviewing your appeal, we found that the earlier decision — that this content adheres to Mozilla's policies (%(policy_document_url)s) — was correct. For that reason we will not be taking action against the account or the content.\n"
+"After carefully reviewing your appeal, we found that the earlier decision — that this content adheres to Mozilla's policies (%(policy_document_url)s) — was correct. For that reason we will not be "
+"taking action against the account or the content.\n"
 "%(manual_reasoning_text)s.\n"
 "\n"
 "Thank you again for helping us keep Mozilla Add-ons safe.\n"
@@ -116,7 +119,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for taking the time to share more about your concerns.\n"
 "\n"
-"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have now removed the content and notified the user. Thank you for helping us get this right.\n"
+"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have now removed the content and "
+"notified the user. Thank you for helping us get this right.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_appeal_takedown_delayed.txt:5
@@ -125,7 +129,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for providing more information about your concerns.\n"
 "\n"
-"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have asked the developer to make changes, and if they do not update their content, we will remove it.\n"
+"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have asked the developer to make "
+"changes, and if they do not update their content, we will remove it.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_content_approve.txt:5
@@ -134,14 +139,15 @@ msgid ""
 "\n"
 "Thank you for taking the time to report %(name)s, at %(target_url)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it adheres to Mozilla's policies (%(policy_document_url)s), so it will not be subject to any moderation action. However, we appreciate you flagging it for us.\n"
+"We reviewed your report and the content in question and found that it adheres to Mozilla's policies (%(policy_document_url)s), so it will not be subject to any moderation action. However, we "
+"appreciate you flagging it for us.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_content_approve.txt:7
 #, python-format
 msgid ""
-"If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the appeal"
-" process, including how to file an appeal for this specific decision."
+"If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the "
+"appeal process, including how to file an appeal for this specific decision."
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon.txt:5
@@ -150,7 +156,8 @@ msgid ""
 "\n"
 "Thank you for taking the time to report the following add-on on Mozilla Add-ons: %(name)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). As a result we have removed the content. We appreciate you helping keep Mozilla Add-ons safe.\n"
+"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). As a result we have removed the content. We appreciate you "
+"helping keep Mozilla Add-ons safe.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon_delayed.txt:5
@@ -159,7 +166,8 @@ msgid ""
 "\n"
 "Thank you for taking the time to report the following add-on on Mozilla Add-ons: %(name)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). We have requested from the developer to make changes, and if they do not resolve the issue, we will remove the content. Thank you for helping keep Mozilla Add-ons safe.\n"
+"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). We have requested from the developer to make changes, and if "
+"they do not resolve the issue, we will remove the content. Thank you for helping keep Mozilla Add-ons safe.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_collection.txt:5
@@ -603,9 +611,10 @@ msgid ""
 "website.</p> <ul> <li>Are you interested in a <a href=\"%(rec)s\">list of featured add-ons</a>?</li> <li> Do you want to <a href=\"%(search)s\">search for add-ons</a>? You may go to the <a "
 "href=\"%(search)s\">search page</a> or just use the search field above. </li> <li> If you prefer to start over, just go to the <a href=\"%(home)s\">add-ons front page</a>. </li> </ul>"
 msgstr ""
-"<h1>非常抱歉，我们找不到您要找的内容。</h1> <p>您请求的页面或文件在我们的网站上没有找到。这可能是因为您点击了一个过期的链接，或者输入了不正确的网址。</p> <ul> <li>如果您是在地址栏里输入的网址，请检查一下确保没有拼写错误。</li> "
-"<li>如果您点击某个链接而来，可能是由于我们的疏忽，请%(open_bug_link)s填报问题%(close_bug_link)s。填报时请提及您是从哪个网址过来的、想访问什么内容，我们将修正此问题。</li> </ul> <p>要不转到网站其他地方逛逛吧。</p> <ul> <li>您对我们的<a href=\"%(rec)s\">精选附加组件</a>有兴趣吗？</li> "
-"<li>您想<a href=\"%(search)s\">搜索附加组件</a>吗？您可以转到<a href=\"%(search)s\">搜索页面</a>，或者就用上面的搜索框进行搜索。</li> <li>如果没有确定的目标，就从<a href=\"%(home)s\">附加组件首页</a>开始吧。</li> </ul>"
+"<h1>非常抱歉，我们找不到您要找的内容。</h1> <p>您请求的页面或文件在我们的网站上没有找到。这可能是因为您点击了一个过期的链接，或者输入了不正确的网址。</p> <ul> <li>如果您是在地址栏里输入的网址，请检"
+"查一下确保没有拼写错误。</li> <li>如果您点击某个链接而来，可能是由于我们的疏忽，请%(open_bug_link)s填报问题%(close_bug_link)s。填报时请提及您是从哪个网址过来的、想访问什么内容，我们将修正此问题。</"
+"li> </ul> <p>要不转到网站其他地方逛逛吧。</p> <ul> <li>您对我们的<a href=\"%(rec)s\">精选附加组件</a>有兴趣吗？</li> <li>您想<a href=\"%(search)s\">搜索附加组件</a>吗？您可以转到<a "
+"href=\"%(search)s\">搜索页面</a>，或者就用上面的搜索框进行搜索。</li> <li>如果没有确定的目标，就从<a href=\"%(home)s\">附加组件首页</a>开始吧。</li> </ul>"
 
 #: src/olympia/amo/templates/amo/500.html:3
 msgid "Oops"
@@ -616,7 +625,9 @@ msgstr "哎呀"
 msgid ""
 "<h1>Oops! We had an error.</h1> <p>We'll get to fixing that soon.</p> <p> You can try refreshing the page, or head back to the <a href=\"%(home)s\">Add-ons homepage</a>. You can also help us fix "
 "this by <a href=\"https://github.com/mozilla/addons/issues/new\">filing an issue</a> with the details of how you got to this page. </p>"
-msgstr "<h1>糟糕！出错了。</h1> <p>我们将尽快修复这个问题。</p> <p> 您可以尝试刷新页面或返回<a href=\"%(home)s\">附加组件首页</a>。 您也可以通过<a href=\"https://github.com/mozilla/addons/issues/new\">提交 Issue</a> 并详细说明如何进入此页面，来帮助我们修复它。</p>"
+msgstr ""
+"<h1>糟糕！出错了。</h1> <p>我们将尽快修复这个问题。</p> <p> 您可以尝试刷新页面或返回<a href=\"%(home)s\">附加组件首页</a>。 您也可以通过<a href=\"https://github.com/mozilla/addons/issues/new\">提交 "
+"Issue</a> 并详细说明如何进入此页面，来帮助我们修复它。</p>"
 
 #. abbreviation of 'previous'
 #: src/olympia/amo/templates/amo/paginator.html:5 src/olympia/devhub/templates/devhub/addons/includes/validation_test_results.html:49
@@ -2003,7 +2014,9 @@ msgstr "在此网站上。<span class=\"helptext\">您提交的内容会在 {sit
 msgid ""
 "On your own. <span class=\"helptext\">After your submission is signed by Mozilla, you can download the .xpi file from the Developer Hub and distribute it to your audience. Please make sure the add-"
 "on manifest’s <a {a_attrs}>update_url</a> is provided, as this is the URL where Firefox finds updates for automatic deployment to your users.</span>"
-msgstr "由您自己托管。<span class=\"helptext\">提交的内容由 Mozilla 签名后，可在开发者中心下载 .xpi 文件，自行分发给您的用户。请确保附加组件中指定了 <a {a_attrs}>update_url</a>，Firefox 会定期连接到此网址检查并自动更新。</span>"
+msgstr ""
+"由您自己托管。<span class=\"helptext\">提交的内容由 Mozilla 签名后，可在开发者中心下载 .xpi 文件，自行分发给您的用户。请确保附加组件中指定了 <a {a_attrs}>update_url</a>，Firefox 会定期连接到此网址检"
+"查并自动更新。</span>"
 
 #: src/olympia/devhub/forms.py:1445
 msgid ""
@@ -2449,9 +2462,9 @@ msgstr "附加组件论坛"
 msgid "More Resources"
 msgstr "更多资源"
 
-#: src/olympia/devhub/templates/devhub/nav.html:67
-msgid "Contact Support"
-msgstr "联系支持"
+#: src/olympia/devhub/templates/devhub/nav.html:67 src/olympia/devhub/templates/devhub/new-landing/components/navigation.html:32
+msgid "Support"
+msgstr "支持"
 
 #: src/olympia/devhub/templates/devhub/search.html:6
 msgid "Search Developer Docs"
@@ -2465,13 +2478,310 @@ msgstr "搜索"
 msgid "Get support for extensions and themes"
 msgstr "获取扩展和主题的支持"
 
-#: src/olympia/devhub/templates/devhub/support.html:11
+#: src/olympia/devhub/templates/devhub/support.html:15
+msgid "Link to this question"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:27
+msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:31
+msgid "Reviews and review times"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:33
+msgid "Why is my add-on waiting for manual review?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
-"Use this form for support related to your account, policy compliance issues, and more. The more details you share, the easier it is for us to help. For questions about your add-on(s) reviews, please"
-" refer to your add-on(s) version history. We'll get back to you as soon as possible."
+"All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
+"find something that needs a closer look."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:37
+msgid "How long will a manual review take?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:38
+msgid ""
+"We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
+"few days to a few weeks."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:40
+#, python-format
+msgid ""
+"We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
+"manual review times</a>."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:46
+msgid "Will every update I publish go through the manual review process?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:47
+msgid "Most versions are signed and published automatically, usually within minutes."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:48
+msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:51
+msgid "Can I speed my review up?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:53
+#, python-format
+msgid ""
+"The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:57
+msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:60
+msgid "How do I message my reviewer?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:62
+msgid ""
+"Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
+"relevant version."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:66
+msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:69
+msgid "My live version is broken, and the fix is stuck in review. What can I do?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:71
+msgid ""
+"Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact "
+"is visible on our side and try to address the review as quickly as possible."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:77
+msgid "Is there a way to avoid the public review queue?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:78
+msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:79
+msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:84
+msgid "API keys, signing and uploads"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:86
+msgid "My API key confirmation email never arrived, or arrived without a link"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:87
+msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:88
+msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:91
+msgid "The API key request page says: \"You have submitted this form too many times recently\""
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:92
+msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:97
+msgid "Accounts"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:99
+msgid "How do I move my add-ons to a new Mozilla account?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:100
+msgid "You can do it yourself, as long as you can still sign in to the old account."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:102
+msgid "Create the new Mozilla account, verify its email address, and set a display name."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:104
+msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:108
+msgid "Add the new account as an author."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:109
+msgid "Once it shows up, remove the old account."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:110
+msgid "Repeat for each add-on."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:114
+msgid "My email address is not allowed to submit add-ons"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:116
+msgid ""
+"Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
+"will look into it."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:124
+msgid "Disabled, rejected and appeals"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:126
+msgid "My add-on was disabled or rejected. How do I appeal?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:127
+msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:129
+msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:135
+msgid "I received no email at all"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:136
+msgid "First, check that your email address receives other emails, and look in your spam folder."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:137
+msgid ""
+"Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
+"no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:140
+msgid "Resubmitting gives me \"Duplicate add-on ID found\""
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:141
+msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:142
+msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:145
+msgid "My add-on was hit by a flood of fake one-star reviews"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:147
+msgid ""
+"A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
+"right people."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:155
+msgid "Listings, versions and slugs"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:157
+msgid "I deleted a version by mistake. Can you restore it?"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:158
+msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:159
+msgid "The version number stays locked afterward, so you cannot re-upload it."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:162
+msgid "I uploaded to the private (unlisted) channel but wanted it public"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:163
+msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:166
+msgid "I hid my add-on and now cannot make it visible again"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:167
+msgid ""
+"You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:171
+msgid "My version has been approved, but it is not visible"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:173
+msgid ""
+"First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On "
+"your own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:178
+msgid ""
+"If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
+"It will appear on AMO once it is approved."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:184
+msgid "The slug I want says it is taken, but its page is not found"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:185
+msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:186
+msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:189
+msgid "Users are not getting my new version yet"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:190
+msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:196
+msgid "Contact us"
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:203
+msgid "My question is not covered by the FAQ above, and I want to send a support request."
+msgstr ""
+
+#: src/olympia/devhub/templates/devhub/support.html:206
+msgid ""
+"Use this form for support related to your account, policy compliance issues, and more. The more details you share, the easier it is for us to help. For questions about your add-on(s) reviews, "
+"please refer to your add-on(s) version history. We'll get back to you as soon as possible."
 msgstr "请使用此表单获取与您的账户、政策合规问题等的支持。您提供的信息越详细，我们就越容易为您提供帮助。有关附加组件审核的问题，请参阅您附加组件的版本历史。我们会尽快回复您。"
 
-#: src/olympia/devhub/templates/devhub/support.html:17
+#: src/olympia/devhub/templates/devhub/support.html:210
 msgid "Send request"
 msgstr "发送请求"
 
@@ -2727,7 +3037,9 @@ msgstr "保存更改"
 msgid ""
 "<p>Add-ons can have any number of authors with 2 possible roles:</p> <ul> <li><b>Owner:</b> Can manage all aspects of the add-on's listing, including adding and removing other authors</li> "
 "<li><b>Developer:</b> Can manage all aspects of the add-on's listing, except for adding and removing other authors</li> </ul>"
-msgstr "<p>附加组件可以有任意位作者，每位作者的身份有两种可选：</p> <ul> <li><b>所有者：</b>可以全面的管理附加组件的各项信息，包括添加和移除其他作者</li> <li><b>开发者：</b>可以全面的管理附加组件的各项信息，但不能添加和移除其他作者</li></ul>"
+msgstr ""
+"<p>附加组件可以有任意位作者，每位作者的身份有两种可选：</p> <ul> <li><b>所有者：</b>可以全面的管理附加组件的各项信息，包括添加和移除其他作者</li> <li><b>开发者：</b>可以全面的管理附加组件的各项信"
+"息，但不能添加和移除其他作者</li></ul>"
 
 #: src/olympia/devhub/templates/devhub/addons/listing/delete_form.html:34 src/olympia/devhub/templates/devhub/addons/owner.html:102
 msgid "Close"
@@ -2917,8 +3229,8 @@ msgstr "电子邮件"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:225
 msgid ""
-"If you wish to display an e-mail address for support inquiries, enter it here. If you have different addresses for each language multiple translations of this field can be added. It is only relevant"
-" for listed add-ons."
+"If you wish to display an e-mail address for support inquiries, enter it here. If you have different addresses for each language multiple translations of this field can be added. It is only "
+"relevant for listed add-ons."
 msgstr "如果您想显示一个电子邮件地址供支持请求，请在这里输入。如果您想对不同的语言显示不同的电子邮件地址，您也可以在这里添加多个语言的字段。此项仅与公开上架的附加组件相关。"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:246
@@ -2973,8 +3285,8 @@ msgstr "白板"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/technical.html:63
 msgid ""
-"The whiteboard is the place to provide information relevant to your add-on, whatever the version, to the reviewers. Use it to provide ways to test the add-on, and any additional information that may"
-" help. This whiteboard is also editable by reviewers."
+"The whiteboard is the place to provide information relevant to your add-on, whatever the version, to the reviewers. Use it to provide ways to test the add-on, and any additional information that "
+"may help. This whiteboard is also editable by reviewers."
 msgstr "白板是用来放置您要提供给网站编辑的有关于您的附加组件的信息，不局限于特定版本。请使用它来提供测试附加组件的方法或其他任何可帮助测试的额外信息。此白板也可被网站编辑所编辑。"
 
 #: src/olympia/devhub/templates/devhub/addons/forms_shared/media.html:10
@@ -3361,7 +3673,9 @@ msgstr "重要"
 msgid ""
 "Read our %(policy_requirements_open)spolicy requirements%(policy_requirements_close)s regarding build processes and source code submission. If your submission requires source code, you must provide "
 "step-by-step build instructions, either inside the source code package or here, that will create an exact copy of the code."
-msgstr "请阅读我们关于构建流程和源代码提交的%(policy_requirements_open)s政策要求%(policy_requirements_close)s。如果您的提交需要包含源代码，您必须在源代码包内或在此处提供逐步构建说明，以确保能够创建一份完全一致的代码副本。"
+msgstr ""
+"请阅读我们关于构建流程和源代码提交的%(policy_requirements_open)s政策要求%(policy_requirements_close)s。如果您的提交需要包含源代码，您必须在源代码包内或在此处提供逐步构建说明，以确保能够创建一份完全"
+"一致的代码副本。"
 
 #: src/olympia/devhub/templates/devhub/addons/submit/describe.html:224 src/olympia/devhub/templates/devhub/addons/submit/describe_minimal.html:37
 msgid "These notes will only be visible to you and our reviewers."
@@ -3653,8 +3967,8 @@ msgstr "返回"
 #: src/olympia/devhub/templates/devhub/api/key.html:19
 #, python-format
 msgid ""
-"To execute authenticated calls against the <a %(a_attrs)s href=\"%(docs_url)s\">API</a> as an external consumer, you need to include a <a %(a_attrs)s href=\"%(jwt_url)s\">JSON Web Token (JWT)</a> in"
-" the <code>%(auth_header_name)s</code> header for every request."
+"To execute authenticated calls against the <a %(a_attrs)s href=\"%(docs_url)s\">API</a> as an external consumer, you need to include a <a %(a_attrs)s href=\"%(jwt_url)s\">JSON Web Token (JWT)</a> "
+"in the <code>%(auth_header_name)s</code> header for every request."
 msgstr ""
 
 #: src/olympia/devhub/templates/devhub/api/key.html:23
@@ -3735,10 +4049,12 @@ msgstr ""
 msgid ""
 "Dear add-on developer,\n"
 "\n"
-"We wanted to let you know right away: we noticed that your secret AMO API credentials were included in an add-on submitted to addons.mozilla.org. To keep your account and your add-on(s) safe, we have gone ahead and revoked the affected credentials. There is nothing wrong on your end — this just happens sometimes, and we are here to help you get back on track.\n"
+"We wanted to let you know right away: we noticed that your secret AMO API credentials were included in an add-on submitted to addons.mozilla.org. To keep your account and your add-on(s) safe, we "
+"have gone ahead and revoked the affected credentials. There is nothing wrong on your end — this just happens sometimes, and we are here to help you get back on track.\n"
 "You can generate fresh API credentials any time at %(api_keys_url)s\n"
 "\n"
-"To help keep your credentials secure moving forward, it is best to keep them private and avoid including them in any public repository, add-on, or other public place. Whenever you have a moment, it is worth reviewing your code repositories and extensions to remove any references to your AMO credentials.\n"
+"To help keep your credentials secure moving forward, it is best to keep them private and avoid including them in any public repository, add-on, or other public place. Whenever you have a moment, it "
+"is worth reviewing your code repositories and extensions to remove any references to your AMO credentials.\n"
 "\n"
 "Thank you,\n"
 "The Mozilla Add-ons team"
@@ -3883,7 +4199,9 @@ msgstr "查看统计数据面板"
 msgid ""
 "Before starting, please read and accept our Firefox Add-on Distribution Agreement, Review Policies and Rules and our <a %(a_attrs)s href=\"%(faq_url)s\">Frequently Asked Questions</a>. The Firefox "
 "Add-on Distribution Agreement also links to our Privacy Notice which explains how we handle your information."
-msgstr "开始前，请先阅读并接受我们的 Firefox 附加组件分发协议、审核政策和规则，以及我们的<a %(a_attrs)s href=\"%(faq_url)s\">常见问题</a>。Firefox 附加组件分发协议也与我们的隐私声明相关联，后者阐述了我们处理您信息的方式。"
+msgstr ""
+"开始前，请先阅读并接受我们的 Firefox 附加组件分发协议、审核政策和规则，以及我们的<a %(a_attrs)s href=\"%(faq_url)s\">常见问题</a>。Firefox 附加组件分发协议也与我们的隐私声明相关联，后者阐述了我们处"
+"理您信息的方式。"
 
 #: src/olympia/devhub/templates/devhub/includes/agreement.html:12
 msgid "Review Policies and Rules"
@@ -3916,11 +4234,11 @@ msgstr "Android 版 Firefox 兼容性"
 
 #: src/olympia/devhub/templates/devhub/includes/android_compatibility_modal.html:4
 msgid ""
-"Did you test your extension to ensure it works as expected on Firefox for Android? If not, please see <a target=\"_blank\" rel=\"noopener noreferrer\" "
-"href=\"https://extensionworkshop.com/documentation/develop/developing-extensions-for-firefox-for-android/\">Developing extensions for Firefox Android</a> for test guidance before submitting."
+"Did you test your extension to ensure it works as expected on Firefox for Android? If not, please see <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://extensionworkshop.com/"
+"documentation/develop/developing-extensions-for-firefox-for-android/\">Developing extensions for Firefox Android</a> for test guidance before submitting."
 msgstr ""
-"您是否已测试过自己的附加组件能否在 Android 版 Firefox 上正常使用？如果没有，请在提交前参阅<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://extensionworkshop.com/documentation/develop/developing-extensions-for-firefox-"
-"for-android/\">开发 Android 版 Firefox 附加组件</a>中的测试指南。"
+"您是否已测试过自己的附加组件能否在 Android 版 Firefox 上正常使用？如果没有，请在提交前参阅<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://extensionworkshop.com/documentation/develop/"
+"developing-extensions-for-firefox-for-android/\">开发 Android 版 Firefox 附加组件</a>中的测试指南。"
 
 #: src/olympia/devhub/templates/devhub/includes/android_compatibility_modal.html:6
 msgid "Yes, I’ve tested my extension with Firefox for Android"
@@ -4211,10 +4529,6 @@ msgstr "提交您的第一个主题"
 #: src/olympia/devhub/templates/devhub/new-landing/components/navigation.html:8
 msgid "Add-on Developer Hub"
 msgstr "附加组件开发者中心"
-
-#: src/olympia/devhub/templates/devhub/new-landing/components/navigation.html:32
-msgid "Support"
-msgstr "支持"
 
 #: src/olympia/devhub/templates/devhub/new-landing/components/navigation.html:35
 msgid "Blog"
@@ -6995,7 +7309,8 @@ msgstr "法律"
 msgid ""
 "Except where otherwise <a href=\"https://www.mozilla.org/about/legal/\">noted</a>, content on this site is licensed under the <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">Creative "
 "Commons Attribution Share-Alike License v3.0</a> or any later version."
-msgstr "本站内容以<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">知识共享署名-相同方式共享 v3.0</a> 或任何更新版本授权（除非另有<a href=\"https://www.mozilla.org/about/legal/\">注明</a>）。"
+msgstr ""
+"本站内容以<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">知识共享署名-相同方式共享 v3.0</a> 或任何更新版本授权（除非另有<a href=\"https://www.mozilla.org/about/legal/\">注明</a>）。"
 
 #: src/olympia/templates/user_login.html:24
 #, python-format
@@ -7084,8 +7399,8 @@ msgstr ""
 
 #: src/olympia/users/models.py:1576
 msgid ""
-"Before starting, please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules. The Firefox Add-on Distribution Agreement also links to our Privacy Notice"
-" which explains how we handle your information."
+"Before starting, please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules. The Firefox Add-on Distribution Agreement also links to our Privacy "
+"Notice which explains how we handle your information."
 msgstr "在开始之前，请阅读并接受我们的 Firefox 附加组件分发协议以及我们的审核政策和规则。Firefox 附加组件分发协议还链接了我们的隐私声明，那明确解释了我们如何处理您的信息。"
 
 #: src/olympia/users/models.py:1590
@@ -7205,7 +7520,8 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"You are receiving this message to let you know that your user account %(name)s on %(site_url)s has been deleted. If you recently deleted your Mozilla account, this may have happened automatically as part of that process.\n"
+"You are receiving this message to let you know that your user account %(name)s on %(site_url)s has been deleted. If you recently deleted your Mozilla account, this may have happened automatically "
+"as part of that process.\n"
 "\n"
 "Thank you for having been part of the Firefox add-ons community. If you believe this was a mistake or have any questions, please get in touch with us.\n"
 "\n"
