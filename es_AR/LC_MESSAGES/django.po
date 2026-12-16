@@ -2823,15 +2823,15 @@ msgstr "Los usuarios todavía no están recibiendo mi nueva versión"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Esto se esperaba. Firefox busca actualizaciones periódicamente, por lo que una versión aprobada suele tardar entre 24 y 48 horas en llegar a los usuarios."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Contactanos"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Mi pregunta no está cubierta en las preguntas frecuentes anteriores y quiero enviar un pedido de soporte."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
