@@ -1173,7 +1173,7 @@ msgstr ""
 #: src/olympia/constants/activity.py:835
 #, python-brace-format
 msgid "{addon} {version} reject scheduled."
-msgstr "{addon} {version} rejectate programmate."
+msgstr ""
 
 #: src/olympia/constants/activity.py:836
 msgid "Rejection scheduled"
