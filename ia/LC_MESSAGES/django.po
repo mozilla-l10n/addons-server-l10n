@@ -1018,7 +1018,7 @@ msgstr "Politica de {addon} cambiate."
 #: src/olympia/constants/activity.py:363
 #, python-brace-format
 msgid "{addon} icon or previews changed."
-msgstr ""
+msgstr "{addon} icone o previsualisationes cambiate."
 
 #: src/olympia/constants/activity.py:370
 #, python-brace-format
