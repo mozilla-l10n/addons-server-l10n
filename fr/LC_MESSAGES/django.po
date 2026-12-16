@@ -2693,14 +2693,18 @@ msgstr "Vérifiez votre dossier Indésirables. Si l’e-mail ne s’y trouve pas
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Si vous utilisez le relais « Masquer mon adresse e-mail » d’Apple, il se peut que vous ne receviez pas nos e-mails. Remplacez l’adresse e-mail de votre compte Mozilla par une adresse qui reçoit "
+"directement les e-mails, puis demandez l’envoi d’un nouvel e-mail."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "La page de demande de clé d’API affiche le message suivant : « Vous avez envoyé ce formulaire trop de fois récemment »"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
 msgstr ""
+"Réessayer lorsque l’e-mail tarde à arriver déclenche une limitation de fréquence. Veuillez cesser de soumettre à nouveau votre demande, car chaque tentative prolonge l’attente. Patientez de quelques"
+" heures à une journée."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
