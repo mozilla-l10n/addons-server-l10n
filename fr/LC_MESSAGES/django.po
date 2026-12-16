@@ -2579,6 +2579,8 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Toutes les soumissions font l’objet de contrôles automatisés qui contribuent à préserver la sécurité de notre écosystème. Certaines sont ensuite placées dans la file d’attente des revues manuelles "
+"afin d’être examinées par une personne, par exemple lorsque nos contrôles détectent un élément nécessitant une analyse plus approfondie."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
@@ -2598,22 +2600,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Nous ne pouvons pas indiquer de date pour un module complémentaire précis. Nous expliquons ici la situation et les mesures que nous prenons pour y remédier : <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Mise à jour importante : remédier aux longs délais de revue manuelle</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Toutes les mises à jour que je publie seront-elles soumises à une revue manuelle ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "La plupart des versions sont automatiquement signées et publiées, généralement en quelques minutes."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Seules les soumissions signalées par nos contrôles sont mises de côté pour un examen humain. La première soumission d’un nouveau développeur est plus susceptible de faire l’objet d’une revue que les"
+" mises à jour de routine qui suivent."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Puis-je accélérer la revue de mon module ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format

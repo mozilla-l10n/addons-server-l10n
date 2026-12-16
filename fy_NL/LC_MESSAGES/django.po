@@ -2784,56 +2784,64 @@ msgstr "In besteande oplaad kin net tusken kanalen wiksele wurde. Laad in nije f
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Ik haw myn add-on ferburgen en kin it no net wer sichtber meitsje"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Jo kinne in add-on allinnich sichtber meitsje as it in goedkarde ferzje hat yn it neamde kanaal. As jo nije ferzje noch wachtet op beoardieling, bliuwt de opsje net beskikber oant dy beoardieling "
+"foltôge is."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Myn ferzje is goedkard, mar it is net sichtber"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Kontrolearje earst nei hokker kanaal jo de ferzje yntsjinne hawwe. Iepenje <strong>Status en ferzjes beheare</strong> op de Untwikkelershub-side fan jo add-on. Ferzjes dy’t yntsjinne binne om "
+"<strong>op jo eigen manier</strong> te fersprieden (it net-fermelde kanaal) wurde ûndertekene foar jo om sels te fersprieden, en wurde nea werjûn op AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"As dat it gefal is, kin de ferzje net nei de iepenbiere list ferpleatst wurde. Laad in nije ferzje op mei in heger ferzjenûmer, en kies <strong>Op dizze website</strong> as jo frege wurde hoe’t jo "
+"it ferspriede wolle. It sil op AMO ferskine as it goedkard is."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "De identifikator dy’t ik wol seit dat er yn gebrûk is, mar de side is net fûn"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"In side dy’t net fûn wurdt betsjut net dat de identifikator frij is. Identifikatoren bliuwe reservearre troch de add-on dy’t se befettet, ynklusyf add-ons dy’t net neamd, ûnfolslein of útskeakele "
+"binne."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Wy smite oer it algemien gjin identifikator fuort fan de add-on fan in oare ûntwikkeler, sels ien dy’t ynaktyf liket."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Brûkers ûntfange myn nije ferzje noch net"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Dit wurdt ferwachte. Firefox kontrolearret periodyk op fernijingen, dus it duorret meastal sawat 24 oant 48 oeren eardat in goedkarre ferzje brûkers berikt."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Kontakt"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Myn fraach wurdt net behannele troch de FAQ hjirboppe, en ik wol in stipefersyk stjoere."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
