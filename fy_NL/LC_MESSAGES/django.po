@@ -2513,19 +2513,20 @@ msgstr "Stipe foar útwreidingen en tema’s krije"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Keppeling nei dizze fraach"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"In protte fragen hawwe in fluch antwurd. Besjoch earst de faak stelde fragen hjirûnder. As jo fraach der net tusken stiet, kinne jo kontakt mei ús opnimme mei it formulier oan it ein fan dizze side."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Beoardielingen en beoardielingstiden"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Wêrom wachtet myn add-on op hânmjittige beoardieling?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
