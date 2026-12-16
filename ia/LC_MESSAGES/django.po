@@ -1018,7 +1018,7 @@ msgstr "Politica de {addon} cambiate."
 #: src/olympia/constants/activity.py:363
 #, python-brace-format
 msgid "{addon} icon or previews changed."
-msgstr "Icone o vistas preliminar de {addon} cambiate."
+msgstr ""
 
 #: src/olympia/constants/activity.py:370
 #, python-brace-format
@@ -1168,7 +1168,7 @@ msgstr "Contento de {addon} {version} programmate."
 
 #: src/olympia/constants/activity.py:823
 msgid "Content reject scheduled"
-msgstr "Contento rejectate programmate"
+msgstr ""
 
 #: src/olympia/constants/activity.py:835
 #, python-brace-format
@@ -2527,11 +2527,11 @@ msgstr "Obtener supporto pro extensiones e themas"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Ligamine a iste question"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "Multe questiones ha un responsa rapide. Primo controla le folio a questiones infra. Si los tue non es coperite, tu pote contactar nos per le formulario al fin de iste pagina."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
@@ -2816,7 +2816,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Contacta nos"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
