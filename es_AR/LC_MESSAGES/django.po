@@ -2529,11 +2529,12 @@ msgstr "Conseguir soporte para extensiones y temas"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Enlace a esta pregunta"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Muchas preguntas tienen una respuesta rápida. Primero fijate en las preguntas frecuentes a continuación. Si la tuya no está cubierta, podés contactarnos usando el formulario al final de esta página."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
@@ -2541,23 +2542,27 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "¿Por qué mi complemento está esperando una revisión manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Todos los envíos pasan por verificaciones automáticas que ayudan a mantener nuestro ecosistema seguro. Algunos envíos se agregan a la cola de revisión manual para que los vea una persona real, por "
+"ejemplo, cuando nuestras verificaciones encuentran algo que necesita una mirada con más detalle."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "¿Cuánto tiempo toma una revisión manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"No tenemos un tiempo de respuesta fijo en este momento, y lo sentimos. Estamos viendo una gran afluencia de nuevos envíos, muchos de ellos maliciosos, por lo que una revisión manual puede llevar "
+"desde unos pocos días a unas pocas semanas."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2568,11 +2573,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "¿Cada actualización que publique pasará por el proceso de revisión manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "La mayoría de las versiones se firman y publican automáticamente, generalmente en minutos."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
@@ -2580,7 +2585,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "¿Puedo acelerar mi revisión?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2595,7 +2600,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "¿Cómo le envío un mensaje a mi revisor?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
@@ -2609,7 +2614,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Mi versión publicada está rota y la solución está atascada en revisión. ¿Qué puedo hacer?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
