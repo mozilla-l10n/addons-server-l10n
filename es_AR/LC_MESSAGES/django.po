@@ -2624,27 +2624,29 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "¿Hay alguna forma de evitar la cola de revisión pública?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Si tu complemento es solo para tus propios usuarios, podés autodistribuirlo a través del canal no listado. La mayoría de los envíos no listados se firman de inmediato."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"Las versiones no listadas aún pueden seleccionarse para revisión manual si nuestros escáneres de seguridad marcan algo y la firma queda en espera en ese caso. De nuevo, ese no es un veredicto sobre "
+"tu complemento."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Claves API, firma y subidas"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "El correo electrónico de confirmación de mi clave API nunca llegó o llegó sin un enlace"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Mirá tu carpeta de spam una vez. Si no podés encontrar el correo electrónico, esperá unas horas y luego pedí uno nuevo."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
@@ -2652,7 +2654,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "La página de solicitud de clave API dice: \"Has enviado este formulario demasiadas veces recientemente\""
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
@@ -2660,19 +2662,19 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Cuentas"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "¿Cómo muevo mis complementos a una nueva cuenta de Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Podés hacerlo vos mismo, siempre y cuando todavía podás iniciar sesión en la cuenta anterior."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Creá la nueva cuenta de Mozilla, verificá tu dirección de correo electrónico y establecé un nombre para mostrar."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
@@ -2680,11 +2682,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Agregá la nueva cuenta como autor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Una vez que aparezca, eliminá la cuenta antigua."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
@@ -2762,7 +2764,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "No, y lo sentimos. Borrar una versión en AMO es permanente, por lo que el proceso de borrado advierte dos veces antes de confirmar."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
@@ -2770,24 +2772,26 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Subí al canal privado (no listado) pero quería que fuera público"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Una carga existente no se puede cambiar entre canales. Subí una nueva versión al canal listado del mismo complemento y se hará pública una vez que pase la revisión."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Oculté mi complemento y ahora no puedo hacerlo visible de nuevo"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Solo se puede hacer visible un complemento cuando tiene una versión aprobada en el canal listado. Si la nueva versión aún está pendiente de revisión, la opción seguirá sin estar disponible hasta que"
+" se complete la revisión."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Mi versión fue aprobada, pero no está visible"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -2815,7 +2819,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Los usuarios todavía no están recibiendo mi nueva versión"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
