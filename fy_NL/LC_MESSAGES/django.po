@@ -2736,49 +2736,51 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Opnij yntsjinje jout ’Dûbele add-on-ID fûn’"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
-msgstr ""
+msgstr "Dit is ferwachte gedrach. Wylst de orizjinele add-on útskeakele is, wurdt in nije ynstjoering mei deselde ID blokkearre, dus opnij ynstjoeren sil it net omsile. It berop is it goede paad."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "ID’s dy’t ta in wiske add-on hearden, kinne ek net opnij brûkt wurde. Brûk in nije ID yn jo manifest."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Myn add-on waard rekke troch in oerstreaming fan falske ien-stjerbeoardielingen"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"In hommelse útbarsting fan hast identike negative resinsjes liket op in koördinearre oanfal, net op echte feedback. Meld elk fan har mei de opsje <strong>Markearje</strong> op de beoardieling, sadat"
+" se de krekte minsken berikke."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Fermeldingen, ferzjes en identifikatoren"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Ik haw per fersin in ferzje fuortsmiten. Kinne jo it weromsette?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Nee, en dat spyt ús. It fuortsmiten fan in ferzje op AMO is permanint, dêrom warskôget it fuortsmytproses der twa kear foar eardat jo befêstigje."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "It ferzjenûmer bliuwt dêrnei beskoattele, sadat jo it net opnij oplade kinne."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Ik haw it nei it priveekanaal (net neamde) oplaad, mar woe it iepenbier meitsje"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "In besteande oplaad kin net tusken kanalen wiksele wurde. Laad in nije ferzje op nei it neamde kanaal fan deselde add-on, en it sil iepenbier wurde as it de beoardieling trochjûn hat."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"

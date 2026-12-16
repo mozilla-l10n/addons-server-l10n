@@ -2558,19 +2558,21 @@ msgstr "Obtenir de l’aide pour les extensions et les thèmes"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Lien vers la question"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"De nombreuses questions trouvent rapidement une réponse. Consultez d’abord la foire aux questions ci-dessous. Si vous n’y trouvez pas la réponse à la vôtre, vous pouvez nous contacter à l’aide du "
+"formulaire situé en bas de cette page."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Revues et délais des revues"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Pourquoi mon module complémentaire est-il en attente d’une revue manuelle ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
@@ -2580,13 +2582,15 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Quel délai faut-il prévoir pour une revue manuelle ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Nous ne pouvons actuellement garantir aucun délai de traitement et nous en sommes désolés. Nous recevons un grand nombre de nouvelles soumissions, dont beaucoup sont malveillantes, si bien qu’une "
+"revue manuelle peut prendre de quelques jours à plusieurs semaines."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
