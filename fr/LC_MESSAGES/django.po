@@ -2704,53 +2704,55 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Comptes"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Comment transférer mes modules complémentaires vers un nouveau compte Mozilla ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Vous pouvez le faire vous-même, tant que vous pouvez toujours vous connecter avec l’ancien compte."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Créez le nouveau compte Mozilla, validez son adresse e-mail et choisissez un nom à afficher."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "Dans le Pôle développeurs, ouvrez la page de modification de votre module complémentaire, puis accédez à <strong>Gérer les auteurs et la licence</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Ajoutez le nouveau compte en tant qu’auteur."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Une fois qu’il apparaît, supprimez l’ancien compte."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Répétez cette opération pour chaque module complémentaire."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Mon adresse e-mail ne me permet pas de soumettre des modules complémentaires"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
+"Les adresses de certains domaines de messagerie ne sont pas autorisées à effectuer des envois. Si vous pensez que votre domaine a été bloqué par erreur, contactez-nous à l’aide du <a "
+"href=\"#contact\">formulaire ci-dessous</a> en indiquant votre adresse e-mail et votre identifiant utilisateur, et nous examinerons la situation."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "Désactivations, rejets et recours"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "Mon module complémentaire a été désactivé ou refusé. Comment contester cette décision ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
