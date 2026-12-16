@@ -2593,8 +2593,8 @@ msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
-"De functie <strong>Beantwoorden</strong> in de beoordelingsgeschiedenis gebruiken. Open op de pagina van uw add-on in de Ontwikkelaarshub <strong>Status beheren &amp; Versies</strong> en antwoord "
-"vanuit de beoordelingsgeschiedenis van de relevante versie."
+"Gebruik de functie <strong>Beantwoorden</strong> in de beoordelingsgeschiedenis. Open op de pagina van uw add-on in de Ontwikkelaarshub <strong>Status en versies beheren</strong> en antwoord vanuit "
+"de beoordelingsgeschiedenis van de relevante versie."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
@@ -2602,7 +2602,7 @@ msgstr "Beoordelaars houden Discourse of de ondersteuningsdesk niet in de gaten,
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr "Mijn liveversie is defect, en de oplossing blijft beoordelen. Wat kan ik doen?"
+msgstr "Mijn liveversie is defect, en de oplossing zit vast in de beoordelingsfase. Wat kan ik doen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
@@ -2623,7 +2623,7 @@ msgstr "Als uw add-on alleen voor uw eigen gebruikers is, kunt u deze zelf versp
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
-"Niet-vermelde versies kunnen nog steeds worden opgehaald voor handmatige beoordeling als onze beveiligingsscanners iets markeren, en ondertekening in dat geval wacht. Nogmaals, dat is geen oordeel "
+"Niet-vermelde versies kunnen nog steeds worden opgehaald voor handmatige beoordeling als onze beveiligingsscanners iets markeren, en ondertekening wacht in dat geval. Nogmaals, dat is geen oordeel "
 "over uw add-on."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
@@ -2632,7 +2632,7 @@ msgstr "API-sleutels, ondertekening en uploads"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr "De bevestigingsmail van mijn API-sleutel is nooit aangekomen, of zonder koppeling aangekomen"
+msgstr "De bevestigingsmail van mijn API-sleutel is nooit aangekomen, of is zonder koppeling aangekomen"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
@@ -2641,7 +2641,7 @@ msgstr "Controleer uw spammap eens. Als u het e-mailbericht niet kunt vinden, wa
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
-"Als u de Relay Mijn e-mail verbergen van Apple gebruikt, kan het zijn dat onze e-mailberichten u niet bereiken. Wijzig het e-mailadres van uw Mozilla-account naar een account waarmee u "
+"Als u de doorstuurservice Hide My Email van Apple gebruikt, kan het zijn dat onze e-mailberichten u niet bereiken. Wijzig het e-mailadres van uw Mozilla-account naar een account waarmee u "
 "e-mailberichten rechtstreeks ontvangt en vraag vervolgens een nieuw e-mailbericht aan."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
@@ -2667,11 +2667,11 @@ msgstr "U kunt het zelf doen, zolang u zich nog kunt aanmelden bij de oude accou
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr "Maak de nieuwe Mozilla-account aan, verifieer het e-mailadres en stel een weergavenaam in."
+msgstr "Maak de nieuwe Mozilla-account aan, verifieer het e-mailadres en stel een schermnaam in."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr "Open in de Ontwikkelaarshub de bewerkingspagina van uw add-on en ga naar <strong>Schrijvers &amp; beheren Licentie</strong>."
+msgstr "Open in de Ontwikkelaarshub de bewerkingspagina van uw add-on en ga naar <strong>Schrijvers en licentie beheren</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
