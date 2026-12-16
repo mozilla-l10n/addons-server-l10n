@@ -2627,20 +2627,24 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Ce qui facilite réellement les choses, c’est de fournir votre code source ainsi qu’un script de compilation permettant à l’équipe de validation de reproduire votre paquet à l’identique. Ce guide "
+"vous explique comment procéder : <a href=\"%(url)s\" %(external_link_attrs)s>Facilitez la revue de votre code source en ajoutant un script de compilation pour AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "L’envoi de nouvelles versions, les nouvelles soumissions ou les relances répétées ne font pas avancer un module complémentaire dans la file d’attente."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Comment contacter la personne en charge de la revue ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Utilisez la fonction <strong>Répondre</strong> dans l’historique des revues. Sur la page de votre module complémentaire dans le Centre des développeurs, ouvrez <strong>Gérer l’état et les "
+"versions</strong>, puis répondez depuis l’historique des revues de la version concernée."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
