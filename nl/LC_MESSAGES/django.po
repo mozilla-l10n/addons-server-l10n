@@ -2530,7 +2530,7 @@ msgid ""
 "find something that needs a closer look."
 msgstr ""
 "Alle inzendingen doorlopen geautomatiseerde controles die helpen ons ecosysteem veilig te houden. Sommige inzendingen worden vervolgens toegevoegd aan de wachtrij voor handmatige beoordeling, zodat "
-"ze kunnen worden bekeken, bijvoorbeeld wanneer onze controles iets vinden dat nader moet worden bekeken."
+"ze door een echte persoon kunnen worden bekeken, bijvoorbeeld wanneer onze controles iets vinden dat nader moet worden bekeken."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
@@ -2541,8 +2541,8 @@ msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
-"We hebben op dit moment geen vaste doorlooptijd, en dat spijt ons. We zien een grote toestroom van nieuwe inzendingen, veelal kwaadwillend, dus een handmatige beoordeling kan van enkele dagen tot "
-"enkele weken duren."
+"We hebben op dit moment geen vaste doorlooptijd, en dat spijt ons. We zien een grote toestroom van nieuwe inzendingen, in veel gevallen kwaadwillend, dus een handmatige beoordeling kan van enkele "
+"dagen tot enkele weken duren."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2564,8 +2564,8 @@ msgstr "De meeste versies worden automatisch ondertekend en gepubliceerd, meesta
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
-"Alleen inzendingen die door onze cheques worden gemarkeerd, worden voor een persoon opzij gezet. De kans dat een eerste inzending van een nieuwe ontwikkelaar dat doet, is groter dan de routinematige"
-" updates die erop volgen."
+"Alleen inzendingen die door onze checks worden gemarkeerd, worden voor een persoon opzij gezet. De kans dat dat bij een eerste inzending van een nieuwe ontwikkelaar gebeurt, is groter dan bij de "
+"routinematige updates die erop volgen."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
@@ -2582,7 +2582,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr "Door herhaaldelijk nieuwe versies te uploaden, opnieuw in te dienen of op te volgen, wordt een add-on niet hoger in de wachtrij geplaatst."
+msgstr "Door nieuwe versies te uploaden, opnieuw in te dienen of herhaaldelijk op te volgen, wordt een add-on niet hoger in de wachtrij geplaatst."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
