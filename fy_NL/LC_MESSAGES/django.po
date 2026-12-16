@@ -2533,16 +2533,20 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Alle ynstjoeringen geane troch automatisearre kontrôles dy’t helpe om ús ekosysteem feilich te hâlden. Guon ynstjoeringen wurde dan tafoege oan de wachtrige foar hânmjittige beoardieling, sadat in "
+"echt persoan it besjen kin, bygelyks as ús kontrôles wat fine dat in neier ûndersyk nedich is."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Hoe lang sil in hânmjittige beoardieling duorje?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Wy hawwe op dit stuit gjin fêste trochrintiid, en dat spyt ús. Wy sjogge in grutte tanimming fan nije ynstjoeringen, in protte dêrfan kwea-aardich, dus in hânmjittige beoardieling kin in pear dagen "
+"oant in pear wiken duorje."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2550,22 +2554,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Wy kinne gjin datum jaan foar in spesifike tafoeging. Wy hawwe hjir skreaun oer wat der bart en wat wy deroan dogge: <a href=\"%(url)s\" %(external_link_attrs)s>Wichtige update: Oanpak fan de lange "
+"manuele beoardielingstiden</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Sil elke update dy’t ik publisearje it proses fan hânmjittige beoardieling trochgean?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "De measte ferzjes wurde automatysk ûndertekene en publisearre, meastal binnen minuten."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Allinnich ynstjoeringen dy’t troch ús kontrôles markearre wurde, wurde foar in persoan oan de kant set. In earste ynstjoering fan in nije ûntwikkeler hat mear kâns om in kontrôle te krijen, as de "
+"rûtinemjittige fernijingen dy’t derop folgje."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Kin ik myn beoardieling fersnelle?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2573,38 +2581,44 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"It iennige dat echt helpt is it opnimmen fan jo boarnekoade, mei in buildscript dat de resinsint útfiere kin om jo pakket krekt te reprodusearjen. Dizze hantlieding liedt jo der trochhinne: <a "
+"href=\"%(url)s\" %(external_link_attrs)s>Help ús boarnekoade-beoardielingsproses, foegje in build ta foar AMO-script</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "It opladen fan nije ferzjes, it opnij yntsjinjen of it werheljen fan opfolgingen ferpleatst in tafoeging net omheech yn de wachtrige."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Hoe kin ik myn beoardieler in berjocht stjoere?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Brûk de funksje <strong>Beäntwurdzje</strong> yn de beoardielingsskiednis. Iepenje <strong>Status en ferzjes beheare</strong> op de side fan jo tafoeging yn de Untwikkeldershub en antwurdzje fanút "
+"de beoardielingsskiednis fan de relevante ferzje."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Beoardielers kontrolearje Discourse of de helpdesk net, dus berjochten dy’t dêr efterlitten wurde sille harren net berikke."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Myn liveferzje is stikken, en de reparaasje sit fêst yn de beoardielingsfase. Wat kin ik dwaan?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Brûk it <a href=\"#contact\">kontaktformulier hjirûnder</a> om in fersyk foar fersnelde beoardieling yn te tsjinjen. Jou de add-on-ID op, sawat hoefolle brûkers der lêst fan hawwe, en wat der "
+"stikken is. Wy sille derfoar soargje dat de ynfloed sichtber is oan ús kant en probearje de beoardieling sa gau mooglik oan te pakken."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Is der in manier om de wachtrige foar iepenbiere beoardielingen foar te kommen?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
