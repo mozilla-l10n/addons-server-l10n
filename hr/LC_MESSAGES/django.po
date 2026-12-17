@@ -84,7 +84,7 @@ msgstr "Budući da je odluka na koju se žališ već poništena, tvoja se žalba
 
 #: src/olympia/abuse/templates/abuse/appeal.html:42
 msgid "The decision you are appealing has already been overridden by a new decision, so this decision can't be appealed."
-msgstr ""
+msgstr "Odluka na koju se žališ je već poništena novom odlukom, stoga se na ovu odluku ne može uložiti žalba."
 
 #: src/olympia/abuse/templates/abuse/appeal.html:46
 msgid "This decision can't be appealed."
@@ -317,7 +317,7 @@ msgstr "Slike moraju biti manje od %d MB"
 #: src/olympia/search/filters.py:209 src/olympia/search/filters.py:358 src/olympia/search/filters.py:464
 #, python-brace-format
 msgid "Invalid \"{}\" parameter."
-msgstr ""
+msgstr "Neispravni parametar „{}”."
 
 #: src/olympia/addons/models.py:2368 src/olympia/addons/models.py:2451 src/olympia/constants/base.py:72
 msgid "Listed"
@@ -342,7 +342,7 @@ msgstr ""
 
 #: src/olympia/addons/serializers.py:596
 msgid "Please add two-factor authentication to your account to submit extensions."
-msgstr ""
+msgstr "Za slanje proširenja dodaj dvofaktorsku autentifikaciju tvom računu."
 
 #: src/olympia/addons/serializers.py:666
 #, python-format
@@ -389,7 +389,7 @@ msgstr ""
 #: src/olympia/addons/serializers.py:1985
 #, python-format
 msgid "Rollback is only available for version %s in this channel."
-msgstr ""
+msgstr "Vraćanje na prethodnu verziju je dostupno samo za verziju %s na ovom kanalu."
 
 #: src/olympia/addons/serializers.py:1994
 msgid "Only approved versions can be rolled back, except the most recent version."
@@ -397,7 +397,7 @@ msgstr ""
 
 #: src/olympia/addons/utils.py:34
 msgid "This add-on summary or description cannot be used."
-msgstr ""
+msgstr "Ovaj sažetak dodatka ili opis se ne mogu koristiti."
 
 #: src/olympia/addons/utils.py:70
 msgid "Add-on names cannot contain the Mozilla or Firefox trademarks."
@@ -446,7 +446,7 @@ msgstr "Ova vrsta dodatka ne dopušta prilagođenu kompatibilnost."
 
 #: src/olympia/addons/validators.py:343
 msgid "This endpoint is not valid for Themes."
-msgstr ""
+msgstr "Ova krajnja točka nije valjana za teme."
 
 #: src/olympia/addons/templates/addons/includes/dashboard_tabs.html:4 src/olympia/devhub/templates/devhub/nav.html:15 src/olympia/devhub/templates/devhub/new-landing/components/my-addons.html:19
 #: src/olympia/devhub/templates/devhub/new-landing/components/navigation.html:16
@@ -652,7 +652,7 @@ msgstr ""
 
 #: src/olympia/amo/templates/amo/submissions_disabled.html:13
 msgid "Add-on uploads have been temporarily disabled. Please check back later."
-msgstr ""
+msgstr "Prijenosi dodataka su privremeno deaktivirani. Navrati kasnije ponovo."
 
 #: src/olympia/amo/templatetags/jinja_helpers.py:152
 #, python-brace-format
