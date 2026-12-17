@@ -409,7 +409,7 @@ msgstr ""
 
 #: src/olympia/addons/validators.py:75
 msgid "This field, or custom_license, is required for listed versions."
-msgstr ""
+msgstr "Ovo polje, ili custom_license (prilagođena licena) je obavezno za navedene verzije."
 
 #: src/olympia/addons/validators.py:102
 msgid "Wrong add-on type for this license."
