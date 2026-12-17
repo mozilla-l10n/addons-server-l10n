@@ -1168,12 +1168,12 @@ msgstr "Contento de {addon} {version} programmate."
 
 #: src/olympia/constants/activity.py:823
 msgid "Content reject scheduled"
-msgstr ""
+msgstr "Repulsa de contento programmate"
 
 #: src/olympia/constants/activity.py:835
 #, python-brace-format
 msgid "{addon} {version} reject scheduled."
-msgstr ""
+msgstr "Repulsa programmate pro {addon} {version}."
 
 #: src/olympia/constants/activity.py:836
 msgid "Rejection scheduled"
@@ -2535,21 +2535,23 @@ msgstr "Multe questiones ha un responsa rapide. Primo controla le folio a questi
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Revisiones e tempores del revisiones"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Perque mi additivo attende pro revision manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Tote le submissiones transversa verificationes automatisate que adjuta mantener nostre ecosystema secur. Alcun submissiones es pois addite al cauda del revision manual pro un persona real pro "
+"reguardar, per exemplo quando nostre verificationes trova alco que besonia un reguardo plus proxime."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Quante tempore prendera un revision manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
@@ -2653,7 +2655,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Contos"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
