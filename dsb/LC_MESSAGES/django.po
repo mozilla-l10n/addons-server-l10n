@@ -2531,7 +2531,7 @@ msgstr "Pomoc za rozšyrjenja a drastwy dostaś"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Wótkaz na toś to pšašanje"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
@@ -2539,11 +2539,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Pśeglědanja a case pśeglědanjow"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Cogodla mój dodank na manuelne pśeglědanje caka?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
@@ -2553,7 +2553,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Kak dłujko buźo manuelne pśeglědanje traś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
@@ -2570,7 +2570,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Pśejźo kužda aktualizacija, kótaruž wózjawjam, manuelny proces pśeglědanja?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
