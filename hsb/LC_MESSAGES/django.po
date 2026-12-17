@@ -2635,7 +2635,7 @@ msgstr "Kluče API, signowanje a nahraća"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr "Wobkrućenska mejlka za mój kluč API njeje dóšła, abo je bjez wotkaz dóšła"
+msgstr "Wobkrućenska mejlka za mój kluč API njeje dóšła, abo je bjez wotkaza dóšła"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."

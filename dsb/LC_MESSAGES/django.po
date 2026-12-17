@@ -2574,7 +2574,7 @@ msgstr "Pśejźo kužda aktualizacija, kótaruž wózjawjam, manuelny proces pś
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Nejwěcej wersijow se signěrujo a awtomatiski wózjawja, zwětšego za minuty."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
@@ -2582,7 +2582,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Móžom swójo pśeglědanje póspěšyś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2597,7 +2597,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Kak móžom ze swójim pśepytowarjom do zwiska stajiś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
@@ -2621,7 +2621,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Jo móžno, se cakańskego rěda za zjawne pśeglědanje wobejś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
@@ -2633,11 +2633,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Kluce API, signěrowanje a nagraśa"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "Wobkšuśeńska mejlka za mój kluc API njejo dojšła, abo jo bźez wótkaza dojšła"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
@@ -2657,19 +2657,19 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Konta"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Kak móžom swóje dodanki do nowego konta Mozilla pśesunuś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Móžośo to sam cyniś, tak dłujko ako móžośo se hyšći pla starego konta pśizjawiś."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Załožćo nowe konto Mozilla, pśeglědujśo jogo e-mailowu adresu a póstajśo pokazowańske mě."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
@@ -2677,15 +2677,15 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Pśidajśo konto ako awtor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Gaž se zjawijo, wótwónoźćo stare konto."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Wóspjetujśo to za kuždy dodank."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
