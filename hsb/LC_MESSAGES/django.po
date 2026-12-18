@@ -2739,7 +2739,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Mój přidatk bu ze sfalšowanymi pohódnoćenjemi z jednej hwěžku přepławjeny"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
