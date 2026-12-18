@@ -2523,35 +2523,41 @@ msgstr "Získajte podporu pre rozšírenia a témy"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Odkaz na túto otázku"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Na mnohé otázky nájdete odpoveď rýchlo. Najskôr si, prosím, pozrite často kladené otázky nižšie. Ak medzi nimi nenájdete tú svoju, môžete nás kontaktovať prostredníctvom formulára na konci tejto "
+"stránky."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Recenzie a čas ich spracovania"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Prečo môj doplnok čaká na manuálnu kontrolu?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Všetky odoslané položky prechádzajú automatickými kontrolami, ktoré pomáhajú chrániť náš ekosystém. Niektoré z nich sa následne zaradia do frontu na manuálne posúdenie človekom, napríklad ak "
+"kontroly odhalia niečo, čo si vyžaduje dôkladnejšie preskúmanie."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Koľko času zaberie manuálna kontrola?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"V súčasnosti nevieme určiť presný čas vybavenia, za čo sa ospravedlňujeme. Dostávame veľké množstvo nových príspevkov, pričom mnohé z nich sú škodlivé, preto môže manuálna kontrola trvať niekoľko "
+"dní až niekoľko týždňov."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2559,22 +2565,24 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Pri konkrétnom doplnku nevieme uviesť presný dátum. O aktuálnej situácii a krokoch, ktoré podnikáme, sa dočítate tu: <a href=\"%(url)s\" %(external_link_attrs)s>Dôležité informácie: Ako riešime "
+"zdĺhavé manuálne kontroly</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Bude každá mnou zverejnená aktualizácia podliehať manuálnej kontrole?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Väčšina verzií sa automaticky podpíše a zverejní, zvyčajne v priebehu niekoľkých minút."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
-msgstr ""
+msgstr "Na manuálne posúdenie sa odkladajú iba príspevky, ktoré označia naše kontroly. Prvý príspevok nového vývojára sa takto posudzuje častejšie než jeho následné bežné aktualizácie."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Môžem urýchliť proces kontroly?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2582,14 +2590,16 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Najviac pomôže, ak priložíte zdrojový kód spolu so zostavovacím skriptom, pomocou ktorého môže kontrolór presne reprodukovať váš balík. Postup nájdete v tejto príručke: <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Uľahčite nám kontrolu zdrojového kódu pridaním zostavovacieho skriptu pre AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Opakovaným nahrávaním nových verzií, opätovným odosielaním ani opakovaným urgovaním sa doplnok v poradí neposunie vyššie."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Ako môžem kontaktovať svojho recenzenta?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
