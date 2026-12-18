@@ -2788,60 +2788,66 @@ msgstr "Nahral(a) som ho do súkromného (nezverejneného) kanála, no chcel(a) 
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Existujúci nahratý doplnok nemožno presunúť medzi kanálmi. Nahrajte novú verziu toho istého doplnku do uvedeného kanála. Po úspešnom schválení bude zverejnená."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Skryl som svoj doplnok a teraz ho neviem znova zviditeľniť"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
-msgstr ""
+msgstr "Doplnok môžete zviditeľniť iba vtedy, ak má v uvedenom kanáli schválenú verziu. Ak vaša nová verzia ešte čaká na kontrolu, táto možnosť bude dostupná až po jej dokončení."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Moja verzia bola schválená, no nezobrazuje sa"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Najprv skontrolujte, do ktorého kanála ste verziu odoslali. Na stránke Centra pre vývojárov svojho doplnku otvorte sekciu <strong>Spravovať stav a verzie</strong>. Verzie odoslané na distribúciu "
+"<strong>Vo vlastnej réžii</strong> (neverejný kanál) sú podpísané, aby ste ich mohli distribuovať sami, a na AMO sa nikdy nezobrazia."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"V takom prípade nemožno verziu presunúť do verejného zoznamu. Nahrajte novú verziu s vyšším číslom a pri otázke, ako ju chcete distribuovať, vyberte možnosť <strong>Na tejto stránke</strong>. Po "
+"schválení sa zobrazí na AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "Požadovaný slug je označený ako obsadený, no príslušná stránka neexistuje"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Ak sa stránka nenašla, neznamená to, že je daný identifikátor voľný. Identifikátory zostávajú rezervované pre doplnky, ktorým patria, a to aj v prípade, že tieto doplnky nie sú zverejnené, sú "
+"neúplné alebo zakázané."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Vo všeobecnosti nepreberáme identifikátor URL doplnku iného vývojára, ani keď sa zdá byť neaktívny."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Používatelia zatiaľ nemajú k dispozícii moju novú verziu"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Je to bežné. Firefox pravidelne vyhľadáva aktualizácie, preto zvyčajne trvá približne 24 až 48 hodín, kým sa schválená verzia dostane k používateľom."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Kontaktujte nás"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Moja otázka nie je zodpovedaná v častých otázkach vyššie a chcem odoslať žiadosť o podporu."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
