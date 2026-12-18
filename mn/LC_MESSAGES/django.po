@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: addons-server 1.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 16:09+0000\n"
+"POT-Creation-Date: 2026-12-18 16:25+0000\n"
 "Language: mn\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -296,7 +296,7 @@ msgstr ""
 msgid "Unsupported file type, please upload an archive file ({extensions})."
 msgstr ""
 
-#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:773
+#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:770
 msgid "Invalid or broken archive."
 msgstr ""
 
@@ -6702,131 +6702,131 @@ msgstr ""
 msgid "This add-on ID is already used by your add-on."
 msgstr ""
 
-#: src/olympia/files/utils.py:85
+#: src/olympia/files/utils.py:82
 msgid "This upload has already been submitted."
 msgstr ""
 
-#: src/olympia/files/utils.py:159 src/olympia/files/utils.py:193 src/olympia/files/utils.py:880
+#: src/olympia/files/utils.py:156 src/olympia/files/utils.py:190 src/olympia/files/utils.py:877
 msgid "Could not parse the manifest file."
 msgstr ""
 
-#: src/olympia/files/utils.py:340
+#: src/olympia/files/utils.py:337
 #, python-brace-format
 msgid "Lowest supported \"strict_min_version\" is {min_version}."
 msgstr ""
 
-#: src/olympia/files/utils.py:369
+#: src/olympia/files/utils.py:366
 #, python-brace-format
 msgid "Unknown \"strict_min_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:381
+#: src/olympia/files/utils.py:378
 #, python-brace-format
 msgid "Unknown \"strict_max_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:560
+#: src/olympia/files/utils.py:557
 msgid "Unsupported compression method in archive."
 msgstr ""
 
-#: src/olympia/files/utils.py:563
+#: src/olympia/files/utils.py:560
 msgid "Unsupported archive type."
 msgstr ""
 
-#: src/olympia/files/utils.py:572
+#: src/olympia/files/utils.py:569
 msgid "Invalid file name in archive. Please make sure all filenames are utf-8 or latin1 encoded."
 msgstr ""
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:586
+#: src/olympia/files/utils.py:583
 #, python-brace-format
 msgid "Invalid file name in archive: {0}"
 msgstr ""
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:594
+#: src/olympia/files/utils.py:591
 #, python-brace-format
 msgid "File exceeding size limit in archive: {0}"
 msgstr ""
 
-#: src/olympia/files/utils.py:614
+#: src/olympia/files/utils.py:611
 msgid "This archive contains a forbidden special file (symbolic / hard link or device / block file)"
 msgstr ""
 
-#: src/olympia/files/utils.py:649
+#: src/olympia/files/utils.py:646
 msgid "Uncompressed size is too large"
 msgstr ""
 
-#: src/olympia/files/utils.py:681
+#: src/olympia/files/utils.py:678
 msgid "Invalid archive."
 msgstr ""
 
-#: src/olympia/files/utils.py:868
+#: src/olympia/files/utils.py:865
 msgid "No manifest.json found"
 msgstr ""
 
-#: src/olympia/files/utils.py:873
+#: src/olympia/files/utils.py:870
 msgid "Invalid or corrupted file."
 msgstr ""
 
-#: src/olympia/files/utils.py:913
+#: src/olympia/files/utils.py:910
 #, python-format
 msgid "The add-on ID in your manifest.json (%s) does not match the ID of your add-on on AMO (%s)"
 msgstr ""
 
-#: src/olympia/files/utils.py:921
+#: src/olympia/files/utils.py:918
 msgid "Duplicate add-on ID found."
 msgstr ""
 
-#: src/olympia/files/utils.py:927
+#: src/olympia/files/utils.py:924
 #, python-brace-format
 msgid "Version numbers should have at most {max_length} characters."
 msgstr ""
 
-#: src/olympia/files/utils.py:933
+#: src/olympia/files/utils.py:930
 msgid "Version numbers should only contain letters, numbers, and these punctuation characters: +*.-_."
 msgstr ""
 
-#: src/olympia/files/utils.py:942
+#: src/olympia/files/utils.py:939
 #, python-brace-format
 msgid "Maximum size for WebExtension themes is {0}."
 msgstr ""
 
-#: src/olympia/files/utils.py:956
+#: src/olympia/files/utils.py:953
 msgid "You cannot submit this type of add-on"
 msgstr ""
 
-#: src/olympia/files/utils.py:960
+#: src/olympia/files/utils.py:957
 msgid "You cannot submit an add-on using an ID ending with this suffix"
 msgstr ""
 
-#: src/olympia/files/utils.py:965
+#: src/olympia/files/utils.py:962
 msgid "You cannot submit a Mozilla Signed Extension"
 msgstr ""
 
-#: src/olympia/files/utils.py:969
+#: src/olympia/files/utils.py:966
 msgid "You cannot submit a language pack"
 msgstr ""
 
-#: src/olympia/files/utils.py:978
+#: src/olympia/files/utils.py:975
 msgid "The locale of an existing dictionary/language pack cannot be changed"
 msgstr ""
 
-#: src/olympia/files/utils.py:1021
+#: src/olympia/files/utils.py:1018
 #, python-brace-format
 msgid "Unsupported file type, please upload a supported file {extensions}."
 msgstr ""
 
-#: src/olympia/files/utils.py:1029
+#: src/olympia/files/utils.py:1026
 msgid "Unexpected error."
 msgstr ""
 
-#: src/olympia/files/utils.py:1034
+#: src/olympia/files/utils.py:1031
 #, python-format
 msgid "The type (%s) does not match the type of your add-on on AMO (%s)"
 msgstr ""
 
-#: src/olympia/files/utils.py:1039
+#: src/olympia/files/utils.py:1036
 msgid "Unknown"
 msgstr ""
 
