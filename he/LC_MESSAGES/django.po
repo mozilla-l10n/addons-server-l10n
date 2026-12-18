@@ -6,9 +6,11 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: addons-server 1.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-18 16:25+0000\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Pontoon\n"
@@ -104,7 +106,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for taking the time to share more about your concerns.\n"
 "\n"
-"After carefully reviewing your appeal, we found that the earlier decision — that this content adheres to Mozilla's policies (%(policy_document_url)s) — was correct. For that reason we will not be taking action against the account or the content.\n"
+"After carefully reviewing your appeal, we found that the earlier decision — that this content adheres to Mozilla's policies (%(policy_document_url)s) — was correct. For that reason we will not be "
+"taking action against the account or the content.\n"
 "%(manual_reasoning_text)s.\n"
 "\n"
 "Thank you again for helping us keep Mozilla Add-ons safe.\n"
@@ -116,7 +119,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for taking the time to share more about your concerns.\n"
 "\n"
-"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have now removed the content and notified the user. Thank you for helping us get this right.\n"
+"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have now removed the content and "
+"notified the user. Thank you for helping us get this right.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_appeal_takedown_delayed.txt:5
@@ -125,7 +129,8 @@ msgid ""
 "\n"
 "Thank you for your report about %(name)s on Mozilla Add-ons, and for providing more information about your concerns.\n"
 "\n"
-"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have asked the developer to make changes, and if they do not update their content, we will remove it.\n"
+"After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have asked the developer to make "
+"changes, and if they do not update their content, we will remove it.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_content_approve.txt:5
@@ -134,14 +139,15 @@ msgid ""
 "\n"
 "Thank you for taking the time to report %(name)s, at %(target_url)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it adheres to Mozilla's policies (%(policy_document_url)s), so it will not be subject to any moderation action. However, we appreciate you flagging it for us.\n"
+"We reviewed your report and the content in question and found that it adheres to Mozilla's policies (%(policy_document_url)s), so it will not be subject to any moderation action. However, we "
+"appreciate you flagging it for us.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_content_approve.txt:7
 #, python-format
 msgid ""
-"If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the appeal"
-" process, including how to file an appeal for this specific decision."
+"If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the "
+"appeal process, including how to file an appeal for this specific decision."
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon.txt:5
@@ -150,7 +156,8 @@ msgid ""
 "\n"
 "Thank you for taking the time to report the following add-on on Mozilla Add-ons: %(name)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). As a result we have removed the content. We appreciate you helping keep Mozilla Add-ons safe.\n"
+"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). As a result we have removed the content. We appreciate you "
+"helping keep Mozilla Add-ons safe.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon_delayed.txt:5
@@ -159,7 +166,8 @@ msgid ""
 "\n"
 "Thank you for taking the time to report the following add-on on Mozilla Add-ons: %(name)s.\n"
 "\n"
-"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). We have requested from the developer to make changes, and if they do not resolve the issue, we will remove the content. Thank you for helping keep Mozilla Add-ons safe.\n"
+"We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). We have requested from the developer to make changes, and if "
+"they do not resolve the issue, we will remove the content. Thank you for helping keep Mozilla Add-ons safe.\n"
 msgstr ""
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_collection.txt:5
@@ -298,7 +306,7 @@ msgstr "לא קיים רשיון עם slug={value}."
 msgid "Unsupported file type, please upload an archive file ({extensions})."
 msgstr "סוג הקובץ לא נתמך, נא להעלות קובץ ארכיון ({extensions})."
 
-#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:773
+#: src/olympia/addons/fields.py:233 src/olympia/devhub/forms.py:809 src/olympia/files/utils.py:770
 msgid "Invalid or broken archive."
 msgstr "ארכיון לא חוקי או פגום."
 
@@ -2563,8 +2571,8 @@ msgstr "הגרסה החיה שלי שבורה, והתיקון תקוע בסקי�
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
-"Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
-" visible on our side and try to address the review as quickly as possible."
+"Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact "
+"is visible on our side and try to address the review as quickly as possible."
 msgstr ""
 "יש להשתמש ב<a href=\"#contact\">טופס ליצירת הקשר למטה</a> כדי להגיש בקשה לסקירה מזורזת. יש לכלול את מזהה התוספת, בערך כמה משתמשים מושפעים ומה לא עובד. נוודא שחומרת הבעיה תהיה גלויה בצד שלנו וננסה "
 "לטפל בסקירה במהירות האפשרית."
@@ -2743,8 +2751,8 @@ msgstr "הגרסה שלי אושרה, אך היא אינה גלויה"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
-"First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
-" own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
+"First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On "
+"your own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
 "ראשית, יש לבדוק לאיזה ערוץ הגשת את הגרסה. בדף מרכז המפתחים של התוספת שלך, יש לפתוח את <strong>ניהול סטטוס וגרסאות</strong>. גרסאות שנשלחו להפצה <strong>בעצמך</strong> (הערוץ הלא רשום) נחתמות עבורך "
 "להפצה עצמית, ולעולם אינן מוצגות ב־AMO."
@@ -2785,8 +2793,8 @@ msgstr "השאלה שלי לא מכוסה בשאלות הנפוצות לעיל, 
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
-"Use this form for support related to your account, policy compliance issues, and more. The more details you share, the easier it is for us to help. For questions about your add-on(s) reviews, please"
-" refer to your add-on(s) version history. We'll get back to you as soon as possible."
+"Use this form for support related to your account, policy compliance issues, and more. The more details you share, the easier it is for us to help. For questions about your add-on(s) reviews, "
+"please refer to your add-on(s) version history. We'll get back to you as soon as possible."
 msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:210
@@ -3237,8 +3245,8 @@ msgstr "דוא״ל"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:225
 msgid ""
-"If you wish to display an e-mail address for support inquiries, enter it here. If you have different addresses for each language multiple translations of this field can be added. It is only relevant"
-" for listed add-ons."
+"If you wish to display an e-mail address for support inquiries, enter it here. If you have different addresses for each language multiple translations of this field can be added. It is only "
+"relevant for listed add-ons."
 msgstr "אם ברצונך להציג כתובת דוא״ל לפניות תמיכה, יש להקליד אותה כאן. אם יש לך כתובות נוספות לכל שפה ניתן להוסיף את השדה הזה בשפות נוספות. תקף רק לתוספות מוצגות."
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:246
@@ -3274,8 +3282,8 @@ msgid ""
 "Any information end users may want to know that isn't necessarily applicable to the add-on summary or description. Common uses include listing known major bugs, information on how to report bugs, "
 "anticipated release date of a new version, etc. It is only relevant for listed add-ons."
 msgstr ""
-"כל מידע שיתכן שמשתמשי הקצה ירצו לדעת שאינו בהכרח שייך לתקציר או התיאור על התוספת. שימושים נפוצים כוללים תיעוד של באגים ידועים, מידע על אופן דיווח באגים, מועדי הוצאה לאור של גרסאות חדשות וכו׳. תקף רק"
-" לתוספות מוצגות."
+"כל מידע שיתכן שמשתמשי הקצה ירצו לדעת שאינו בהכרח שייך לתקציר או התיאור על התוספת. שימושים נפוצים כוללים תיעוד של באגים ידועים, מידע על אופן דיווח באגים, מועדי הוצאה לאור של גרסאות חדשות וכו׳. תקף "
+"רק לתוספות מוצגות."
 
 #: src/olympia/devhub/templates/devhub/addons/edit/technical.html:46
 msgid "Universally unique identifier"
@@ -3295,8 +3303,8 @@ msgstr "לוח לבן"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/technical.html:63
 msgid ""
-"The whiteboard is the place to provide information relevant to your add-on, whatever the version, to the reviewers. Use it to provide ways to test the add-on, and any additional information that may"
-" help. This whiteboard is also editable by reviewers."
+"The whiteboard is the place to provide information relevant to your add-on, whatever the version, to the reviewers. Use it to provide ways to test the add-on, and any additional information that "
+"may help. This whiteboard is also editable by reviewers."
 msgstr "הלוח הלבן הוא המקום לספק מידע רלוונטי של התוספת שלך (בכל גרסה שהיא) לסוקרים. ניתן להשתמש בו כדי לספק דרכים לבדיקת התוספת, וכל מידע נוסף שעשוי לעזור. לוח לבן זה ניתן לעריכה גם על־ידי סוקרים."
 
 #: src/olympia/devhub/templates/devhub/addons/forms_shared/media.html:10
@@ -3979,8 +3987,8 @@ msgstr "חזרה"
 #: src/olympia/devhub/templates/devhub/api/key.html:19
 #, python-format
 msgid ""
-"To execute authenticated calls against the <a %(a_attrs)s href=\"%(docs_url)s\">API</a> as an external consumer, you need to include a <a %(a_attrs)s href=\"%(jwt_url)s\">JSON Web Token (JWT)</a> in"
-" the <code>%(auth_header_name)s</code> header for every request."
+"To execute authenticated calls against the <a %(a_attrs)s href=\"%(docs_url)s\">API</a> as an external consumer, you need to include a <a %(a_attrs)s href=\"%(jwt_url)s\">JSON Web Token (JWT)</a> "
+"in the <code>%(auth_header_name)s</code> header for every request."
 msgstr ""
 
 #: src/olympia/devhub/templates/devhub/api/key.html:23
@@ -4061,10 +4069,12 @@ msgstr ""
 msgid ""
 "Dear add-on developer,\n"
 "\n"
-"We wanted to let you know right away: we noticed that your secret AMO API credentials were included in an add-on submitted to addons.mozilla.org. To keep your account and your add-on(s) safe, we have gone ahead and revoked the affected credentials. There is nothing wrong on your end — this just happens sometimes, and we are here to help you get back on track.\n"
+"We wanted to let you know right away: we noticed that your secret AMO API credentials were included in an add-on submitted to addons.mozilla.org. To keep your account and your add-on(s) safe, we "
+"have gone ahead and revoked the affected credentials. There is nothing wrong on your end — this just happens sometimes, and we are here to help you get back on track.\n"
 "You can generate fresh API credentials any time at %(api_keys_url)s\n"
 "\n"
-"To help keep your credentials secure moving forward, it is best to keep them private and avoid including them in any public repository, add-on, or other public place. Whenever you have a moment, it is worth reviewing your code repositories and extensions to remove any references to your AMO credentials.\n"
+"To help keep your credentials secure moving forward, it is best to keep them private and avoid including them in any public repository, add-on, or other public place. Whenever you have a moment, it "
+"is worth reviewing your code repositories and extensions to remove any references to your AMO credentials.\n"
 "\n"
 "Thank you,\n"
 "The Mozilla Add-ons team"
@@ -4242,11 +4252,11 @@ msgstr "תאימות עבור Firefox for Android"
 
 #: src/olympia/devhub/templates/devhub/includes/android_compatibility_modal.html:4
 msgid ""
-"Did you test your extension to ensure it works as expected on Firefox for Android? If not, please see <a target=\"_blank\" rel=\"noopener noreferrer\" "
-"href=\"https://extensionworkshop.com/documentation/develop/developing-extensions-for-firefox-for-android/\">Developing extensions for Firefox Android</a> for test guidance before submitting."
+"Did you test your extension to ensure it works as expected on Firefox for Android? If not, please see <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://extensionworkshop.com/"
+"documentation/develop/developing-extensions-for-firefox-for-android/\">Developing extensions for Firefox Android</a> for test guidance before submitting."
 msgstr ""
-"האם בדקת את ההרחבה כדי לוודא שהיא פועלת כצפוי ב־Firefox עבור Android? אם לא, נא לעיין ב<a target=\"_blank\" rel=\"noopener noreferrer\" "
-"href=\"https://extensionworkshop.com/documentation/develop/developing-extensions-for-firefox-for-android/\">פיתוח הרחבות עבור Firefox Android</a> לקבלת הנחיות לבדיקה לפני ההגשה."
+"האם בדקת את ההרחבה כדי לוודא שהיא פועלת כצפוי ב־Firefox עבור Android? אם לא, נא לעיין ב<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://extensionworkshop.com/documentation/develop/"
+"developing-extensions-for-firefox-for-android/\">פיתוח הרחבות עבור Firefox Android</a> לקבלת הנחיות לבדיקה לפני ההגשה."
 
 #: src/olympia/devhub/templates/devhub/includes/android_compatibility_modal.html:6
 msgid "Yes, I’ve tested my extension with Firefox for Android"
@@ -6632,131 +6642,131 @@ msgstr "[מצב:%s]"
 msgid "This add-on ID is already used by your add-on."
 msgstr "מזהה התוספת הזה כבר נמצא בשימוש על־ידי התוספת שלך."
 
-#: src/olympia/files/utils.py:85
+#: src/olympia/files/utils.py:82
 msgid "This upload has already been submitted."
 msgstr ""
 
-#: src/olympia/files/utils.py:159 src/olympia/files/utils.py:193 src/olympia/files/utils.py:880
+#: src/olympia/files/utils.py:156 src/olympia/files/utils.py:190 src/olympia/files/utils.py:877
 msgid "Could not parse the manifest file."
 msgstr "לא ניתן לפענח את קובץ ה־manifest."
 
-#: src/olympia/files/utils.py:340
+#: src/olympia/files/utils.py:337
 #, python-brace-format
 msgid "Lowest supported \"strict_min_version\" is {min_version}."
 msgstr ""
 
-#: src/olympia/files/utils.py:369
+#: src/olympia/files/utils.py:366
 #, python-brace-format
 msgid "Unknown \"strict_min_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:381
+#: src/olympia/files/utils.py:378
 #, python-brace-format
 msgid "Unknown \"strict_max_version\" {appver} for {app}"
 msgstr ""
 
-#: src/olympia/files/utils.py:560
+#: src/olympia/files/utils.py:557
 msgid "Unsupported compression method in archive."
 msgstr "שיטת דחיסה לא נתמכת בארכיון."
 
-#: src/olympia/files/utils.py:563
+#: src/olympia/files/utils.py:560
 msgid "Unsupported archive type."
 msgstr "סוג ארכיון לא נתמך."
 
-#: src/olympia/files/utils.py:572
+#: src/olympia/files/utils.py:569
 msgid "Invalid file name in archive. Please make sure all filenames are utf-8 or latin1 encoded."
 msgstr "שם קובץ שגוי בארכיון. נא לוודא שכל שמות הקבצים הם בקידוד utf-8 או latin1."
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:586
+#: src/olympia/files/utils.py:583
 #, python-brace-format
 msgid "Invalid file name in archive: {0}"
 msgstr "שם קובץ שגוי בארכיון: {0}"
 
 #. L10n: {0} is the name of the invalid file.
-#: src/olympia/files/utils.py:594
+#: src/olympia/files/utils.py:591
 #, python-brace-format
 msgid "File exceeding size limit in archive: {0}"
 msgstr "הקובץ חורג ממגבלת הגודל בארכיון: {0}"
 
-#: src/olympia/files/utils.py:614
+#: src/olympia/files/utils.py:611
 msgid "This archive contains a forbidden special file (symbolic / hard link or device / block file)"
 msgstr ""
 
-#: src/olympia/files/utils.py:649
+#: src/olympia/files/utils.py:646
 msgid "Uncompressed size is too large"
 msgstr "הגודל הלא דחוס גדול מדי"
 
-#: src/olympia/files/utils.py:681
+#: src/olympia/files/utils.py:678
 msgid "Invalid archive."
 msgstr "ארכיון שגוי."
 
-#: src/olympia/files/utils.py:868
+#: src/olympia/files/utils.py:865
 msgid "No manifest.json found"
 msgstr "לא נמצא manifest.json"
 
-#: src/olympia/files/utils.py:873
+#: src/olympia/files/utils.py:870
 msgid "Invalid or corrupted file."
 msgstr "קובץ פגום או לא תקין."
 
-#: src/olympia/files/utils.py:913
+#: src/olympia/files/utils.py:910
 #, python-format
 msgid "The add-on ID in your manifest.json (%s) does not match the ID of your add-on on AMO (%s)"
 msgstr "מזהה התוספת ב־manifest.json שלך (%s) אינה תואמת את מזהה התוספת שלך ב־AMO‏ (%s)"
 
-#: src/olympia/files/utils.py:921
+#: src/olympia/files/utils.py:918
 msgid "Duplicate add-on ID found."
 msgstr "נמצא מזהה תוספת כפול."
 
-#: src/olympia/files/utils.py:927
+#: src/olympia/files/utils.py:924
 #, python-brace-format
 msgid "Version numbers should have at most {max_length} characters."
 msgstr "מספרי הגרסאות חייבים להיות באורך של {max_length} תווים לכל היותר."
 
-#: src/olympia/files/utils.py:933
+#: src/olympia/files/utils.py:930
 msgid "Version numbers should only contain letters, numbers, and these punctuation characters: +*.-_."
 msgstr "מספרי גרסאות אמורים להכיל אך ורק תווים, מספרים ואת הסימנים הבאים: +*.-_."
 
-#: src/olympia/files/utils.py:942
+#: src/olympia/files/utils.py:939
 #, python-brace-format
 msgid "Maximum size for WebExtension themes is {0}."
 msgstr "הגודל המירב עבור ערכות נושא WebExtension הוא {0}."
 
-#: src/olympia/files/utils.py:956
+#: src/olympia/files/utils.py:953
 msgid "You cannot submit this type of add-on"
 msgstr "לא ניתן להגיש תוספת מסוג זה"
 
-#: src/olympia/files/utils.py:960
+#: src/olympia/files/utils.py:957
 msgid "You cannot submit an add-on using an ID ending with this suffix"
 msgstr "לא ניתן להגיש תוספת עם המשתמשת במזהה שמסתיים ב־סיומת זו"
 
-#: src/olympia/files/utils.py:965
+#: src/olympia/files/utils.py:962
 msgid "You cannot submit a Mozilla Signed Extension"
 msgstr "לא ניתן להגיש הרחבות החתומות על־ידי Mozilla"
 
-#: src/olympia/files/utils.py:969
+#: src/olympia/files/utils.py:966
 msgid "You cannot submit a language pack"
 msgstr "לא ניתן להגיש ערכת שפה"
 
-#: src/olympia/files/utils.py:978
+#: src/olympia/files/utils.py:975
 msgid "The locale of an existing dictionary/language pack cannot be changed"
 msgstr "לא ניתן לשנות את השפה של מילון או חבילת שפה קיימת"
 
-#: src/olympia/files/utils.py:1021
+#: src/olympia/files/utils.py:1018
 #, python-brace-format
 msgid "Unsupported file type, please upload a supported file {extensions}."
 msgstr "סוג הקובץ אינו נתמך, נא להעלות קובץ {extensions} נתמך."
 
-#: src/olympia/files/utils.py:1029
+#: src/olympia/files/utils.py:1026
 msgid "Unexpected error."
 msgstr "שגיאה בלתי צפויה."
 
-#: src/olympia/files/utils.py:1034
+#: src/olympia/files/utils.py:1031
 #, python-format
 msgid "The type (%s) does not match the type of your add-on on AMO (%s)"
 msgstr "הסוג (%s) אינו תואם את סוג התוספת שלך ב־AMO‏ (%s)"
 
-#: src/olympia/files/utils.py:1039
+#: src/olympia/files/utils.py:1036
 msgid "Unknown"
 msgstr "לא ידוע"
 
@@ -7415,8 +7425,8 @@ msgstr "הגעת למגבלת ההגשה עבור סוג תוכן זה, נא ל�
 
 #: src/olympia/users/models.py:1576
 msgid ""
-"Before starting, please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules. The Firefox Add-on Distribution Agreement also links to our Privacy Notice"
-" which explains how we handle your information."
+"Before starting, please read and accept our Firefox Add-on Distribution Agreement as well as our Review Policies and Rules. The Firefox Add-on Distribution Agreement also links to our Privacy "
+"Notice which explains how we handle your information."
 msgstr "לפני שנתחיל, נא לקרוא ולאשר את הסכם הפצת התוספות של Firefox כמו גם הכללים והמדיניות שלנו לסקירה. הסכם הפצת התוספות של Firefox מקשר גם אל הצהרת הפרטיות שלנו שמסבירה איך אנחנו מטפלים במידע שלך."
 
 #: src/olympia/users/models.py:1590
@@ -7536,7 +7546,8 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"You are receiving this message to let you know that your user account %(name)s on %(site_url)s has been deleted. If you recently deleted your Mozilla account, this may have happened automatically as part of that process.\n"
+"You are receiving this message to let you know that your user account %(name)s on %(site_url)s has been deleted. If you recently deleted your Mozilla account, this may have happened automatically "
+"as part of that process.\n"
 "\n"
 "Thank you for having been part of the Firefox add-ons community. If you believe this was a mistake or have any questions, please get in touch with us.\n"
 "\n"
