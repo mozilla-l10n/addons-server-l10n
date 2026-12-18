@@ -2816,7 +2816,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Η έκδοση μου έχει εγκριθεί, αλλά δεν είναι ορατή"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -2852,7 +2852,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Επικοινωνία"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
