@@ -2530,7 +2530,7 @@ msgstr "Támogatás kérése a kiegészítőkhöz és a témákhoz"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Hivatkozás erre a kérdésre"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
@@ -2656,31 +2656,31 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Fiókok"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Hogyan vihetem át a kiegészítőimet egy új Mozilla-fiókba?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Ezt saját maga teheti meg, ha még be tud jelentkezni a régi fiókjába."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Hozza létre az új Mozilla-fiókot, ellenőrizze az e-mail-címét, és állítson be megjelenítendő nevet."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "A Fejlesztőközpontban nyissa meg a kiegészítő szerkesztési oldalát, és ugorjon a <strong>Szerzők és licenc kezelése</strong> szakaszhoz."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Adja hozzá az új fiókot szerzőként."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Amint megjelenik, távolítsa el a régi fiókot."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
@@ -2799,31 +2799,33 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "A kért webcímrészlet foglalt, de az oldala nem található"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Ha egy oldal nem található, az nem jelenti azt, hogy a webcímrészlet szabad. Azt továbbra is az azt használó kiegészítő számára tartjuk fenn, akkor is, ha a kiegészítő nincs listázva, hiányos vagy "
+"le van tiltva."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Általában nem vesszük el egy másik fejlesztő kiegészítőjének webcímrészletét, még akkor sem, ha a kiegészítő inaktívnak tűnik."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "A felhasználók még nem kapják meg az új verziómat"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Ez várható. A Firefox rendszeres időközönként ellenőrzi a frissítéseket, így általában 24-48 órát vesz igénybe, amíg a jóváhagyott verzió eléri a felhasználókat."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Kapcsolat"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "A fenti GYIK-ben nem találok választ a kérdésemre, ezért támogatási kérést küldenék."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
