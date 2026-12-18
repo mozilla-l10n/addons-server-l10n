@@ -2611,7 +2611,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Mója wersija live jo wobškóźona a pórěźenje hyšći w pśeglědowanju štycy. Co móžom cyniś?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
