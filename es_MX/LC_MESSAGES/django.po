@@ -145,6 +145,8 @@ msgid ""
 "If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the appeal"
 " process, including how to file an appeal for this specific decision."
 msgstr ""
+"Si consideras que el contenido no cumple con las políticas de Mozilla, tienes derecho a apelar esta decisión en un plazo de 6 meses a partir de la fecha de este correo electrónico. Consulta "
+"%(appeal_url)s para obtener más información sobre el proceso de apelación, incluido cómo presentar una apelación contra esta decisión en particular."
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon.txt:5
 #, python-format
