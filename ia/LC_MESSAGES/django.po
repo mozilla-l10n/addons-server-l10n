@@ -2558,6 +2558,8 @@ msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Nos non ha un tempore de responsa fixe a iste momento, e nos regretta re isto. Nos vide un grande influxo de nove invios, multe de illos maligne, assi un revision manual pote tardar ab alcun dies a "
+"alcun septimanas."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2565,18 +2567,22 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Nos non pote dar un data pro un additivo specific. Nos scribeva re cosa eveni e illo que nos face re illo ci: <a href=\"%(url)s\" %(external_link_attrs)s>Actualisation importante: affrontar le "
+"problema del longe tempores del revision manual</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Cata actualisation que io publicara transversara le processo de revision manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Le major parte del versiones es firmate e publicate automaticamente, usualmente in minutas."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Solo invios que nostre verificationes signala es reservate a un persona. Un prime invio de un nove disveloppator es plus probabile haber ille reguardo que le actualisationes de routine que seque "
+"illo."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
