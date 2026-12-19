@@ -1493,11 +1493,11 @@ msgstr "Izpolnite kratko anketo"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr "Zakaj ste preklopili nazaj?"
+msgstr "Zakaj ste se vrnili?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr "Sporočite nam, da se lahko izboljšamo"
+msgstr "Sporočite nam, da se bomo lahko izboljšali"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -2511,11 +2511,11 @@ msgstr "Povezava do tega vprašanja"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr "Mnoga vprašanja imajo hiter odgovor. Najprej si oglejte pogosta vprašanja. Če vaš ni pokrit, se lahko obrnete na nas prek obrazca na koncu te strani."
+msgstr "Na številna vprašanja lahko hitro najdete odgovor. Najprej preglejte spodnja pogosto zastavljena vprašanja. Če med njimi ni vašega, nam lahko pišete prek obrazca na dnu te strani."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr "Pregledi in časi pregledov"
+msgstr "Pregledi in časi pregledovanja"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
@@ -2650,7 +2650,7 @@ msgstr "Računi"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr "Kako premaknem svoje dodatke v nov račun Mozilla?"
+msgstr "Kako prenesem svoje dodatke v nov račun Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
@@ -2658,27 +2658,27 @@ msgstr "To lahko storite sami, v kolikor se še vedno lahko prijavite v stari ra
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr "Ustvarite nov Mozillin račun, preverite njegov e-poštni naslov in nastavite prikazno ime."
+msgstr "Ustvarite nov račun Mozilla, potrdite njegov e-poštni naslov in nastavite prikazno ime."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr "V razvojnem zvezdišču odprite stran za urejanje dodatka in odprite <strong>Upravljanje avtorjev in licenco</strong>."
+msgstr "V razvojnem zvezdišču odprite stran za urejanje dodatka in odprite <strong>Upravljanje avtorjev in licenc</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr "Dodaj nov račun kot avtorja."
+msgstr "Dodajte novi račun kot avtorja."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr "Ko se prikaže, odstranite stari račun."
+msgstr "Potem ko se prikaže, odstranite stari račun."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr "Ponovite za vsak dodatek."
+msgstr "Ponovite postopek za vsak dodatek."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr "Moj e-poštni naslov ni dovoljen za pošiljanje dodatkov"
+msgstr "Mojemu e-poštnemu naslovu ni dovoljeno oddajati dodatkov"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
@@ -3068,7 +3068,7 @@ msgstr "Zavrni"
 
 #: src/olympia/devhub/templates/devhub/addons/listing/item_actions.html:53 src/olympia/devhub/templates/devhub/addons/owner.html:5 src/olympia/devhub/templates/devhub/includes/addons_edit_nav.html:3
 msgid "Manage Authors & License"
-msgstr "Upravljanje z avtorji in licencami"
+msgstr "Upravljanje avtorjev in licenc"
 
 #: src/olympia/devhub/templates/devhub/addons/owner.html:23
 msgid "Authors"
