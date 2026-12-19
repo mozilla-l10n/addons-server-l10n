@@ -231,7 +231,7 @@ msgstr "Las imágenes no pueden ser animadas."
 #: src/olympia/accounts/serializers.py:190
 #, python-brace-format
 msgid "Please use images smaller than {}MB."
-msgstr ""
+msgstr "Por favor, usa imágenes de menos de {}MB."
 
 #: src/olympia/accounts/views.py:216
 msgid "Need help?"
@@ -339,7 +339,7 @@ msgstr "Las imágenes deben ser menores de %dMB."
 #: src/olympia/search/filters.py:209 src/olympia/search/filters.py:358 src/olympia/search/filters.py:464
 #, python-brace-format
 msgid "Invalid \"{}\" parameter."
-msgstr ""
+msgstr "Parámetro \"{}\" no válido."
 
 #: src/olympia/addons/models.py:2368 src/olympia/addons/models.py:2451 src/olympia/constants/base.py:72
 msgid "Listed"
@@ -366,7 +366,7 @@ msgstr ""
 
 #: src/olympia/addons/serializers.py:596
 msgid "Please add two-factor authentication to your account to submit extensions."
-msgstr ""
+msgstr "Por favor, habilita la autenticación en dos pasos en tu cuenta para enviar extensiones."
 
 #: src/olympia/addons/serializers.py:666
 #, python-format
@@ -404,7 +404,7 @@ msgstr "Este identificador no puede usarse. Por favor, elige otro."
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Los temas no admiten íconos."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
@@ -755,7 +755,7 @@ msgstr "No disponible por razones legales."
 
 #: src/olympia/api/exceptions.py:42
 msgid "Request was throttled."
-msgstr ""
+msgstr "Se restringió la solicitud."
 
 #: src/olympia/api/exceptions.py:49
 #, python-brace-format
