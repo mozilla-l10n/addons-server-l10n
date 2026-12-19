@@ -2737,11 +2737,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "ID, kótarež su słušali k wulašowanemu dodankoju, njedaju se teke znowego wužywaś. Wužywajśo nowy ID w swójom manifesće."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "Mój dodank jo se zalał ze sfalšowanymi pógódnośenjami z jadneju gwězdku"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
