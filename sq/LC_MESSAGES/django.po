@@ -330,7 +330,7 @@ msgstr "Figurat duhet të jenë më të vogla se %dMB"
 #: src/olympia/search/filters.py:209 src/olympia/search/filters.py:358 src/olympia/search/filters.py:464
 #, python-brace-format
 msgid "Invalid \"{}\" parameter."
-msgstr ""
+msgstr "Parametër i pavlefshëm \"{}\"."
 
 #: src/olympia/addons/models.py:2368 src/olympia/addons/models.py:2451 src/olympia/constants/base.py:72
 msgid "Listed"
@@ -357,7 +357,7 @@ msgstr ""
 
 #: src/olympia/addons/serializers.py:596
 msgid "Please add two-factor authentication to your account to submit extensions."
-msgstr ""
+msgstr "Që të parashtroni zgjerime, ju lutemi, shtoni te llogaria juaj mirëfilltësim dyfaktorësh."
 
 #: src/olympia/addons/serializers.py:666
 #, python-format
@@ -395,7 +395,7 @@ msgstr "Ky identifikues s’mund të përdoret. Ju lutemi, zgjidhni një tjetër
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
-msgstr ""
+msgstr "Temat s’mbulojnë ikona."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
@@ -412,7 +412,7 @@ msgstr "Hiq versionin më të freskët, mund të bëhet prapakthim vetëm te ver
 
 #: src/olympia/addons/utils.py:34
 msgid "This add-on summary or description cannot be used."
-msgstr ""
+msgstr "S’mund të përdoret kjo përmbledhje apo ky përshkrim shtese."
 
 #: src/olympia/addons/utils.py:70
 msgid "Add-on names cannot contain the Mozilla or Firefox trademarks."
@@ -744,14 +744,14 @@ msgstr "Jo e passhme, për arsye ligjore."
 
 #: src/olympia/api/exceptions.py:42
 msgid "Request was throttled."
-msgstr ""
+msgstr "Kërkesa u kufizua."
 
 #: src/olympia/api/exceptions.py:49
 #, python-brace-format
 msgid "Expected available in {wait} second."
 msgid_plural "Expected available in {wait} seconds."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Pritet të jetë gati për {wait} sekondë."
+msgstr[1] "Pritet të jetë gati për {wait} sekonda."
 
 #: src/olympia/api/fields.py:91
 #, python-brace-format
@@ -1487,7 +1487,7 @@ msgstr ""
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Na e bëni të ditur, që kështu të mund të përmirësohemi"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -2056,12 +2056,12 @@ msgstr "Shfuqizoje"
 
 #: src/olympia/devhub/forms.py:1516
 msgid "Re-send email confirmation"
-msgstr ""
+msgstr "Ridërgo ripohim me email"
 
 #: src/olympia/devhub/forms.py:1573
 #, python-brace-format
 msgid "Please click the button below to generate API credentials for user <strong>{name}</strong>."
-msgstr ""
+msgstr "Ju lutemi, klikoni butonin më poshtë, për të prodhuar kredenciale API për përdoruesin <strong>{name}</strong>."
 
 #: src/olympia/devhub/forms.py:1598
 msgid "You don't have any API credentials."
@@ -2089,31 +2089,31 @@ msgstr "Subjekt"
 
 #: src/olympia/devhub/forms.py:1789
 msgid "Summarize the issue in a few words"
-msgstr ""
+msgstr "Përmblidheni çështjen me pak fjalë"
 
 #: src/olympia/devhub/forms.py:1793
 msgid "Choose a category"
-msgstr ""
+msgstr "Zgjidhni një kategori"
 
 #: src/olympia/devhub/forms.py:1794
 msgid "Select category"
-msgstr ""
+msgstr "Përzgjidhni kategori"
 
 #: src/olympia/devhub/forms.py:1799
 msgid "Give us more details about the issue"
-msgstr ""
+msgstr "Na jepni më tepër hollësi rreth çështjes"
 
 #: src/olympia/devhub/forms.py:1801
 msgid "Describe the issue"
-msgstr ""
+msgstr "Përshkruani çështjen"
 
 #: src/olympia/devhub/serializers.py:12
 msgid "Technical support for making your add-on compliant"
-msgstr ""
+msgstr "Asistencë teknike për ta bërë shtesën tuaj të pajtueshme me rregulla"
 
 #: src/olympia/devhub/serializers.py:13
 msgid "Issue with addons.mozilla.org"
-msgstr ""
+msgstr "Çështje me addons.mozilla.org"
 
 #: src/olympia/devhub/tasks.py:175
 msgid "Invalid or corrupt add-on file."
@@ -2372,7 +2372,7 @@ msgstr "Që të vazhdohet, duhet të jepni hollësi të mëtejshme."
 
 #: src/olympia/devhub/views.py:2109
 msgid "A confirmation link will be sent to your email address shortly."
-msgstr ""
+msgstr "Së shpejti do të dërgohet një lidhje ripohimi te adresa juaj email."
 
 #: src/olympia/devhub/views.py:2124
 msgid "Your old credentials were revoked and are no longer valid."
@@ -2504,7 +2504,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Pse është në pritje shtesa ime për shqyrtim dorazi?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
@@ -2646,11 +2646,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Përsëriteni për secilën shtesë."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Adresa ime email s’lejohet të parashtrojë shtesa"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
