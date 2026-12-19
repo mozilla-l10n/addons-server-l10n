@@ -111,6 +111,13 @@ msgid ""
 "\n"
 "Thank you again for helping us keep Mozilla Add-ons safe.\n"
 msgstr ""
+"\n"
+"Gracias por tu reporte sobre %(name)s en Complementos de Mozilla y por tomarte el tiempo de compartir más detalles sobre tus inquietudes.\n"
+"\n"
+"Después de revisar cuidadosamente tu apelación, determinamos que la decisión anterior — que este contenido cumple con las políticas de Mozilla (%(policy_document_url)s) — fue correcta. Por ese motivo, no tomaremos medidas contra la cuenta ni contra el contenido.\n"
+"%(manual_reasoning_text)s.\n"
+"\n"
+"Gracias nuevamente por ayudarnos a mantener la seguridad de Complementos de Mozilla.\n"
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_appeal_takedown.txt:5
 #, python-format
