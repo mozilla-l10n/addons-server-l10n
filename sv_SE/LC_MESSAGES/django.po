@@ -2825,19 +2825,19 @@ msgstr "Sluggen jag vill använda uppges vara upptagen, men sidan går inte att 
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
-msgstr ""
+msgstr "Att en sida inte kan hittas betyder inte att sluggen är ledig. Sluggar förblir reserverade för de tillägg som innehar dem, även om tilläggen är olistade, ofullständiga eller inaktiverade."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Vi tar i regel inte en slugg från en annan utvecklares tillägg, även om tillägget verkar vara inaktivt."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Användarna har inte fått min nya version än"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Detta är helt normalt. Firefox söker regelbundet efter uppdateringar, så det tar vanligtvis omkring 24–48 timmar innan en godkänd version når användarna."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
@@ -2845,7 +2845,7 @@ msgstr "Kontakta oss"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Min fråga besvaras inte i vanliga frågor ovan och jag vill skicka en supportförfrågan."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
