@@ -2519,35 +2519,39 @@ msgstr "Få support för tillägg och teman"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Länka till den här frågan"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "Många frågor kan besvaras snabbt. Läs gärna igenom de vanliga frågorna nedan först. Om du inte hittar svaret på din fråga kan du kontakta oss via formuläret längst ned på sidan."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Granskningar och handläggningstider"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Varför inväntar mitt tillägg en manuell granskning?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Alla inskickade bidrag genomgår automatiska kontroller som bidrar till att hålla vårt ekosystem säkert. Vissa bidrag placeras därefter i kön för manuell granskning av en person, till exempel om "
+"kontrollerna upptäcker något som behöver undersökas närmare."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Hur lång tid tar det att genomföra en manuell granskning?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Vi kan för närvarande inte ange någon fast handläggningstid, vilket vi beklagar. Vi får in ett stort antal nya bidrag, varav många är skadliga, så en manuell granskning kan ta allt från några dagar "
+"till flera veckor."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2555,22 +2559,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Vi kan inte ange något datum för ett specifikt tillägg. Här beskriver vi vad som händer och vilka åtgärder vi vidtar: <a href=\"%(url)s\" %(external_link_attrs)s>Viktig uppdatering: Åtgärder för att"
+" hantera de långa manuella granskningstiderna</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Måste alla uppdateringar jag publicerar granskas manuellt?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "De flesta versioner signeras och publiceras automatiskt, oftast inom några minuter."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Endast inskickade bidrag som flaggas i våra kontroller läggs åt sidan för manuell granskning. Det första bidraget från en ny utvecklare granskas oftare på detta sätt än de rutinmässiga uppdateringar"
+" som följer."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Kan jag få min granskning att gå snabbare?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2578,6 +2586,8 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Det som verkligen underlättar är att bifoga källkoden tillsammans med ett byggskript som granskaren kan köra för att återskapa paketet exakt. Den här guiden visar hur: <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Underlätta vår granskning av källkoden genom att lägga till ett byggskript för AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
