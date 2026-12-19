@@ -2766,56 +2766,62 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr "Listningar, versioner och URL-namn"
+msgstr "Listningar, versioner och sluggar"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Jag råkade ta bort en version. Kan ni återställa den?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Nej, tyvärr. När en version tas bort från AMO är det permanent, och därför får du två varningar innan du bekräftar borttagningen."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "Versionsnumret låses därefter, så du kan inte ladda upp versionen igen."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Jag laddade upp till den privata (olistade) kanalen men ville att den skulle vara offentlig"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "En befintlig uppladdning kan inte flyttas mellan kanaler. Ladda upp en ny version av samma tillägg till den listade kanalen. Den publiceras när den har godkänts i granskningen."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Jag dolde mitt tillägg och kan inte visa det igen"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Du kan bara göra ett tillägg synligt om det har en godkänd version i den angivna kanalen. Om din nya version fortfarande väntar på granskning förblir alternativet otillgängligt tills granskningen är"
+" klar."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Min version är godkänd, men syns inte"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Kontrollera först vilken kanal du skickade in versionen till. Öppna <strong>Hantera status &amp; versioner</strong> på tilläggets sida i utvecklarcentret. Versioner som skickas in för distribution "
+"<strong>på egen hand</strong> (den olistade kanalen) signeras så att du själv kan distribuera dem och visas aldrig på AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"I så fall kan versionen inte flyttas till den offentliga listningen. Ladda upp en ny version med ett högre versionsnummer och välj <strong>På den här webbplatsen</strong> när du får frågan hur den "
+"ska distribueras. Den visas på AMO så snart den har godkänts."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "Sluggen jag vill använda uppges vara upptagen, men sidan går inte att hitta"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
