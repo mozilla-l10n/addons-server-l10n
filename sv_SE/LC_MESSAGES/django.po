@@ -2671,15 +2671,15 @@ msgstr "Hur överför jag mina tillägg till ett nytt Mozilla-konto?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Du kan göra det på egen hand, förutsatt att du fortfarande kan logga in på det gamla kontot."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Skapa det nya Mozilla-kontot, bekräfta e-postadressen och välj ett visningsnamn."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "Öppna tilläggets redigeringssida i utvecklarportalen och gå till <strong>Hantera upphovsmän &amp; licens</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."

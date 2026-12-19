@@ -2817,7 +2817,7 @@ msgstr "Bize ulaşın"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr "Sorum yukarıdaki SSS'de yanıtlanmıyor ve destek talebi göndermek istiyorum."
+msgstr "Sorum yukarıdaki SSS’de yanıtlanmıyor ve destek talebi göndermek istiyorum."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
