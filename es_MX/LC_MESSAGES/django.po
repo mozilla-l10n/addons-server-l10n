@@ -761,8 +761,8 @@ msgstr "Se restringió la solicitud."
 #, python-brace-format
 msgid "Expected available in {wait} second."
 msgid_plural "Expected available in {wait} seconds."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Se espera que esté disponible en {wait} segundo."
+msgstr[1] "Se espera que esté disponible en {wait} segundos."
 
 #: src/olympia/api/fields.py:91
 #, python-brace-format
@@ -1318,11 +1318,11 @@ msgstr "Revisión del listado solicitada"
 #: src/olympia/constants/activity.py:1334
 #, python-brace-format
 msgid "Decision on {addon} made with no new action taken."
-msgstr ""
+msgstr "Se tomó una decisión sobre {addon} sin adoptar nuevas medidas."
 
 #: src/olympia/constants/activity.py:1335
 msgid "Decision made"
-msgstr ""
+msgstr "Decisión tomada"
 
 #: src/olympia/constants/applications.py:24 src/olympia/constants/categories.py:241
 msgid "Firefox"
@@ -1494,11 +1494,11 @@ msgstr "Responde nuestra breve encuesta"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "¿Por qué regresaste a la versión anterior?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Cuéntanos para que podamos mejorar"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
