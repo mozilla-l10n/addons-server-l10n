@@ -2582,10 +2582,11 @@ msgstr "A legtöbb verziót automatikusan aláírjuk és közzétesszük, által
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Csak azok a beküldések vannak félretéve egy személynek, amelyeket az ellenőrzéseink megjelöltek. Egy új fejlesztő első beküldése nagyobb eséllyel kapja meg ezt, mint az azt követő rutinfrissítések."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Felgyorsíthatom az ellenőrzést?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
