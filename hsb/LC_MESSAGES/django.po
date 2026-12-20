@@ -2534,6 +2534,8 @@ msgstr "Wotkaz na tute prašenje"
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Wjele prašenjow spěšnu wotmołwu ma. Prošu čitajće najprjedy slědowace husto stajene prašenja. Jeli waše prašenje tam njenamakaće, móžeće so z pomocu formulara na kóncu strony z nami do zwiska "
+"stajić."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
