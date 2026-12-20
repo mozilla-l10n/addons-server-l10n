@@ -2534,15 +2534,15 @@ msgstr "Hivatkozás erre a kérdésre"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "Sok kérdésre van gyors válasz. Először ellenőrizze a gyakran ismételt kérdéseket. Ha az Öné nem szerepel, akkor az oldal végén található űrlap segítségével felveheti velünk a kapcsolatot."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Ellenőrzések és ellenőrzési idők"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Miért vár a kiegészítőm kézi ellenőrzésre?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
