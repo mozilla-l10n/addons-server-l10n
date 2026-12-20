@@ -2583,6 +2583,8 @@ msgstr "Najwjace wersijow so signuje a awtomatisce wozjewja, zwjetša za mjeńš
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Jenož zapodaće, kotrež naše přepruwowanja woznamjenjeja, so wot wosoby manuelnje přepruwuja. Prěnje zapodaće wot noweho wuwiwarja so skerje na tute wašnje přepruwuje hač normalne aktualizacije po "
+"nim."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
@@ -2594,6 +2596,8 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Jenička wěc, kotraž woprawdźe pomha, je, waš žórłowy kode ze skriptom za kompilowanje, kotryž pruwowar móže wuwjesć, zo by waš pakćik eksaktnje reprodukował. Tutón nawod was wjedźe: <a "
+"href=\"%(url)s\" %(external_link_attrs)s>Podpěrajće naš proces přepruwowanja žórłoweho koda a přidajće skript za kompilowanje za AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
