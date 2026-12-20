@@ -2561,7 +2561,7 @@ msgstr "Kak dołho budźe manuelne přepruwowanje trać?"
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
-msgstr ""
+msgstr "Bohužel kruty wobdźěłanski čas tuchwilu nimamy. Widźimy jara wjele nowych zapodaćow, wjele z nich złowólne, ta zo manuelne přepruwowanje móže mjez mało dnjemi a wjacorymi tydźenjemi trać."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2569,6 +2569,8 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Njemóžemy wěsty datum za wěsty přidatk podać. Tu smy napisali, štož so stawa a štož činimy: <a href=\"%(url)s\" %(external_link_attrs)s>Wažna aktualizacija: Naprawy přećiwo dołhim čakanskim časam "
+"manuelnych přepruwowanjow</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
