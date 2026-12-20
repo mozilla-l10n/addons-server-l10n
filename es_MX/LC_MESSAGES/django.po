@@ -6485,7 +6485,7 @@ msgstr "Ver las selecciones del personal"
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1174
 msgid "Read more"
-msgstr ""
+msgstr "Leer más"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1177
@@ -6722,7 +6722,7 @@ msgstr "Ver más selecciones de los editores"
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1297
 msgid "Essential extensions"
-msgstr ""
+msgstr "Extensiones esenciales"
 
 #: src/olympia/files/models.py:327
 msgid "Unreviewed"
@@ -7516,7 +7516,7 @@ msgstr "El software o dispositivo que estás utilizando no está permitido para 
 
 #: src/olympia/users/models.py:1423
 msgid "You have reached the submission limit for this type of content, please try again later."
-msgstr ""
+msgstr "Has alcanzado el límite de envíos para este tipo de contenido, por favor, inténtalo de nuevo más tarde."
 
 #: src/olympia/users/models.py:1576
 msgid ""
@@ -7570,7 +7570,7 @@ msgstr "Notificaciones de usuario"
 #: src/olympia/users/tasks.py:223
 #, python-brace-format
 msgid "Verify your email ({})"
-msgstr ""
+msgstr "Verifica tu correo electrónico ({})"
 
 #: src/olympia/users/utils.py:92
 msgid "An author has been added to your add-on"
