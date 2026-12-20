@@ -2594,6 +2594,8 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Ami igazán sokat segít, az a forráskód mellékelése egy olyan összeállítási parancsfájllal, amelyet futtatva az ellenőrző pontosan reprodukálhatja a csomagot. Ez az útmutató végigvezeti a folyamaton:"
+" <a href=\"%(url)s\" %(external_link_attrs)s>Segítse a forráskód-ellenőrzési folyamatunkat: adjon hozzá egy AMO-s összeállítási parancsfájlt</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
