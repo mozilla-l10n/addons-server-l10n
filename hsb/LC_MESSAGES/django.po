@@ -2601,7 +2601,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Nahrawanje nowych wersijow, wospjetne zapodawanje abo stajne naprašowanja waš přidatk w čakanskim rynku horje njepřinjesu."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
