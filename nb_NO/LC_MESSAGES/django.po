@@ -1513,11 +1513,11 @@ msgstr "Ta vår korte undersøkelse"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Hvorfor byttet du tilbake?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
-msgstr ""
+msgstr "Gi oss beskjed slik at vi kan forbedre oss"
 
 #: src/olympia/constants/blocklist.py:30
 msgid "Blocked"
@@ -2522,7 +2522,7 @@ msgstr "Få brukerstøtte for utvidelser og temaer"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Lenke til dette spørsmålet"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
