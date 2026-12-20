@@ -2550,6 +2550,8 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Wšě zapodaća so awtomatisce přepruwuja, zo by naš ekosystem wěsty wostał. Někotre zapodaća so potom manuelnemu přepruwowanju přidawaja, zo by woprawdźita wosoba je wobhladała, na přikład, hdyž naše "
+"přepruwowanja něšto namakaja, kotrež sej dyrbja dokładnišo wobhladać."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
