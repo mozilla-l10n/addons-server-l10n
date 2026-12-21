@@ -2583,7 +2583,7 @@ msgstr "Najwjace wersijow so signuje a awtomatisce wozjewja, zwjetša za mjeńš
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
-"Jenož zapodaće, kotrež naše přepruwowanja woznamjenjeja, so wot wosoby manuelnje přepruwuja. Prěnje zapodaće wot noweho wuwiwarja so skerje na tute wašnje přepruwuje hač normalne aktualizacije po "
+"Jenož zapodaća, kotrež naše přepruwowanja woznamjenjeja, so wot wosoby manuelnje přepruwuja. Prěnje zapodaće wot noweho wuwiwarja so skerje na tute wašnje přepruwuje hač normalne aktualizacije po "
 "nim."
 
 #: src/olympia/devhub/templates/devhub/support.html:51

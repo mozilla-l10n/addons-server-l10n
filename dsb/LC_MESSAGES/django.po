@@ -2571,6 +2571,8 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Njamóžomy wěsty datum za wěsty dodank pódaś. How smy napisali, což se stawa a což cynimy: <a href=\"%(url)s\" %(external_link_attrs)s>Wažna aktualizacija: Napšawy pśeśiwo dłujkim cakańskim casam "
+"manuelnych pśeglědanjow</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
@@ -2583,6 +2585,8 @@ msgstr "Nejwěcej wersijow se signěrujo a awtomatiski wózjawja, zwětšego za 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Jano zapódaśa, kótarež naše pśeglědanja wóznamjeniju, se wót wósoby manuelnje pśeglěduju. Prědne zapódaśe wót nowego wuwijarja se skerjej na toś ten nałog pśeglědujo ako normalne aktualizacije pó "
+"nim."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
@@ -2594,10 +2598,12 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Jadnučka wěc, kótaraž napšawdu pomaga, jo, waš žrědłowy kode ze skriptom za kompilěrowanje, kótaryž pśeglědaŕ móžo wuwjasć, aby waš pakśik eksaktnje reproducěrował. Toś to rozpokazanje was wjeźo: <a"
+" href=\"%(url)s\" %(external_link_attrs)s>Pódpěrajśo naš proces pśeglědanja žrědłowego koda a pśidajśo skript za kompilěrowanje za AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Nagrawanje nowych wersijow, wóspjetne zapódawanje abo stawne napšašowanja waš dodank w cakańskem rěźe górjej njepśinjasu."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
