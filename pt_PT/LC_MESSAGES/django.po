@@ -2566,6 +2566,8 @@ msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Não temos um tempo de resposta definido neste momento e pedimos desculpa por isso. Estamos a ver um grande influxo de novas submissões, muitas delas maliciosas, pelo que uma revisão manual pode "
+"demorar desde alguns dias a algumas semanas."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
