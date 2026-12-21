@@ -2575,22 +2575,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Não podemos dar uma data para um complemento específico. Nós escrevemos sobre o que está a acontecer e o que estamos a fazer sobre isto aqui: <a href=\"%(url)s\" %(external_link_attrs)s>Atualização "
+"importante: como estamos a abordar os longos tempos de revisão manual</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Todas as atualizações que publicar passarão pelo processo de revisão manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "A maioria das versões são assinadas e publicadas automaticamente, normalmente em minutos."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Apenas os envios sinalizados pelas nossas verificações são encaminhados para uma pessoa. O primeiro envio de um novo programador tem maior probabilidade de ser analisado do que as atualizações de "
+"rotina posteriores."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Posso acelerar a minha revisão?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2598,6 +2602,8 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"A única coisa que genuinamente ajuda é incluir o seu código fonte, com um script de construção que o revisor pode executar para reproduzir exatamente o seu pacote. Este guia guia-o através do mesmo:"
+" <a href=\"%(url)s\" %(external_link_attrs)s>Ajude o nosso processo de revisão de código, adicione uma compilação para o script AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
