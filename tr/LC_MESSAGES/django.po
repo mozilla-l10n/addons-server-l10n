@@ -2529,6 +2529,8 @@ msgstr ""
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Birçok sorunun cevabını hemen bulabilirsiniz. Önce lütfen aşağıdaki sıkça sorulan sorulara göz atın. Sorunuzun cevabı orada yoksa bu sayfanın en altındaki formu kullanarak bizimle iletişime "
+"geçebilirsiniz."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
