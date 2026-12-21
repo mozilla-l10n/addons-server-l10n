@@ -2538,24 +2538,28 @@ msgstr "Ligação para esta questão"
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Muitas perguntas têm uma resposta rápida. Por favor, verifique primeiro as perguntas frequentes em baixo. Se a sua não estiver coberta, pode contactar-nos utilizando o formulário no final desta "
+"página."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Revisões e tempos de revisão"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Porque é que o meu complemento está a aguardar uma revisão manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Todas as submissões passam por verificações automáticas que ajudam a manter o nosso ecossistema seguro. Algumas submissões são adicionadas à fila de revisão manual para que uma pessoa real a possa "
+"ver, por exemplo, quando as nossas verificações encontram algo que precisa de um olhar mais atento."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Quanto tempo levará uma revisão manual?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
