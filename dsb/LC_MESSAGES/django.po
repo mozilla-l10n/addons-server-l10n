@@ -2536,6 +2536,8 @@ msgstr "Wótkaz na toś to pšašanje"
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Wjele pšašanjow malsne wótegrono ma. Pšosym cytajśo nejpjerwjej slědujuce cesto stajone pšašanja. Jolic wašo pšašanje tam njenamakajośo, móžośo se z pomocu formulara na kóńcu boka z nami do zwiska "
+"stajiś."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
@@ -2550,6 +2552,8 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Wšykne zapódaśa se awtomatiski pśeglěduju, aby naš ekosystem wěsty wóstał. Někotare zapódaśa se pón manuelnemu pśeglědanjeju pśidawaju, aby se napšawdna wósoba je woglědała, na pśikład, gaž naše "
+"pśeglědanja něco namakaju, kótarež se muse dokradnjej woglědaś."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
@@ -2559,7 +2563,7 @@ msgstr "Kak dłujko buźo manuelne pśeglědanje traś?"
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
-msgstr ""
+msgstr "Bóžko kšuty wobźěłański cas tuchylu njamamy. Wiźimy wjelgin wjele nowych zapódaśow, wjele z nich złosne, tak až manuelne pśeglědowanje móžo mjazy mało dnjami a někotarymi tyźenjami traś."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
