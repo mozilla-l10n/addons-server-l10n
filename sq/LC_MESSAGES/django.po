@@ -2404,7 +2404,7 @@ msgstr "Email-i juaj është verifikuar"
 
 #: src/olympia/devhub/views.py:2335
 msgid "Your support request has been submitted. We will be in touch soon."
-msgstr ""
+msgstr "Kërkesa juaj për asistencë u parashtrua. Do të lidhemi së shpejti."
 
 #: src/olympia/devhub/widgets.py:81
 msgid "My add-on doesn't fit into any of the categories"
@@ -2488,19 +2488,20 @@ msgstr "Kërkoni"
 
 #: src/olympia/devhub/templates/devhub/support.html:3
 msgid "Get support for extensions and themes"
-msgstr ""
+msgstr "Merrni asistencë për zgjerime dhe tema"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Lidhje për te kjo pyetje"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"Mjaft pyetje kanë një përgjigje të shpejtë. Ju lutemi, shihni së pari te pyetje të bëra rëndom. Nëse e juaja s’mbulohet, mund të lidheni me ne duke përdorur formularin në fundin e kësaj faqeje."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Shqyrtime dhe kohë shqyrtimesh"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
@@ -2543,7 +2544,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "A mund ta përshpejtoj shqyrtimin tim?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2558,7 +2559,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Si t’i dërgoj mesazh shqyrtuesit tim?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
@@ -2618,19 +2619,19 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Llogari"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Si t’i kaloj shtesat e mia te një llogari e re Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Këtë mund ta bëni vetë, për sa kohë që mundeni ende të bëni hyrjen në llogarinë e vjetër."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Krijoni llogarinë e re Mozilla, verifikoni adresën e saj email dhe caktoni një emër për në ekran."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
@@ -2638,11 +2639,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Shtojeni llogarinë e re si një autor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Pasi të shfaqet, hiqeni llogarinë e vjetër."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
@@ -2664,7 +2665,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "Shtesa ime u çaktivizua, ose u hodh poshtë. Si të apeloj?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
