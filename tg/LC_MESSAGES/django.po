@@ -1001,12 +1001,12 @@ msgstr ""
 
 #: src/olympia/constants/activity.py:420
 msgid "Account updated."
-msgstr ""
+msgstr "Ҳисоб навсозӣ карда шуд."
 
 #: src/olympia/constants/activity.py:425
 #, python-brace-format
 msgid "Account {user} deleted."
-msgstr ""
+msgstr "Ҳисоби «{user}» нест карда шуд."
 
 #: src/olympia/constants/activity.py:496
 #, python-brace-format
