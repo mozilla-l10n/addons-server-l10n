@@ -2739,43 +2739,50 @@ msgstr "Para enviar alterações ou notas para uma nova revisão, use <strong>Ge
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "Não recebi qualquer email"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Primeiro, confirme se o seu endereço de e-mail recebe outras mensagens e verifique na sua pasta de spam."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Depois verifique no topo da página do Portal do Programador, uma faixa a indicar que não é possível entregar os nossos e-mails no seu endereço. Se a encontrar, siga a ligação apresentada para "
+"atualizar o seu endereço de e-mail. Se não existir nenhuma faixa, significa que os nossos e-mails foram enviados com êxito para o seu endereço. Pode usar o formulário de contacto abaixo para "
+"analisarmos melhor o problema."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Ao voltar a submeter dá-me \"Encontrado ID de complemento duplicado\""
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"Isto é o esperado. Enquanto o complemento original estiver desativado, qualquer nova submissão com o mesmo ID será bloqueada, pelo que voltar a submetê-lo não permitirá contornar o bloqueio. A via "
+"correta é apresentar recurso."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "Os IDs que pertenciam a um complemento apagado também não podem ser reutilizados. Utilize um novo ID no seu manifesto."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "O meu complemento foi atingido por uma enchente de avaliações falsas de uma estrela"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"Um aumento súbito de críticas negativas quase idênticas parece um ataque coordenado, e não opiniões genuínas. Reporte cada uma através da opção <strong>Sinalizar</strong> na respetiva crítica, para "
+"que cheguem às pessoas certas."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Listas, versões e identificadores URL"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
