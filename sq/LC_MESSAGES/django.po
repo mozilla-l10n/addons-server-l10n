@@ -2669,7 +2669,7 @@ msgstr "Shtesa ime u çaktivizua, ose u hodh poshtë. Si të apeloj?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "Duhet të keni marrë një email që shpjegon arsyen dhe që përfshin një lidhje për të apeluar vendimin. Ju lutemi, përdorni atë lidhje dhe ekipi do ta marrë në shqyrtim."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
@@ -2677,11 +2677,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "S’mora fare email"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Së pari, kontrolloni se adresa juaj email merr email-e të tjerë dhe shihni te dosja juaj e të padëshiruarve."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
@@ -4256,7 +4256,7 @@ msgstr "Shihni Rregulla"
 
 #: src/olympia/devhub/templates/devhub/includes/agreement.html:13
 msgid "(Addendum for Enterprise Add-ons)"
-msgstr ""
+msgstr "(Addendum për Shtesë Ndërmarrjeje)"
 
 #: src/olympia/devhub/templates/devhub/includes/agreement.html:18
 msgid "I have read and accept this Agreement and the Rules and Policies"
@@ -4313,7 +4313,7 @@ msgstr "Që të trajtohen këto probleme, ju lutemi, përditësojeni parashtrimi
 
 #: src/olympia/devhub/templates/devhub/includes/content_rejected.html:17
 msgid "Appeal already made"
-msgstr ""
+msgstr "Apelim tashmë i kryer"
 
 #: src/olympia/devhub/templates/devhub/includes/content_rejected.html:21
 msgid "Review requested already, awaiting review"
@@ -6437,9 +6437,8 @@ msgstr "Shihni zgjedhje nga stafi"
 
 #. editorial content for the secondary hero shelves.
 #: src/olympia/discovery/strings.jinja2:1174
-#, fuzzy
 msgid "Read more"
-msgstr "Ruajeni dhe shtoni të tjera"
+msgstr "Lexoni më tepër"
 
 #. editorial content for the homepage shelves.
 #: src/olympia/discovery/strings.jinja2:1177
@@ -6927,16 +6926,16 @@ msgstr "Vlerësuar me %(rating)s yje nga 5 të mundshëm"
 
 #: src/olympia/scanners/templates/admin/scanners/scannerresult/pagination.html:11
 msgid "Show all"
-msgstr ""
+msgstr "Shfaqi krejt"
 
 #: src/olympia/scanners/templates/admin/scanners/scannerresult/pagination.html:12
 msgid "Save"
-msgstr ""
+msgstr "Ruaje"
 
 #: src/olympia/search/filters.py:214 src/olympia/search/filters.py:336
 #, python-brace-format
 msgid "Invalid combination of \"{param1}\" and \"{param2}\" parameters."
-msgstr ""
+msgstr "Ndërthurje e pavlefshme e parametrave “{param1}” dhe “{param2}”."
 
 #: src/olympia/search/filters.py:278
 msgid "Return To AMO is currently disabled"
@@ -7289,83 +7288,83 @@ msgstr "Udhërrëfyes Shqyrtimesh"
 
 #: src/olympia/templates/photon-footer.html:24
 msgid "Download"
-msgstr ""
+msgstr "Shkarkoje"
 
 #: src/olympia/templates/photon-footer.html:27
 msgid "Download Firefox"
-msgstr ""
+msgstr "Shkarkoni Firefox-in"
 
 #: src/olympia/templates/photon-footer.html:28
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: src/olympia/templates/photon-footer.html:29
 msgid "macOS"
-msgstr ""
+msgstr "macOS"
 
 #: src/olympia/templates/photon-footer.html:30
 msgid "iOS"
-msgstr ""
+msgstr "iOS"
 
 #: src/olympia/templates/photon-footer.html:31
 msgid "Android"
-msgstr ""
+msgstr "Android"
 
 #: src/olympia/templates/photon-footer.html:32
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: src/olympia/templates/photon-footer.html:33
 msgid "All"
-msgstr ""
+msgstr "Krejt"
 
 #: src/olympia/templates/photon-footer.html:39
 msgid "Latest Builds"
-msgstr ""
+msgstr "Montimet Më të Reja"
 
 #: src/olympia/templates/photon-footer.html:42
 msgid "Nightly"
-msgstr ""
+msgstr "Nightly"
 
 #: src/olympia/templates/photon-footer.html:43
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 #: src/olympia/templates/photon-footer.html:47
 msgid "Firefox for Business"
-msgstr ""
+msgstr "Firefox për Business"
 
 #: src/olympia/templates/photon-footer.html:56
 msgid "Community"
-msgstr ""
+msgstr "Bashkësi"
 
 #: src/olympia/templates/photon-footer.html:59
 msgid "Connect"
-msgstr ""
+msgstr "Lidhu"
 
 #: src/olympia/templates/photon-footer.html:66
 msgid "Follow"
-msgstr ""
+msgstr "Ndiqeni"
 
 #: src/olympia/templates/photon-footer.html:69
 msgid "Instagram"
-msgstr ""
+msgstr "Instagram"
 
 #: src/olympia/templates/photon-footer.html:70
 msgid "YouTube"
-msgstr ""
+msgstr "YouTube"
 
 #: src/olympia/templates/photon-footer.html:71
 msgid "TikTok"
-msgstr ""
+msgstr "TikTok"
 
 #: src/olympia/templates/photon-footer.html:72
 msgid "Bluesky"
-msgstr ""
+msgstr "Bluesky"
 
 #: src/olympia/templates/photon-footer.html:73
 msgid "Podcast"
-msgstr ""
+msgstr "Podkast"
 
 #: src/olympia/templates/photon-footer.html:78
 msgid "Privacy"
@@ -7524,7 +7523,7 @@ msgstr "Njoftime Përdoruesish"
 #: src/olympia/users/tasks.py:223
 #, python-brace-format
 msgid "Verify your email ({})"
-msgstr ""
+msgstr "Verifikoni email-in tuaj ({})"
 
 #: src/olympia/users/utils.py:92
 msgid "An author has been added to your add-on"
@@ -7552,6 +7551,16 @@ msgid ""
 "Thanks for building for Firefox,\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Tungjatjeta,\n"
+"\n"
+"Te shtesa juaj %(addon_name)s ( %(addon_url)s ) është shtuar një autor i ri:\n"
+"\n"
+"%(author_name)s ( %(author_url)s ): %(author_role)s\n"
+"\n"
+"Nëse s’prisnit një ndryshim të tillë, ju lutemi, shqyrtoni rregullimet për autor të shtesës tuaj, te faqja më sipër.\n"
+"\n"
+"Faleminderit që ndërtoni për Firefox,\n"
+"Ekipi i Shtesave Mozilla"
 
 #: src/olympia/users/templates/users/emails/author_added_confirmation.ltxt:12
 #, python-format
@@ -7569,6 +7578,18 @@ msgid ""
 "We are glad to have you building for Firefox,\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Tungjatjeta %(author_name)s,\n"
+"\n"
+"Lajme të mbara, jeni ftuar të bëheni një autor i %(addon_name)s te %(domain)s. pranimi do t’ju lejojë të përpunoni shtesën dhe emri juaj mund të shfaqet te lista e autorëve, te sajti.\n"
+"\n"
+"Nëse doni ta pranoni ftesën, thjesht klikoni mbi lidhjen më sipër:\n"
+"\n"
+"%(author_confirmation_link)s\n"
+"\n"
+"Nëse s’e prisnit këtë shtesë, mund ta shpërfillni pa rrezik këtë email.\n"
+"\n"
+"Jemi të kënaqur që ju kemi në ndërtim për Firefox,\n"
+"Ekipi i Shtesave Mozilla"
 
 #: src/olympia/users/templates/users/emails/author_changed.ltxt:3
 #, python-format
