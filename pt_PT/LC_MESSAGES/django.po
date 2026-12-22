@@ -2634,78 +2634,84 @@ msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Use o <a href=\"#contact\">formulário de contacto abaixo</a> para submeter um pedido de revisão mais expedito. Inclua o ID do complemento, número aproximado de utilizadores afetados e o que deixou "
+"de funcionar. Iremos garantir que o impacto seja visível do nosso lado e tentaremos concluir a revisão o mais rapidamente possível."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Há alguma maneira de evitar a fila de revisão pública?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Se o seu complemento se destinar apenas aos seus próprios utilizadores, pode distribuí-lo através do canal não listado. A maioria das submissões não listadas é assinada de imediato."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"Versões não listadas podem ainda ser selecionadas para revisão manual se os nossos analisadores de segurança detetarem algo, ficando a assinatura em espera nesse caso. Reiteramos que tal não "
+"constitui um veredicto sobre o seu complemento."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "Chaves de API, assinatura e envios"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "O email de confirmação da minha chave da API nunca chegou ou chegou sem uma ligação"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Verifique a sua pasta de spam. Se não conseguir encontrar o email, aguarde algumas horas e peça um novo."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Se estiver a utilizar o serviço Ocultar o meu e-mail da Apple, poderá não receber os nossos e-mails. Altere o endereço de e-mail da sua conta Mozilla para um que receba e-mails diretamente e, em "
+"seguida, solicite um novo e-mail."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "A página de pedido da chave da API diz: \"Submeteu este formulário demasiadas vezes recentemente\""
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
-msgstr ""
+msgstr "Tentar novamente enquanto o email está lento bloqueia um limite de taxa. Por favor pare de submeter novamente, pois cada tentativa prolonga a espera. Aguarde de algumas horas até um dia."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "Contas"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Como posso mover os meus complementos para uma nova conta Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Pode fazê-lo você mesmo, desde que ainda consiga iniciar sessão na conta antiga."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Crie uma nova conta Mozilla, confirme o respetivo endereço de e-mail e defina um nome a mostrar."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "Na Central do programador, abra a página de edição do seu complemento e aceda a <strong>Gerir autores &amp; Licença</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Adicionar a nova conta como um autor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Quando esta surgir, remova a conta antiga."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Repita para cada complemento."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "O meu endereço de e-mail não está autorizado a submeter complementos"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
