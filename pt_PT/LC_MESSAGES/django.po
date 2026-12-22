@@ -2842,26 +2842,28 @@ msgstr "O identificador de URL que quero diz que já está em uso, mas a página
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
 msgstr ""
+"Uma página que não seja encontrada não significa que o identificador de URL esteja livre. Os indentificadores ficam reservados pelo complemento que os tiver, incluindo complementos que não estão "
+"listados, incompletos ou desativados."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "Geralmente, não removemos um identificador URL do complemento de outro programador, mesmo um que pareça inativo."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "Os utilizadores ainda não estão a receber a minha nova versão"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "Isto é esperado. O Firefox procura por atualizações periodicamente, pelo que geralmente leva cerca de 24 a 48 horas para uma versão aprovada chegar aos utilizadores."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "Contacte-nos"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "A minha questão não está abordada nas FAQ acima e quero enviar um pedido de suporte."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
