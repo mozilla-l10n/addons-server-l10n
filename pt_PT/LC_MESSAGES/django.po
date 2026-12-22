@@ -2802,36 +2802,42 @@ msgstr "Enviei-o para o canal privado (não listado) mas queria-o público"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "Um envio existente não pode ser transferido entre canais. Envie uma nova versão para o canal listado do mesmo complemento e ele se tornará público assim que passar pela revisão."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Ocultei o meu complemento e agora não consigo torná-lo visível novamente"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Só pode tornar um complemento visível se este tiver uma versão aprovada no canal listado. Se a nova versão ainda estiver a aguardar revisão, a opção permanece indisponível até que a revisão seja "
+"concluída."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "A minha versão foi aprovada, mas não está visível"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Primeiro, verifique para que canal enviou a versão. Na página do Centro do programadores do seu complemento, abra <strong>Gerir estado &amp; Versões</strong>. As versões submetidas para serem "
+"distribuídas <strong>Por sua conta</strong> (o canal não-listado) são assinadas para que você mesmo as distribua e nunca são mostradas no AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"Se for esse o caso, a versão não poderá ser movida para a listagem pública. Envie uma nova versão com um número superior e selecione <strong>Neste site</strong> quando lhe for perguntado como "
+"pretende distribuí-la. Ficará disponível no AMO assim que for aprovada."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "O identificador de URL que quero diz que já está em uso, mas a página dele não foi encontrada"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
