@@ -2735,7 +2735,7 @@ msgstr "Deverá ter recebido um e-mail com a explicação do motivo e uma ligaç
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "Para enviar alterações ou notas para uma nova revisão, use <strong>Gerir estado &amp; Versões</strong> na página do Centro de Programadores do seu complemento."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
