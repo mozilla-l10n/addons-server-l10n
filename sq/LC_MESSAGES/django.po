@@ -7626,6 +7626,15 @@ msgid ""
 "\n"
 "The Mozilla Add-ons Team"
 msgstr ""
+"Tungjatjeta,\n"
+"\n"
+"Po e merrni këtë mesazh për t’ju bërë me dije se llogaria juaj e përdoruesit %(name)s te %(site_url)s është fshirë. Nëse fshitë tani afër llogarinë tuaj Mozilla, kjo mund të ketë ndodhur automatikisht, si pjesë e atij procesi.\n"
+"\n"
+"Faleminderit që keni qenë pjesë e bashkësisë së shtesave për Firefox. Nëse besoni se kjo qe një gabim, ju lutemi, lidhuni me ne.\n"
+"\n"
+"Përshëndetje të ngrohta,\n"
+"\n"
+"Ekipi i Shtesave Mozilla"
 
 #: src/olympia/versions/models.py:1163
 #, python-format
