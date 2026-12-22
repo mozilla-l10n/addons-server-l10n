@@ -2607,25 +2607,27 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Enviar novas versões, voltar a submeter ou seguir repetidamente não faz um complemento avançar na fila."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Como envio uma mensagem ao meu revisor?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Use a funcionalidade <strong>Responder</strong> no Histórico de revisões. Na página do seu complemento na Central do programador, abra <strong>Gerir estado &amp; Versões</strong> e responda a partir"
+" do histórico de revisões da versão relevante."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Os revisores não monitorizam o Discourse nem o serviço de suporte, pelo que as mensagens aí deixadas não lhes chegarão."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "A minha versão ativa não funciona, e a correção está retida na revisão. O que posso fazer?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
