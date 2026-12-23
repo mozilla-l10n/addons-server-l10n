@@ -2832,7 +2832,7 @@ msgstr "Kontakt"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "Njeje wotmołwa na moje prašenje w HSP horjeka, a chcu próstwu wo pomoc pósłać."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
