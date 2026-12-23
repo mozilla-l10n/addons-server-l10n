@@ -2826,6 +2826,8 @@ msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
 msgstr ""
+"Ebben az esetben a verzió nem helyezhető át a nyilvános listázásra. Töltsön fel egy új verziót magasabb verziószámmal, és válassza az <strong>Ezen az oldalon</strong> lehetőséget, amikor megkérdezik"
+" a terjesztés módjáról. Amint jóváhagyják, megjelenik az AMO-n."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
@@ -3503,7 +3505,7 @@ msgstr "A kiegészítő listázása elutasításra került."
 
 #: src/olympia/devhub/templates/devhub/addons/includes/cant_submit_new_listed_versions_warning.html:7
 msgid "While in this state, \"On your own\" is the only distribution method available."
-msgstr "Ebben az állapotban a „Saját maga” az egyetlen elérhető terjesztési mód."
+msgstr "Ebben az állapotban az „Egyéni módon” az egyetlen elérhető terjesztési mód."
 
 #: src/olympia/devhub/templates/devhub/addons/includes/cc_license_chooser.html:2
 msgid "Can others share your Add-on, as long as you're given credit?"
