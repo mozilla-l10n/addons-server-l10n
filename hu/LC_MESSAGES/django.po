@@ -2599,35 +2599,39 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Az új verziók feltöltése, az ismételt beküldés vagy a többszöri érdeklődés nem juttatja előrébb a kiegészítőt a várólistán."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Hogyan írhatok üzenetet az értékelőmnek?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Használja a <strong>Válasz</strong> funkciót az értékelési előzményekben. Nyissa meg a kiegészítő oldalán a Fejlesztőközpontban, az <strong>Állapot és verziók kezelése</strong> menüpontot, majd "
+"válaszoljon a releváns verzió értékelési előzményeiből."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "A vizsgálatot végzők nem figyelik a Discourse-ot vagy a támogatási felületet, így az ott hagyott üzenetek nem fogják őket elérni."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "Az élő verzióm hibás, és a javítás elakadt a vizsgálaton. Mit tehetek?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Használja az <a href=\"#contact\">kapcsolati űrlapot</a> gyorsított vizsgálati kérés benyújtásához. Írja bele a kiegészítő azonosítóját, hogy nagyjából hány felhasználót érint, és mik a hibák. "
+"Győződjön meg arról, hogy a hatás részünkről is látható, és igyekszünk a lehető leggyorsabban elvégezni a vizsgálatot."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "Van mód a nyilvános ellenőrzési sor elkerülésére?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
