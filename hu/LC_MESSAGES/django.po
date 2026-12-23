@@ -2635,7 +2635,7 @@ msgstr "Van mód a nyilvános ellenőrzési sor elkerülésére?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "Ha a kiegészítője csak a saját felhasználóinak szól, akkor saját maga is terjesztheti a nem listázott csatornán keresztül. A legtöbb nem listázott beküldést azonnal aláírják."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
@@ -2644,27 +2644,31 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr ""
+msgstr "API-kulcsok, aláírás és feltöltések"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "Az API-kulcsot megerősítő e-mailem nem érkezett meg, vagy hivatkozás nélkül érkezett"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "Nézze meg a levélszemét mappát is. Ha nem találja az e-mailt, várjon néhány órát, és kérjen egy újat."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"Ha az Apple „E-mail-cím elrejtése” továbbítóját használja, akkor lehet, hogy az e-mailjeink nem érik el Önt. Módosítsa a Mozilla-fiókjában szereplő e-mail-címet arra, amely közvetlenül fogadja a "
+"leveleket, és kérjen egy új e-mailt."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "Az API-kulcs kérési oldalán ez áll: „Mostanában túl sokszor küldte be ezt az űrlapot”"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
 msgstr ""
+"Ha az e-mail késve érkezik, az ismételt újrapróbálkozások túllépik a gyakorisági korlátot. Állítsa le az újraküldést, mert minden kísérlet meghosszabbítja a várakozási időt. Várjon néhány órától "
+"akár egy napig."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
@@ -2696,11 +2700,11 @@ msgstr "Amint megjelenik, távolítsa el a régi fiókot."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Ismételje meg minden kiegészítőnél."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "Az e-mail-címemhez nem küldhetők be kiegészítők"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
@@ -2785,6 +2789,8 @@ msgstr ""
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
 msgstr ""
+"Egy már feltöltött verzió nem helyezhető át másik csatornára. Töltse fel ugyanannak a kiegészítőnek egy új verzióját a listázott csatornára, amely az ellenőrzés sikeres lezárása után nyilvánossá "
+"válik."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
@@ -2794,6 +2800,7 @@ msgstr ""
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"Egy kiegészítőt csak akkor tehet láthatóvá, ha van a listázott csatornán jóváhagyott verziója. Ha az új verzió még értékelésre vár, akkor ez a beállítás az értékelés befejezéséig nem érhető el."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
