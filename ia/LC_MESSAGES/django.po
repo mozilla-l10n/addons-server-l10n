@@ -793,12 +793,12 @@ msgstr "Tu debe fornir un objecto de {{lang-code:value}}."
 #: src/olympia/api/fields.py:94
 #, python-brace-format
 msgid "A value in the default locale of \"{lang_code}\" is required."
-msgstr "Un valor in le lingua predefinite de \"{lang_code}\" es necesse."
+msgstr "Un valor in le lingua de localisation de \"{lang_code}\" es necesse."
 
 #: src/olympia/api/fields.py:97
 #, python-brace-format
 msgid "A value in the default locale of \"{lang_code}\" is required if other translations are set."
-msgstr "Un valor in le lingua predefinite de \"{lang_code}\" es obligate si altere traductiones es predefinite."
+msgstr "Un valor in le lingua de localisation de \"{lang_code}\" es obligatori si altere traductiones es predefinite."
 
 #: src/olympia/api/fields.py:428
 #, python-format
@@ -1921,7 +1921,7 @@ msgstr[1] "Tu ha {0} etiquettas in excesso."
 #: src/olympia/devhub/forms.py:348
 #, python-format
 msgid "Before changing your default locale you must have a name, summary, and description in that locale. You are missing %s."
-msgstr "Ante de cambiar tu localisation predefinite tu debe haber un nomine, summario, e description in ille localisation. Tu manca de %s."
+msgstr "Ante cambiar tu lingua de localisation tu debe haber un nomine, summario, e description in ille lingua. Tu manca de %s."
 
 #: src/olympia/devhub/forms.py:436
 msgid "Users can not be added directly"
