@@ -2818,6 +2818,8 @@ msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
 msgstr ""
+"Először ellenőrizze, hogy melyik csatornára küldte be a verziót. A kiegészítő Fejlesztőközpont oldalán nyissa meg az <strong>Állapot és verziók kezelése</strong> menüpontot. A <strong>Saját "
+"terjesztésre</strong> (a nem listázott csatornára) beküldött verziókat aláírjuk, hogy Ön terjeszthesse őket, és ezek soha nem jelennek meg az AMO-n."
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
