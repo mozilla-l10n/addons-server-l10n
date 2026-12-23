@@ -23,13 +23,13 @@ msgstr "Файлды таңдау..."
 
 #: static/js/common/upload-addon.js:82
 msgid "Your add-on should end with .zip, .xpi or .crx"
-msgstr "Қосымшаңыздың кеңейтуі .zip, .xpi немесе .crx болуы керек"
+msgstr "Қосымша файлының кеңейтімі .zip, .xpi немесе .crx болуы керек"
 
 #. L10n: {0} is the percent of the file that has been uploaded.
 #: static/js/common/upload-addon.js:118
 #, python-brace-format, python-format
 msgid "{0}% complete"
-msgstr "{0}% дайын"
+msgstr "{0}% жүктеп салынды"
 
 #: static/js/common/upload-addon.js:122
 #, python-brace-format
@@ -43,142 +43,145 @@ msgstr "Бас тарту"
 #: static/js/common/upload-addon.js:189
 #, python-brace-format
 msgid "Uploading {0}"
-msgstr "{0} жүктеп салынуда"
+msgstr "{0} файлы жүктеп салынуда"
 
 #: static/js/common/upload-addon.js:229
 #, python-brace-format
 msgid "Error with {0}"
-msgstr "{0} қатесі"
+msgstr "{0} файлында қате шықты"
 
 #: static/js/common/upload-addon.js:237
 msgid "Please make sure to report any linting related issues on GitHub"
-msgstr "GitHub торабында линтингке байланысты кез келген мәселелерді хабарлауыңызды сұраймыз"
+msgstr "Кодты талдау кезінде байқалған мәселелер туралы GitHub сайтында хабарлаңыз"
 
 #: static/js/common/upload-addon.js:248
 #, python-brace-format
 msgid "Your add-on failed validation with {0} error."
 msgid_plural "Your add-on failed validation with {0} errors."
-msgstr[0] ""
+msgstr[0] "Қосымша тексеруден өтпеді. {0} қате табылды."
 
 #: static/js/common/upload-addon.js:266
 #, python-brace-format
 msgid "&hellip;and {0} more"
 msgid_plural "&hellip;and {0} more"
-msgstr[0] ""
+msgstr[0] "&hellip;және тағы {0}"
 
 #: static/js/common/upload-addon.js:287 static/js/common/upload-addon.js:719
 msgid "See full validation report"
-msgstr ""
+msgstr "Толық тексеру есебін қарау"
 
 #: static/js/common/upload-addon.js:300
 #, python-brace-format
 msgid "Validating {0}"
-msgstr ""
+msgstr "{0} файлы тексерілуде"
 
 #: static/js/common/upload-addon.js:350
 #, python-brace-format
 msgid "Your add-on exceeds the maximum size of {0}."
-msgstr ""
+msgstr "Қосымшаның өлшемі рұқсат етілген {0} шегінен асып кетті."
 
 #: static/js/common/upload-addon.js:358
 #, python-brace-format
 msgid "Received an empty response from the server; status: {0}"
-msgstr ""
+msgstr "Серверден бос жауап алынды; күйі: {0}"
 
 #: static/js/common/upload-addon.js:403
 msgid "Your extension has to be compatible with at least one application."
-msgstr ""
+msgstr "Кеңейтуіңіз кемінде бір қолданбамен үйлесімді болуы керек."
 
 #: static/js/common/upload-addon.js:487
 msgid "Unexpected server error while validating."
-msgstr ""
+msgstr "Тексеру кезінде күтпеген сервер қатесі орын алды."
 
 #: static/js/common/upload-addon.js:533
 msgid "Explicitly marked as compatible with Firefox for Android in the manifest"
-msgstr ""
+msgstr "Манифестте Android үшін Firefox браузерімен үйлесімді екені тікелей көрсетілген"
 
 #: static/js/common/upload-addon.js:575
 #, python-brace-format
 msgid "Finished validating {0}"
-msgstr ""
+msgstr "{0} файлын тексеру аяқталды"
 
 #: static/js/common/upload-addon.js:582
 msgid "Your add-on validation timed out, it will be manually reviewed."
-msgstr ""
+msgstr "Қосымшаны автоматты түрде тексеруге бөлінген уақыт аяқталды. Енді ол қолмен тексеріледі."
 
 #: static/js/common/upload-addon.js:587
 #, python-brace-format
 msgid "Your add-on was validated with no errors and {0} warning."
 msgid_plural "Your add-on was validated with no errors and {0} warnings."
-msgstr[0] ""
+msgstr[0] "Қосымша тексеруден өтті. Қате табылмады, {0} ескерту берілді."
 
 #: static/js/common/upload-addon.js:596
 #, python-brace-format
 msgid "Your add-on was validated with no errors and {0} message."
 msgid_plural "Your add-on was validated with no errors and {0} messages."
-msgstr[0] ""
+msgstr[0] "Қосымша тексеруден өтті. Қате табылмады, {0} хабарлама берілді."
 
 #: static/js/common/upload-addon.js:604
 msgid "Your add-on was validated with no errors or warnings."
-msgstr ""
+msgstr "Қосымшаңыз қатесіз және ескертусіз тексеруден өтті."
 
 #: static/js/common/upload-addon.js:665
 msgid "Include detailed version notes (this can be done in the next step)."
-msgstr ""
+msgstr "Нұсқа туралы толық ескертпелер қосыңыз (мұны келесі қадамда жасауға болады)."
 
 #: static/js/common/upload-addon.js:668
 msgid "If your add-on requires an account to a website in order to be fully tested, include a test username and password in the Notes to Reviewer (this can be done in the next step)."
 msgstr ""
+"Қосымшаны толық сынау үшін веб-сайтта тіркелгі қажет болса, сынақ тіркелгісінің пайдаланушы аты мен паролін «Тексерушіге арналған ескертпелер» өрісінде жазыңыз (мұны келесі қадамда жасауға болады)."
 
 #: static/js/common/upload-addon.js:674
 msgid "Add-on submission checklist"
-msgstr ""
+msgstr "Қосымшаны жіберу алдында тексерілетін тармақтар"
 
 #: static/js/common/upload-addon.js:678
 msgid "Please verify the following points before finalizing your submission. This will minimize delays or misunderstanding during the review process:"
-msgstr ""
+msgstr "Жіберуді аяқтамас бұрын мына тармақтарды қарап шығыңыз. Бұл тексеру кезіндегі кідірістер мен түсінбеушіліктерді азайтады:"
 
 #: static/js/common/upload-addon.js:685
 msgid ""
 "Minified, concatenated or otherwise machine-generated scripts (excluding known libraries) need to have their sources submitted separately for review. Make sure that you use the source code upload "
 "field to avoid having your submission rejected."
 msgstr ""
+"Ықшамдалған, біріктірілген немесе басқа жолмен автоматты түрде жасалған сценарийлердің бастапқы кодын тексеруге бөлек жіберіңіз. Бұл талап белгілі кітапханаларға қолданылмайды. Қосымша осы талапқа "
+"сай болуы үшін бастапқы кодты арнайы жүктеп салу өрісіне жүктеңіз."
 
 #: static/js/common/upload-addon.js:698
 msgid "The validation process found these issues that can lead to rejections:"
-msgstr ""
+msgstr "Тексеру кезінде қосымшаның қабылданбауына себеп болуы мүмкін мына мәселелер анықталды:"
 
 #: static/js/common/upload-base.js:69
 msgid "The filetype you uploaded isn't recognized."
-msgstr ""
+msgstr "Жүктеп салған файл түрі танылмады."
 
 #: static/js/common/upload-base.js:79 static/js/zamboni/global.js:569
 #, python-brace-format
 msgid "Your file exceeds the maximum size of {0}."
-msgstr ""
+msgstr "Файлдың өлшемі рұқсат етілген {0} шегінен асып кетті."
 
 #: static/js/common/upload-base.js:105
 msgid "You cancelled the upload."
-msgstr ""
+msgstr "Жүктеп салудан бас тарттыңыз."
 
 #: static/js/common/upload-image.js:102
 msgid "Images must be either PNG or JPG."
-msgstr ""
+msgstr "Суреттер PNG немесе JPG пішімінде болуы керек."
 
 #: static/js/common/upload-image.js:106
 msgid "Videos must be in WebM."
-msgstr ""
+msgstr "Видеолар WebM пішімінде болуы керек."
 
 #: static/js/stats/chart.js:283
 #, python-brace-format
 msgid "Week of {0}"
-msgstr ""
+msgstr "{0} аптасы"
 
 #: static/js/stats/chart.js:292
 #, python-brace-format
 msgid "{0} download"
 msgid_plural "{0} downloads"
-msgstr[0] ""
+msgstr[0] "{0} жүктеп алу"
 
 #: static/js/stats/chart.js:298
 #, python-brace-format
@@ -196,13 +199,13 @@ msgstr "Күнделікті пайдаланушылар"
 
 #: static/js/stats/chart.js:409
 msgid "More Info..."
-msgstr "Көбірек ақпарат..."
+msgstr "Толығырақ..."
 
 #. L10n: {0} is an ISO-formatted date.
 #: static/js/stats/chart.js:415
 #, python-brace-format
 msgid "Details for {0}"
-msgstr ""
+msgstr "{0} күнгі мәліметтер"
 
 #: static/js/stats/csv_keys.js:13
 msgid "Firefox"
@@ -236,167 +239,167 @@ msgstr "Android"
 #: static/js/stats/csv_keys.js:24
 #, python-brace-format
 msgid "Downloads and Daily Users, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктемелер мен күнделікті пайдаланушылар"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:26
 #, python-brace-format
 msgid "Downloads and Daily Users from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктемелер мен күнделікті пайдаланушылар"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:30
 #, python-brace-format
 msgid "Downloads, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктемелер"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:32
 #, python-brace-format
 msgid "Downloads from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктемелер"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:36
 #, python-brace-format
 msgid "Daily Users, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі күнделікті пайдаланушылар"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:38
 #, python-brace-format
 msgid "Daily Users from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы күнделікті пайдаланушылар"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:42
 #, python-brace-format
 msgid "Applications, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі қолданбалар"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:44
 #, python-brace-format
 msgid "Applications from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы қолданбалар"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:48
 #, python-brace-format
 msgid "Countries, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі елдер"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:50
 #, python-brace-format
 msgid "Countries from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы елдер"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:54
 #, python-brace-format
 msgid "Platforms, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі платформалар"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:56
 #, python-brace-format
 msgid "Platforms from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы платформалар"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:60
 #, python-brace-format
 msgid "Languages, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі тілдер"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:62
 #, python-brace-format
 msgid "Languages from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы тілдер"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:66
 #, python-brace-format
 msgid "Add-on Versions, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі қосымша нұсқалары"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:68
 #, python-brace-format
 msgid "Add-on Versions from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы қосымша нұсқалары"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:72
 #, python-brace-format
 msgid "Download Sources, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктеп алу дереккөздері"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:74
 #, python-brace-format
 msgid "Download Sources from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктеп алу дереккөздері"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:78
 #, python-brace-format
 msgid "Download Mediums, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктеп алу арналары"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:80
 #, python-brace-format
 msgid "Download Mediums from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктеп алу арналары"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:84
 #, python-brace-format
 msgid "Download Contents, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктеп алу мазмұны"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:86
 #, python-brace-format
 msgid "Download Contents from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктеп алу мазмұны"
 
 #. L10n: {0} is an integer.
 #: static/js/stats/csv_keys.js:90
 #, python-brace-format
 msgid "Download Campaigns, last {0} days"
-msgstr ""
+msgstr "Соңғы {0} күндегі жүктеп алу науқандары"
 
 #. L10n: both {0} and {1} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:92
 #, python-brace-format
 msgid "Download Campaigns from {0} to {1}"
-msgstr ""
+msgstr "{0} — {1} аралығындағы жүктеп алу науқандары"
 
 #. L10n: {0} and {1} are integers.
 #: static/js/stats/csv_keys.js:98
 #, python-brace-format
 msgid "<b>{0}</b> in last {1} days"
-msgstr ""
+msgstr "Соңғы {1} күнде: <b>{0}</b>"
 
 #. L10n: {0} is an integer and {1} and {2} are dates in YYYY-MM-DD format.
 #: static/js/stats/csv_keys.js:100 static/js/stats/csv_keys.js:106
 #, python-brace-format
 msgid "<b>{0}</b> from {1} to {2}"
-msgstr ""
+msgstr "{1} — {2} аралығында: <b>{0}</b>"
 
 #. L10n: {0} and {1} are integers.
 #: static/js/stats/csv_keys.js:104
 #, python-brace-format
 msgid "<b>{0}</b> average in last {1} days"
-msgstr ""
+msgstr "Соңғы {1} күнде орташа: <b>{0}</b>"
 
 #: static/js/stats/overview.js:18
 msgid "No data available."
-msgstr ""
+msgstr "Деректер жоқ."
 
 #: static/js/stats/table.js:84
 msgid "Date"
@@ -416,59 +419,59 @@ msgstr "Өзгерістер сақталды"
 
 #: static/js/zamboni/devhub.js:344
 msgid "Enter a new author's email address"
-msgstr ""
+msgstr "Жаңа автордың эл. пошта адресін енгізіңіз"
 
 #: static/js/zamboni/devhub.js:468
 msgid "There was an error uploading your file."
-msgstr ""
+msgstr "Файлыңызды жүктеп салу кезінде қате орын алды."
 
 #: static/js/zamboni/devhub.js:624
 #, python-brace-format
 msgid "{files} file"
 msgid_plural "{files} files"
-msgstr[0] ""
+msgstr[0] "{files} файл"
 
 #: static/js/zamboni/devhub.js:1244
 msgid "Image changes being processed"
-msgstr ""
+msgstr "Суретке енгізілген өзгерістер өңделуде"
 
 #: static/js/zamboni/global.js:463
 #, python-brace-format
 msgid "<b>{0}</b> character"
 msgid_plural "<b>{0}</b> characters"
-msgstr[0] ""
+msgstr[0] "<b>{0}</b> таңба"
 
 #: static/js/zamboni/global.js:472
 #, python-brace-format
 msgid "<b>{0}</b> character left"
 msgid_plural "<b>{0}</b> characters left"
-msgstr[0] ""
+msgstr[0] "<b>{0}</b> таңба қалды"
 
 #: static/js/zamboni/init.js:12
 msgid "This feature is temporarily disabled while we perform website maintenance. Please check back a little later."
-msgstr ""
+msgstr "Веб-сайтқа техникалық қызмет көрсету жүргізіліп жатқандықтан, бұл мүмкіндік уақытша сөндірілген. Сәл кейінірек қайта тексеріңіз."
 
 #: static/js/zamboni/l10n.js:164
 msgid "Remove this localization"
-msgstr "Бұл локализацияны өшіру"
+msgstr "Бұл аударманы өшіру"
 
 #: static/js/zamboni/reviewers.js:328
 #, python-brace-format
 msgid "{name} was viewing this page first."
-msgstr ""
+msgstr "Бұл бетті {name} тексерушісі бұрын ашқан."
 
 #: static/js/zamboni/reviewers.js:336
 msgid "Review page polling failed."
-msgstr ""
+msgstr "Тексеру бетінің күйін жаңарту сәтсіз аяқталды."
 
 #: static/js/zamboni/reviewers.js:670
 #, python-brace-format
 msgid "{name} was viewing this add-on first."
-msgstr ""
+msgstr "Бұл қосымшаны {name} тексерушісі бұрын ашқан."
 
 #: static/js/zamboni/reviewers.js:683 static/js/zamboni/reviewers.js:709
 msgid "Loading&hellip;"
-msgstr ""
+msgstr "Жүктелуде&hellip;"
 
 #: static/js/zamboni/reviewers.js:688
 msgid "Version Notes"
@@ -484,16 +487,16 @@ msgstr "Нұсқа ескертпелері табылмады"
 
 #: static/js/zamboni/reviewers.js:714
 msgid "Review Text"
-msgstr ""
+msgstr "Тексеру мәтіні"
 
 #: static/js/zamboni/reviewers.js:721
 msgid "Review notes found"
-msgstr ""
+msgstr "Тексеру ескертпелері табылды"
 
 #: static/js/zamboni/static_theme.js:217
 #, python-brace-format
 msgid "Maximum upload size is {0} - choose a smaller background image."
-msgstr ""
+msgstr "Жүктеп салынатын файлдың рұқсат етілген ең үлкен өлшемі — {0}. Өлшемі кішірек фон суретін таңдаңыз."
 
 #: static/js/zamboni/themes_review.js:199
 msgid "Requested Info"
@@ -501,19 +504,19 @@ msgstr "Сұралған ақпарат"
 
 #: static/js/zamboni/themes_review.js:200
 msgid "Flagged"
-msgstr ""
+msgstr "Белгіленген"
 
 #: static/js/zamboni/themes_review.js:201
 msgid "Duplicate"
-msgstr ""
+msgstr "Қайталанған"
 
 #: static/js/zamboni/themes_review.js:202
 msgid "Rejected"
-msgstr ""
+msgstr "Қабылданбады"
 
 #: static/js/zamboni/themes_review.js:203
 msgid "Approved"
-msgstr ""
+msgstr "Бекітілді"
 
 #: static/js/zamboni/themes_review.js:492
 msgid "No results found"
@@ -529,7 +532,7 @@ msgstr "Тексеруші"
 
 #: static/js/zamboni/themes_review_templates.js:47
 msgid "Status"
-msgstr "Қалып-күйі"
+msgstr "Күйі"
 
 #: static/js/zamboni/validator.js:89
 msgid "All tests passed successfully."
@@ -554,43 +557,43 @@ msgstr "Ескерту"
 #: static/js/zamboni/validator.js:332
 #, python-brace-format
 msgid "{0} line {1} column {2}"
-msgstr ""
+msgstr "{0}, {1}-жол, {2}-баған"
 
 #: static/js/zamboni/validator.js:339
 #, python-brace-format
 msgid "{0} line {1}"
-msgstr ""
+msgstr "{0}, {1}-жол"
 
 #: static/js/zamboni/validator.js:376
 msgid "Add-on failed validation."
-msgstr ""
+msgstr "Қосымша тексеруден өтпеді."
 
 #: static/js/zamboni/validator.js:378
 msgid "Add-on passed validation."
-msgstr ""
+msgstr "Қосымша тексеруден өтті."
 
 #: static/js/zamboni/validator.js:391
 #, python-brace-format
 msgid "{0} error"
 msgid_plural "{0} errors"
-msgstr[0] ""
+msgstr[0] "{0} қате"
 
 #: static/js/zamboni/validator.js:394
 #, python-brace-format
 msgid "{0} warning"
 msgid_plural "{0} warnings"
-msgstr[0] ""
+msgstr[0] "{0} ескерту"
 
 #: static/js/zamboni/validator.js:397
 #, python-brace-format
 msgid "{0} notice"
 msgid_plural "{0} notices"
-msgstr[0] ""
+msgstr[0] "{0} ескертпе"
 
 #: static/js/zamboni/validator.js:494
 msgid "Validation task could not complete or completed with errors"
-msgstr ""
+msgstr "Тексеру аяқталмады немесе қателермен аяқталды"
 
 #: static/js/zamboni/validator.js:517
 msgid "Internal server error"
-msgstr ""
+msgstr "Сервердің ішкі қатесі"
