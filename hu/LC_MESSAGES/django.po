@@ -2640,6 +2640,7 @@ msgstr ""
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"A nem listázott verziók is kézi ellenőrzésre kerülhetnek, ha a biztonsági ellenőrzéseink valamit megjelölnek, és ilyenkor várni kell az aláírásra. De ez nem jelenti a kiegészítője elutasítását."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
@@ -2717,11 +2718,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "Kapnia kellett volna egy e-mailt, amely elmagyarázza az okot, és egy hivatkozással fellebbezhet a döntés ellen. Használja ezt a hivatkozást, és a csapat felül fogja vizsgálni."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "A változtatások vagy más értékeléshez fűzött megjegyzések beküldéséhez használja az <strong>Állapot és verziók kezelése</strong> lehetőséget a kiegészítő Fejlesztőközpont oldalán."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
@@ -2751,13 +2752,15 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "A kiegészítőmet hamis egycsillagos értékelések áradata érte"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"A közel azonos negatív értékelések hirtelen sorozata összehangolt támadásnak tűnik, nem pedig valós visszajelzésnek. Jelentse mindegyiket az értékelés <strong>Megjelölés</strong> lehetőségével, hogy"
+" a megfelelő embereket érjék el."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
