@@ -419,7 +419,7 @@ msgstr "A fiókhoz megjelenítendő név szükséges, mielőtt szerzőként felv
 
 #: src/olympia/addons/serializers.py:1316
 msgid "This slug cannot be used. Please choose another."
-msgstr "Ez a SEO webcím nem használható. Válasszon egy másikat."
+msgstr "Ez a webcímrészlet nem használható. Válasszon egy másikat."
 
 #: src/olympia/addons/serializers.py:1345
 msgid "Themes do not support icons."
@@ -799,7 +799,7 @@ msgstr "Ha más fordítások vannak beállítva, akkor az alapértelmezett „{l
 #: src/olympia/api/fields.py:428
 #, python-format
 msgid "Invalid pk or slug \"%s\" - object does not exist."
-msgstr "Érvénytelen pk vagy SEO webcím: „%s” – az objektum nem létezik."
+msgstr "Érvénytelen pk vagy webcímrészlet: „%s” – az objektum nem létezik."
 
 #: src/olympia/api/models.py:147
 msgid "Confirmation for developer API keys"
@@ -1220,11 +1220,11 @@ msgstr "Függőben lévő elutasítás törölve"
 #: src/olympia/constants/activity.py:1003
 #, python-brace-format
 msgid "{user_responsible} changed {addon} slug from {0} to {1}."
-msgstr "{user_responsible} megváltoztatta a(z) {addon} SEO webcímét erről: {0}, erre: {1}."
+msgstr "{user_responsible} megváltoztatta a(z) {addon} webcímrészletét erről: {0}, erre: {1}."
 
 #: src/olympia/constants/activity.py:1004
 msgid "Add-on slug changed"
-msgstr "A kiegészítő SEO webcíme megváltozott"
+msgstr "A kiegészítő webcímrészlete megváltozott"
 
 #: src/olympia/constants/activity.py:1011
 #, python-brace-format
@@ -1888,12 +1888,12 @@ msgstr "Az Open Search kiegészítők {blog_link_open}már nem támogatott az AM
 
 #: src/olympia/devhub/forms.py:103
 msgid "This slug is already in use. Please choose another."
-msgstr "Ezt a SEO webcímet már használja valaki. Válasszon másikat."
+msgstr "Ezt a webcímrészletet már használja valaki. Válasszon másikat."
 
 #: src/olympia/devhub/forms.py:106
 #, python-format
 msgid "The slug cannot be \"%(slug)s\". Please choose another."
-msgstr "A SEO webcím nem lehet „%(slug)s”. Válasszon egy másikat."
+msgstr "A webcímrészlet nem lehet „%(slug)s”. Válasszon egy másikat."
 
 #. L10n: {0} is the number of categories.
 #: src/olympia/devhub/forms.py:228
@@ -1942,7 +1942,7 @@ msgstr "Legalább egy szerzőnek lennie kell."
 
 #: src/olympia/devhub/forms.py:560
 msgid "Slug incorrect."
-msgstr "Helytelen SEO webcím."
+msgstr "Helytelen webcímrészlet."
 
 #: src/olympia/devhub/forms.py:595 src/olympia/devhub/templates/devhub/versions/edit.html:88
 msgid "Details"
@@ -2743,18 +2743,23 @@ msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Ezután ellenőrizze, hogy a Fejlesztőközpont oldalának tetején megjelenik-e egy értesítés arról, hogy e-mailjeinket nem sikerült kézbesíteni az Ön címére. Ha lát ilyen értesítést, a benne található "
+"hivatkozást követve frissítse az e-mail-címét. Ha nincs ilyen értesítés, e-mailjeinket sikeresen elküldtük az Ön címére. A probléma további kivizsgálásához használja az alábbi kapcsolatfelvételi "
+"űrlapot."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Újraküldéskor az „Ismétlődő kiegészítőazonosító található” üzenetet kapom"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"Ez a várt működés. Amíg az eredeti kiegészítő le van tiltva, az azonos azonosítóval rendelkező új beküldés blokkolva lesz, így az ismételt beküldéssel ez nem kerülhető meg. A fellebbezés a helyes "
+"megoldás."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "A törölt kiegészítőhöz tartozó azonosítók sem használhatók fel újra. Használjon új azonosítót a jegyzékfájlban."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
@@ -2770,23 +2775,23 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "Listázások, verziók és webcímrészletek"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "Véletlenül töröltem egy verziót. Vissza lehet állítani?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "Nem, és sajnáljuk. Egy verzió AMO-n történő törlése végleges, ezért a törlési folyamat kétszer figyelmeztet a megerősítésre."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "A verziószám utána is zárolva marad, így nem töltheti fel újra."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "Feltöltöttem a privát (nem listázott) csatornára, de nyilvánosat akartam"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
@@ -2796,7 +2801,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Elrejtettem a kiegészítőmet, és nem tehetem újra láthatóvá"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
@@ -2806,7 +2811,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Az én verziómat jóváhagyták, de nem látható"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -3237,7 +3242,7 @@ msgstr "Kiegészítő webcíme"
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:59 src/olympia/devhub/templates/devhub/addons/edit/describe.html:88
 msgid "Choose a short, unique URL slug for your add-on."
-msgstr "Válasszon rövid, egyedi SEO webcímet a kiegészítőjéhez."
+msgstr "Válasszon rövid, egyedi webcímrészletet a kiegészítőjéhez."
 
 #: src/olympia/devhub/templates/devhub/addons/edit/describe.html:69
 msgid "View Listing"
@@ -6897,7 +6902,7 @@ msgstr "A kiegészítő azonosítója a manifest.json fájlban (%s) nem egyezik 
 
 #: src/olympia/files/utils.py:918
 msgid "Duplicate add-on ID found."
-msgstr "Kettőzött kiegészítő azonosító található."
+msgstr "Ismétlődő kiegészítőazonosító található."
 
 #: src/olympia/files/utils.py:924
 #, python-brace-format
