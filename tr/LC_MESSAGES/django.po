@@ -1507,7 +1507,7 @@ msgstr "Küçük anketimize katılın"
 
 #: src/olympia/constants/base.py:448
 msgid "Why did you switch back?"
-msgstr ""
+msgstr "Neden önceki sürüme geri döndünüz?"
 
 #: src/olympia/constants/base.py:449
 msgid "Let us know so we can improve"
