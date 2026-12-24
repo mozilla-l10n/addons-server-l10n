@@ -2577,12 +2577,12 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
-"Jedna věc, která opravdu pomáhá, je vložení zdrojového kódu spolu s budovacím skriptem, který redaktor může spustit, aby přesně reprodukoval váš balíček. Tento průvodce vás provede tímto: <a "
-"href=\"%(url)s\" %(external_link_attrs)s>Pomůžete nám s procesem kontroly zdrojového kódu, přidáním scénáře pro AMO</a>."
+"Co skutečně pomáhá, je přiložit zdrojový kód spolu se sestavovacím skriptem, který může kontrolor spustit a přesně tak váš balíček reprodukovat. Postup najdete v tomto průvodci: <a href=\"%(url)s\" "
+"%(external_link_attrs)s>Usnadněte nám kontrolu zdrojového kódu přidáním sestavovacího skriptu pro AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr "Nahrání nových verzí, opětovné přidání nebo opakovaná kontrola neposune doplněk ve frontě."
+msgstr "Nahrávání nových verzí, opětovné odesílání ani opakované dotazování neposune doplněk ve frontě výše."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
@@ -2593,8 +2593,8 @@ msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
-"Použijte funkci <strong>Odpovědět</strong> v historii recenzí. Na stránce doplňku v Centru pro vývojáře otevřete <strong>Správa stavu &amp; Verze</strong>a odpovídejte z historie recenzí příslušné "
-"verze."
+"V historii kontroly použijte funkci <strong>Odpovědět</strong>. Na stránce svého doplňku v Centru pro vývojáře otevřete <strong>Správa stavu &amp; verzí</strong> a odpovězte z historie kontroly "
+"příslušné verze."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
@@ -2609,8 +2609,8 @@ msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
-"Pro odeslání žádosti o urychlenou kontrolu použijte <a href=\"#contact\">kontaktní formulář níže</a>. Uveďte ID doplňku a počet uživatelů, kterých se to týká. Ujistíme se, že je dopad na naší straně"
-" viditelný, a pokusíme se hodnocení vyřešit co nejrychleji."
+"Žádost o urychlenou kontrolu odešlete pomocí <a href=\"#contact\">kontaktního formuláře níže</a>. Uveďte ID doplňku, přibližný počet dotčených uživatelů a popis toho, co přestalo fungovat. "
+"Zajistíme, aby byl dopad problému z naší strany zřejmý, a pokusíme se kontrolu vyřídit co nejrychleji."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
