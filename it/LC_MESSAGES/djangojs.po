@@ -473,7 +473,7 @@ msgstr "{name} stava visualizzando questa pagina per primo."
 
 #: static/js/zamboni/reviewers.js:336
 msgid "Review page polling failed."
-msgstr "Polling della pagina recensioni non riuscito."
+msgstr "Polling della pagina revisioni non riuscito."
 
 #: static/js/zamboni/reviewers.js:670
 #, python-brace-format

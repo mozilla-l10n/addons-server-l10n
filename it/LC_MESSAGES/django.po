@@ -2557,35 +2557,40 @@ msgstr "Ottieni supporto per estensioni e temi"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "Link a questa domanda"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
 msgstr ""
+"A molte domande è possibile trovare rapidamente risposta. Consulta innanzitutto le domande frequenti qui sotto. Se non trovi ciò che cerchi, puoi contattarci tramite il modulo in fondo alla pagina."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "Revisioni e tempistiche di valutazione"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "Perché il mio componente aggiuntivo è in attesa di revisione manuale?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"Tutti gli invii vengono sottoposti a controlli automatici che aiutano a mantenere sicuro il nostro ecosistema. Alcuni invii vengono quindi aggiunti alla coda di revisione manuale per essere "
+"esaminati da una persona, ad esempio quando i nostri controlli trovano qualcosa che richiede un’analisi più approfondita."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "Quanto tempo richiede una revisione manuale?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"Al momento non possiamo indicare tempi di risposta precisi e ce ne scusiamo. Stiamo ricevendo moltissime nuove richieste, molte delle quali dannose, pertanto una revisione manuale può richiedere da "
+"pochi giorni a diverse settimane."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2593,22 +2598,26 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"Non è possibile indicare una data per uno specifico componente aggiuntivo. Qui spieghiamo cosa sta succedendo e come stiamo intervenendo: <a href=\"%(url)s\" %(external_link_attrs)s>Aggiornamento "
+"importante: gestione dei lunghi tempi di revisione manuale</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "Ogni aggiornamento che pubblico verrà sottoposto al processo di revisione manuale?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "La maggior parte delle versioni viene firmata e pubblicata automaticamente, in genere in pochi minuti."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"Solo gli invii segnalati dai nostri controlli vengono assegnati a un revisore. Il primo invio di un nuovo sviluppatore ha maggiori probabilità di essere esaminato rispetto ai successivi "
+"aggiornamenti di routine."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Posso velocizzare i tempi di revisione?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2616,38 +2625,44 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"La cosa più utile è includere il codice sorgente e uno script di compilazione che il revisore possa eseguire per riprodurre esattamente il tuo pacchetto. Questa guida ti spiega come farlo: <a "
+"href=\"%(url)s\" %(external_link_attrs)s>Facilita il processo di revisione del codice sorgente aggiungendo uno script di compilazione per AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Il caricamento di nuove versioni del componente aggiuntivo, un nuovo invio o ripetuti solleciti non lo fanno avanzare nella coda di revisione."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Come posso contattare il revisore?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"Utilizza la funzione <strong>Rispondi</strong> nella Cronologia revisioni. Nella pagina del componente aggiuntivo nel Centro di sviluppo, apri <strong>Gestisci stato e versioni</strong> e rispondi "
+"dalla cronologia revisioni della versione pertinente."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "I revisori non monitorano Discourse né il supporto tecnico, quindi eventuali messaggi pubblicati su questi canali non verranno letti."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "La versione pubblicata non funziona e la correzione è bloccata in revisione. Che cosa posso fare?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"Utilizza il <a href=\"#contact\">modulo di contatto sottostante</a> per inviare una richiesta di revisione rapida. Includi l’ID del componente aggiuntivo, il numero approssimativo di utenti "
+"coinvolti e qual è il malfunzionamento riscontrato. Segnaleremo l’urgenza del problema al nostro team e cercheremo di completare la revisione il più rapidamente possibile."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "È possibile evitare la coda di revisione pubblica?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
