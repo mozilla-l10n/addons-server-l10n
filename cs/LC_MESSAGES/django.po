@@ -2513,11 +2513,13 @@ msgstr "Odkaz na tento dotaz"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr "Mnoho otázek má rychlou odpověď. Podívejte se prosím nejprve na často kladené otázky níže. Pokud tam nejsou, můžete nás kontaktovat pomocí formuláře na konci této stránky."
+msgstr ""
+"Na mnoho otázek existuje rychlá odpověď. Nejprve si prosím projděte níže uvedené často kladené otázky. Pokud mezi nimi tu svou nenajdete, můžete nás kontaktovat prostřednictvím formuláře na konci "
+"této stránky."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr "Recenze a časy kontrol"
+msgstr "Recenze a doba jejich posuzování"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
@@ -2528,8 +2530,8 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
-"Všechny příspěvky procházejí automatizovanými kontrolami, které pomáhají udržet náš ekosystém v bezpečí. Některé odeslané položky jsou pak přidány do fronty pro ruční kontrolu, kde si může skutečná "
-"osoba prohlédnout, například když naše kontroly naleznou něco, co potřebuje blíže prozkoumání."
+"Všechny odeslané položky procházejí automatickými kontrolami, které pomáhají chránit náš ekosystém. Některé z nich jsou následně zařazeny do fronty k ručnímu posouzení, například když kontroly "
+"odhalí něco, čemu se musí podrobněji věnovat skutečný člověk."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
@@ -2540,8 +2542,8 @@ msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
-"V tuto chvíli nemáme pevně daný čas a je nám za to líto. Jsme svědky velkého přílivu nových příspěvků, z nichž mnohé jsou škodlivých. Proto může ruční kontrola trvat od několika dnů do několika "
-"týdnů."
+"V současnosti nemůžeme zaručit pevnou dobu vyřízení, za což se omlouváme. Dostáváme velké množství nových příspěvků, z nichž mnohé jsou škodlivé, takže ruční kontrola může trvat několik dní až "
+"několik týdnů."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2549,8 +2551,8 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
-"U konkrétního doplňku nemůžeme uvést datum. O tom, co se právě děje, a co pro to děláme, jsme psali zde: <a href=\"%(url)s\" %(external_link_attrs)s>Důležitá aktualizace: Řešení dlouhé doby ruční "
-"kontroly</a>."
+"U konkrétního doplňku nemůžeme stanovit přesné datum. O aktuální situaci a krocích, které podnikáme, jsme informovali zde: <a href=\"%(url)s\" %(external_link_attrs)s>Důležité informace: Jak řešíme "
+"dlouhé čekání na ruční kontrolu</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
@@ -2558,12 +2560,12 @@ msgstr "Bude každá aktualizace, kterou publikuji, projít procesem ruční kon
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr "Většina verzí je podepsána a publikována automaticky, obvykle během několika minut."
+msgstr "Většina verzí se podepíše a zveřejní automaticky, zpravidla během několika minut."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
-"Pro osobu jsou odloženy pouze příspěvky, které jsou označeny jako kontrolní znak. První přidání od nového vývojáře má větší šanci získat tento vzhled než rutinní aktualizace, které budou následovat."
+"K ručnímu posouzení jsou předány pouze příspěvky, které označí naše kontroly. U nového vývojáře je pravděpodobnější, že takto bude posouzen jeho první příspěvek než následné běžné aktualizace."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
