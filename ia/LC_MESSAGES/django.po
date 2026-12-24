@@ -2586,7 +2586,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "Pote io accelerar mi revision?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2594,6 +2594,8 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"Le sol cosa que vermente adjuta es includer tu codification fonte, con un script de compilation que le recensor pote exequer pro reproducer tu pacchetto exactemente. Iste guida te explica como facer"
+" lo: <a href=\"%(url)s\" %(external_link_attrs)s>Adjuta nostre processo de revision del codification fonte, adde un compilation pro le script AMO</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
