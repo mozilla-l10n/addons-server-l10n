@@ -2626,29 +2626,30 @@ msgstr "Nezveřejněné verze mohou být stále vybrány pro ruční kontrolu, p
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
-msgstr "API klíče, podepisování a nahrávání"
+msgstr "Klíče API, podepisování a nahrávání"
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr "E-mail s potvrzením o mém API klíči vůbec nepřišel nebo byl doručen bez odkazu"
+msgstr "Potvrzovací e-mail k mému API klíči nedorazil nebo v něm chyběl odkaz"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr "Zkontrolujte jednou složku s nevyžádanou poštou. Pokud e-mail nemůžete najít, počkejte několik hodin a poté požádejte o nový."
+msgstr "Zkontrolujte složku s nevyžádanou poštou. Pokud tam e-mail nenajdete, počkejte několik hodin a poté si vyžádejte nový."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
-"Pokud používáte službu Hide My Email od společnosti Apple, naše e-maily vám nemusí doručit. Změňte e-mailovou adresu u vašeho účtu Mozilla na adresu, na kterou chcete e-maily přímo přijímat, a poté "
-"si vyžádejte novou e-mailovou adresu."
+"Pokud používáte službu Skrýt můj e-mail od společnosti Apple, naše e-maily vám nemusí být doručeny. Změňte e-mailovou adresu svého účtu Mozilla na takovou, která přijímá e-maily přímo, a poté si "
+"vyžádejte nový e-mail."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr "Stránka požadavku na API klíč píše: \"V poslední době jste tento formulář odeslali příliš mnohokrát\""
+msgstr "Na stránce žádosti o klíč API se zobrazuje: „Tento formulář jste v poslední době odeslali příliš mnohokrát“"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
-msgstr "Opakovaným pokusem o odeslání e-mailu pomalu překročíte povolenou rychlost. Přestaňte prosím znovu odesílat, protože každý pokus prodlužuje čekání. Počkejte několik hodin až jeden den."
+msgstr ""
+"Opakované pokusy při pomalém doručování e-mailu aktivují omezení četnosti. Formulář už prosím znovu neodesílejte, protože každý pokus prodlužuje čekací dobu. Vyčkejte několik hodin až jeden den."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
@@ -2656,55 +2657,55 @@ msgstr "Účty"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr "Jak přesunu své doplňky do nového účtu Mozilly?"
+msgstr "Jak mohu své doplňky převést na nový účet Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr "Můžete to udělat sami, pokud se stále můžete přihlásit pomocí starého účtu."
+msgstr "Můžete to provést sami, pokud se ještě dokážete přihlásit ke starému účtu."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr "Vytvořte nový účet Mozilly, ověřte jeho e-mailovou adresu a nastavte zobrazované jméno."
+msgstr "Založte nový účet Mozilla, ověřte jeho e-mailovou adresu a zvolte zobrazované jméno."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr "V Centru pro vývojáře otevřete stránku pro úpravy doplňku a vyberte možnost <strong>Správa autorů &amp; Licence</strong>."
+msgstr "V Centru pro vývojáře otevřete stránku pro úpravu svého doplňku a přejděte do části <strong>Správa autorů &amp; licence</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr "Přidat nový účet jako autora."
+msgstr "Přidejte nový účet jako autora."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr "Jakmile se zobrazí, odstraňte starý účet."
+msgstr "Až se objeví, starý účet odstraňte."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr "Opakujte pro každý doplněk."
+msgstr "Zopakujte u každého doplňku."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr "Má e-mailová adresa nemá povoleno odesílat doplňky"
+msgstr "Z mé e-mailové adresy nelze odesílat doplňky"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
-"Odesílání zpráv z některých e-mailových domén je zablokováno. Pokud si myslíte, že byl váš účet zablokován omylem, kontaktujte nás pomocí <a href=\"#contact\">kontaktního formuláře</a> s uvedením "
-"adresy a vašeho uživatelského ID a my se na případ podívat."
+"Z některých e-mailových domén nelze formulář odeslat. Pokud se domníváte, že ta vaše byla zablokována omylem, kontaktujte nás prostřednictvím <a href=\"#contact\">kontaktního formuláře níže</a>, "
+"uveďte svou adresu a ID uživatele a my situaci prověříme."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr "Zakázané, zamítnuté a odvolání"
+msgstr "Deaktivované a zamítnuté doplňky a odvolání"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr "Můj doplněk byl zakázán nebo zamítnut. Jak se mohu odvolat?"
+msgstr "Můj doplněk byl deaktivován nebo zamítnut. Jak se proti tomu mohu odvolat?"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr "Měli byste obdržet e-mail s vysvětlením důvodu a včetně odkazu, jak se proti rozhodnutí odvolat. Použijte prosím tento odkaz a tým jej zkontroluje."
+msgstr "Měli jste obdržet e-mail s vysvětlením důvodu a odkazem pro podání odvolání proti rozhodnutí. Použijte prosím tento odkaz a tým vaše odvolání posoudí."
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
