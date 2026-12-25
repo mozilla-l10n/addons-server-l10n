@@ -2800,37 +2800,37 @@ msgstr ""
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
-msgstr ""
-"Pokud je tomu tak, verzi nelze přesunout do veřejné stránky. Nahrajte novou verzi s vyšším číslem verze a při dotazu jak ji distribuovat zvolte <strong>Na této stránce</strong>. Na AMO se objeví "
-"jakmile bude schválen."
+msgstr "V takovém případě nelze verzi zveřejnit. Nahrajte novou verzi s vyšším číslem a při dotazu na způsob distribuce zvolte <strong>Na tomto webu</strong>. Po schválení se zobrazí na AMO."
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr "URL, které chci říci, že je přejato, ale jeho stránka nebyla nalezena"
+msgstr "Požadovaný identifikátor URL je údajně obsazený, ale příslušná stránka neexistuje"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
-msgstr "Nenalezená stránka ještě neznamená, že je slug volný. Slugy zůstávají rezervovány vlastním doplňkem, včetně těch neveřejných, nekompletních nebo zakázaných."
+msgstr ""
+"To, že stránka nebyla nalezena, neznamená, že je její identifikátor volný. Identifikátory zůstávají vyhrazené doplňkům, které je používají, včetně doplňků nezveřejněných, nedokončených nebo "
+"zakázaných."
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr "Z doplňku jiného vývojáře obvykle nestahujeme žádnou chybu, a to ani z doplňku, který vypadá jako neaktivní."
+msgstr "Identifikátor URL zpravidla nepřebíráme od doplňku jiného vývojáře, ani když se zdá být neaktivní."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr "Uživatelé mou novou verzi zatím nesbírají"
+msgstr "Uživatelé mou novou verzi zatím nedostávají"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr "Toto je očekáváno. Firefox pravidelně kontroluje dostupnost aktualizací, takže obvykle trvá okolo 24 až 48 hodin, než se schválená verze dostane k uživatelům."
+msgstr "Je to běžné. Firefox pravidelně vyhledává aktualizace, takže obvykle trvá přibližně 24 až 48 hodin, než se schválená verze dostane k uživatelům."
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr "Kontakt"
+msgstr "Kontaktujte nás"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr "Má otázka není pokryta FAQ výše, a proto chci poslat žádost o podporu."
+msgstr "Na svou otázku jsem ve výše uvedených častých dotazech nenašel(a) odpověď a chci odeslat žádost o podporu."
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
