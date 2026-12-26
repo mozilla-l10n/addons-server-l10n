@@ -2534,7 +2534,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "İncelemeler ve inceleme süreleri"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
@@ -2569,7 +2569,7 @@ msgstr "Yayımladığım her güncelleme manuel inceleme sürecinden geçecek mi
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "Çoğu sürüm genellikle birkaç dakika içinde otomatik olarak imzalanıp yayımlanır."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
@@ -2592,7 +2592,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "İncelemeyi yapan kişiye nasıl mesaj gönderebilirim?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
@@ -2770,7 +2770,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "Eklentimi gizledim ve şimdi yeniden görünür yapamıyorum"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
@@ -2779,7 +2779,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "Sürümüm onaylandı ama görünmüyor"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -2795,7 +2795,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "İstediğim kısa adın kullanımda olduğu belirtiliyor ama ilgili sayfa bulunamıyor"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
