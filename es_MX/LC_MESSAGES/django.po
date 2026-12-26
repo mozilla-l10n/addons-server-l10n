@@ -127,6 +127,10 @@ msgid ""
 "\n"
 "After reviewing your appeal, we found that our earlier decision, that this content adhered to Mozilla's policies (%(policy_document_url)s), was incorrect. We have now removed the content and notified the user. Thank you for helping us get this right.\n"
 msgstr ""
+"\n"
+"Gracias por tu reporte sobre %(name)s en Complementos de Mozilla y por tomarte el tiempo de compartir más detalles sobre tus inquietudes.\n"
+"\n"
+"Después de revisar tu apelación, determinamos que nuestra decisión anterior, según la cual este contenido cumplía con las políticas de Mozilla (%(policy_document_url)s), fue incorrecta. Hemos eliminado el contenido y notificado al usuario. Gracias por ayudarnos a corregir este error.\n"
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_appeal_takedown_delayed.txt:5
 #, python-format
