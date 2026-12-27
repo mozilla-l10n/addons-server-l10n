@@ -2718,68 +2718,68 @@ msgstr "上架資訊、版本與 slug"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "我不小心刪錯了一個版本，可以幫我復原嗎？"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "很抱歉，無法還原。在 AMO 刪除某一版後就無法復原，因此刪除流程會在您確認前發出兩次警告。"
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "刪除之後，被刪除的版本號將會鎖定，所以也無法重新上傳。"
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "我把外掛上傳到私人（未公開）頻道，但希望能公開發布"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "現有已上傳的項目無法切換頻道。請將新版本上傳至同一附加元件所列的頻道，通過審核後即可公開。"
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "我隱藏了附加元件，現在卻無法再次顯示"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
-msgstr ""
+msgstr "只有當附加元件在所列頻道中有通過審核的版本時，您才能將其設為可見。若新版本仍在等待審核，此選項會維持停用，直到審核完成。"
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "我的版本已通過審核，但仍未顯示"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
 "First, check which channel you submitted the version to. On your add-on's Developer Hub page, open <strong>Manage Status &amp; Versions</strong>. Versions submitted to be distributed <strong>On your"
 " own</strong> (the unlisted channel) are signed for you to distribute yourself, and are never shown on AMO."
-msgstr ""
+msgstr "首先，請確認您將該版送審至哪個頻道。在附加元件的開發者中心頁面中，開啟<strong>管理狀態與版本</strong>。提交至<strong>自行散布</strong>（未上架頻道）的版本會經過簽署，供您自行散布，但不會顯示於 AMO。"
 
 #: src/olympia/devhub/templates/devhub/support.html:178
 msgid ""
 "If that is the case, the version cannot be moved to the public listing. Upload a new version with a higher version number, and choose <strong>On this site</strong> when asked how to distribute it. "
 "It will appear on AMO once it is approved."
-msgstr ""
+msgstr "如果是這個問題，就無法將該版本移至公開頻道上架。請上傳版號較高的新版本，並在系統詢問發佈方式時選擇<strong>在此網站</strong>。通過審核後，該版本就會顯示於 AMO。"
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "上架時，網站顯示我想使用的 slug 已被使用，但對應頁面卻不存在"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
-msgstr ""
+msgstr "找不到頁面不代表該 slug 可供使用。slug 會保留給目前持有它的附加元件，包括未上架、資料不完整或已停用的附加元件。"
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "一般而言，即使其他開發者的附加元件看似已停止維護，我們也不會收回其 slug。"
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
-msgstr ""
+msgstr "使用者一直收不到我的擴充套件的新版本"
 
 #: src/olympia/devhub/templates/devhub/support.html:190
 msgid "This is expected. Firefox checks for updates periodically, so it usually takes around 24 to 48 hours for an approved version to reach users."
-msgstr ""
+msgstr "這是正常現象。Firefox 會定期檢查更新，因此通過審核的版本通常需要約 24 至 48 小時後，使用者才會正式安裝。"
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
