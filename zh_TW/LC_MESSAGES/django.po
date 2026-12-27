@@ -2494,73 +2494,73 @@ msgstr "獲得擴充套件與佈景主題的支援"
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "連結至此問題"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "許多問題都能很快找到答案，請先查看下方的常見問題。若其中沒有您想詢問的內容，可使用本頁底部的表單與我們聯絡。"
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "審核與審核時間"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "為什麼我的附加元件還在等待人工審查？"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
-msgstr ""
+msgstr "所有送審的內容都會經過自動檢查，以協助維護生態系的安全。但例如在自動檢查發現需要進一步確認的項目時，會需要再加入人工審核佇列，由專人進一步檢視。"
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "人工審查需要多長時間？"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
-msgstr ""
+msgstr "很抱歉，目前無法提供確切的處理時程。近期收到大量新送審的內容，其中許多帶有惡意內容，因此人工審核可能需要數天至數週。"
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
 msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
-msgstr ""
+msgstr "我們無法針對特定附加元件提供確切日期。我們已在此說明目前的情況及因應措施：<a href=\"%(url)s\" %(external_link_attrs)s>重要更新：改善人工審核時間過長的問題</a>。"
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "我每次發布更新都要經過人工審核流程嗎？"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "大多數版本都會自動簽署並發布，通常只需幾分鐘。"
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
-msgstr ""
+msgstr "只有在系統檢查過程中被標記的送審項目，才會交由人工審查。相較於後續的例行更新，新開發者首次送審的項目更可能需接受人工審查。"
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "我要如何加快審核速度？"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
 msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
-msgstr ""
+msgstr "最有幫助的方式是附上原始碼，以及審核人員可執行並重現的建置指令碼，以便完整重現您的套件。請參考這份指南：<a href=\"%(url)s\" %(external_link_attrs)s>加入 AMO 建置指令碼，協助我們進行原始碼審核</a>。"
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "反覆上傳新版本、重新送審或追問進度，都不會讓附加元件在審核佇列中提前。"
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "要如何傳訊息給我的審核者？"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
