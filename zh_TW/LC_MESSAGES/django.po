@@ -2658,63 +2658,63 @@ msgstr "我的電子郵件地址無法申請附加元件送審"
 msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
-msgstr ""
+msgstr "部分電子郵件網域被封鎖，無法提交內容。若您認為自己的網域遭到誤封，請透過<a href=\"#contact\">下方的聯絡表單</a>提供您的電子郵件地址與使用者 ID，我們會進一步查明。"
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "停用、駁回與申訴"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
-msgstr ""
+msgstr "我的附加元件遭到停用或拒絕，該如何提出申訴？"
 
 #: src/olympia/devhub/templates/devhub/support.html:127
 msgid "You should have received an email explaining the reason and including a link to appeal the decision. Please use that link, and the team will review it."
-msgstr ""
+msgstr "您應該已收到一封電子郵件，其中說明原因並附上對此決定提出申訴的連結。請使用該連結提出申訴，團隊將進行審查。"
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "若要提交變更或備註以供再次審核，請前往附加元件的開發者中心頁面，使用<strong>管理狀態與版本</strong>功能。"
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "我完全沒收到任何電子郵件"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "首先，請確認您的電子郵件地址能否收到其他郵件，並檢查垃圾郵件匣。"
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
-msgstr ""
+msgstr "接著，請前往開發者交流中心，查看頁面頂端是否出現「我們的郵件無法寄送至您的地址」橫幅。若有，請點擊橫幅中的連結更新電子郵件地址。若未出現橫幅，表示我們的郵件已成功寄送至您的地址。您可以使用下方的聯絡表單，進一步釐清問題。"
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "重新送審時顯示「發現重複的附加元件 ID」"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
-msgstr ""
+msgstr "這是預期中的情況。原始附加元件遭停用期間，系統會封鎖使用相同 ID 的新提交內容，因此重新提交也無法規避限制。正確的處理方式是提出申訴。"
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "被刪除的附加元件所使用的 ID 也無法重複使用。請在資訊清單中改用新的 ID。"
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "我的附加元件被大量假冒的一星負評灌爆"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
-msgstr ""
+msgstr "突然出現大量內容近乎相同的負面評論，看起來像是有組織的攻擊，而非真實的意見回饋。請使用評論中的<strong>檢舉</strong>選項逐一回報，讓相關人員能收到並處理。"
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "上架資訊、版本與 slug"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
@@ -2783,11 +2783,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:196
 msgid "Contact us"
-msgstr ""
+msgstr "聯絡我們"
 
 #: src/olympia/devhub/templates/devhub/support.html:203
 msgid "My question is not covered by the FAQ above, and I want to send a support request."
-msgstr ""
+msgstr "上方的常見問題未涵蓋我的疑問，我想提交支援請求。"
 
 #: src/olympia/devhub/templates/devhub/support.html:206
 msgid ""
