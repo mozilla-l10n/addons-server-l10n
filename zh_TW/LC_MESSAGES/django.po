@@ -2632,27 +2632,27 @@ msgstr "只要您仍能登入舊帳號，就可以自行處理。"
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "註冊新的 Mozilla 帳號、驗證電子郵件地址，並設定顯示名稱。"
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "在開發者中心開啟附加元件的編輯頁面，然後前往<strong>管理作者與授權條款</strong>。"
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "將新帳號設為作者。"
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "出現新帳號後，再移除舊帳號。"
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "對每個附加元件重複此步驟。"
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "我的電子郵件地址無法申請附加元件送審"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
