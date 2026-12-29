@@ -443,7 +443,7 @@ msgstr "Ovo polje je obavezno za dodatke s navedenim verzijama."
 #: src/olympia/addons/validators.py:169
 #, python-brace-format
 msgid "Add-on metadata is required to be set to create a listed version: {missing_addon_metadata}."
-msgstr ""
+msgstr "Za izradu navedene verzije se moraju postaviti metapodaci dodatka: {missing_addon_metadata}."
 
 #: src/olympia/addons/validators.py:283
 msgid "A GUID must be specified in the manifest."
@@ -665,7 +665,7 @@ msgstr "Tijekom održavanja naših web stranica, pojedine su funkcije na ovoj st
 
 #: src/olympia/amo/templates/amo/submissions_disabled.html:3
 msgid "Add-on uploads temporarily disabled"
-msgstr ""
+msgstr "Prijenosi dodataka su privremeno onemogućeni"
 
 #: src/olympia/amo/templates/amo/submissions_disabled.html:13
 msgid "Add-on uploads have been temporarily disabled. Please check back later."
@@ -708,11 +708,11 @@ msgstr "Neispravno zaglavlje autorizacije. Znakovni niz vjerodajnica ne smije sa
 
 #: src/olympia/api/authentication.py:107
 msgid "Valid user session not found matching the provided session key."
-msgstr ""
+msgstr "Nije pronađena valjana korisnička sesija koja odgovara navedenom ključu sesije."
 
 #: src/olympia/api/authentication.py:121
 msgid "Access token refresh failed; user needs to login to FxA again."
-msgstr ""
+msgstr "Osvježavanje pristupnog tokena nije uspjelo; korisnik se mora ponovo prijaviti na FxA."
 
 #: src/olympia/api/authentication.py:188
 msgid "Wrong type for one or more keys in payload"
