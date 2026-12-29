@@ -150,6 +150,8 @@ msgid ""
 "If you believe the content does not adhere to Mozilla's policies, you have the right to appeal this decision within 6 months from the date of this email. See %(appeal_url)s for details on the appeal"
 " process, including how to file an appeal for this specific decision."
 msgstr ""
+"Ako smatraš da sadržaj nije u skladu s Mozillinim pravilima, imaš pravo žalbe na ovu odluku u roku od 6 mjeseci od datuma ovog maila. Pogledaj %(appeal_url)s za detalje o postupku žalbe, uključujući"
+" kako podnijeti žalbu na ovu konkretnu odluku."
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon.txt:5
 #, python-format
@@ -159,6 +161,10 @@ msgid ""
 "\n"
 "We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). As a result we have removed the content. We appreciate you helping keep Mozilla Add-ons safe.\n"
 msgstr ""
+"\n"
+"Hvala ti za prijavljivanje sljedećeg dodatka na Mozilla dodacima: %(name)s.\n"
+"\n"
+"Pregledali smo tvoju prijavu i sporni sadržaj te utvrdili da se ne pridržava Mozillinih pravila (%(policy_document_url)s). Kao rezultat toga, uklonili smo sadržaj. Cijenimo što pomažeš u održavanju sigurnosti Mozilla dodataka.\n"
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_addon_delayed.txt:5
 #, python-format
@@ -168,6 +174,10 @@ msgid ""
 "\n"
 "We reviewed your report and the content in question and found that it does not adhere to Mozilla's policies (%(policy_document_url)s). We have requested from the developer to make changes, and if they do not resolve the issue, we will remove the content. Thank you for helping keep Mozilla Add-ons safe.\n"
 msgstr ""
+"\n"
+"Hvala ti za prijavljivanje sljedećeg dodatka na Mozilla dodacima: %(name)s.\n"
+"\n"
+"Pregledali smo tvoju prijavu i sporni sadržaj te utvrdili da se ne pridržava Mozillinih pravila (%(policy_document_url)s). Zatražili smo od programera da napravi promjene i ako ne riješe problem, uklonit ćemo sadržaj. Hvala ti na održavanju sigurnosti Mozilla dodataka.\n"
 
 #: src/olympia/abuse/templates/abuse/emails/reporter_takedown_collection.txt:5
 #, python-format
@@ -256,7 +266,7 @@ msgstr "Dodatak"
 
 #: src/olympia/addons/decorators.py:79 src/olympia/amo/templates/amo/submissions_disabled.html:8
 msgid "Add-on uploads are temporarily unavailable."
-msgstr ""
+msgstr "Prijenosi dodataka su privremeno nedostupni."
 
 #: src/olympia/addons/fields.py:56
 #, python-brace-format
@@ -740,9 +750,9 @@ msgstr "Zahtjev je privremeno ograničen zbog prevelikog broja zahtjeva."
 #, python-brace-format
 msgid "Expected available in {wait} second."
 msgid_plural "Expected available in {wait} seconds."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Očekuje se da će biti dostupno za {wait} sekundu."
+msgstr[1] "Očekuje se da će biti dostupno za {wait} sekunde."
+msgstr[2] "Očekuje se da će biti dostupno za {wait} sekunda."
 
 #: src/olympia/api/fields.py:91
 #, python-brace-format
@@ -928,6 +938,8 @@ msgstr "Traženo više informacija"
 #: src/olympia/constants/activity.py:238
 msgid "The add-on has been flagged for Admin Review. It's still in our review queue, but it will need to be checked by one of our admin reviewers. The review might take longer than usual."
 msgstr ""
+"Dodatak je označen za administratorski pregled. Još uvijek se nalazi u našem popisu za pregled, ali ga mora provjeriti jedan od naših administratorskih recenzenata. Pregled bi mogao potrajati duže "
+"nego inače."
 
 #: src/olympia/constants/activity.py:260
 #, python-brace-format
