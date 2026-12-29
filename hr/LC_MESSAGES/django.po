@@ -734,7 +734,7 @@ msgstr "Nedostupno iz pravnih razloga."
 
 #: src/olympia/api/exceptions.py:42
 msgid "Request was throttled."
-msgstr ""
+msgstr "Zahtjev je privremeno ograničen zbog prevelikog broja zahtjeva."
 
 #: src/olympia/api/exceptions.py:49
 #, python-brace-format
@@ -1162,11 +1162,11 @@ msgstr "Dodatak {addon} je prisilno aktiviran"
 #: src/olympia/constants/activity.py:898
 #, python-brace-format
 msgid "{addon} {version} un-rejected."
-msgstr ""
+msgstr "{addon} {version} neodbijeno."
 
 #: src/olympia/constants/activity.py:899
 msgid "Un-rejected"
-msgstr ""
+msgstr "Neodbijeno"
 
 #: src/olympia/constants/activity.py:937
 #, python-brace-format
