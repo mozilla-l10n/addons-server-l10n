@@ -323,7 +323,7 @@ msgstr "Određena je nepoznata minimalna verzija aplikacije"
 #: src/olympia/addons/fields.py:307 src/olympia/addons/fields.py:325 src/olympia/addons/serializers.py:691
 #, python-format
 msgid "Can not override compatibility information set in the manifest for this application (%s)"
-msgstr ""
+msgstr "Podaci o kompatibilnosti koji su postavljeni u manifestu za ovu aplikaciju (%s) se ne mogu nadjačati"
 
 #: src/olympia/addons/fields.py:375
 #, python-format
@@ -355,7 +355,7 @@ msgstr "Datoteka je već deaktivirana."
 #: src/olympia/addons/serializers.py:574 src/olympia/addons/views.py:856
 #, python-format
 msgid "The latest approved version of this %s add-on cannot be deleted because the previous version was not approved for %s promotion. Please contact AMO Admins if you need help with this."
-msgstr ""
+msgstr "Najnovija odobrena verzija ovog %s dodatka se ne može izbrisati ili deaktivirati, jer prethodna verzija nije bila odobrena za %s preporuku. Ako trebaš pomoć, obrati se AMO administratorima."
 
 #: src/olympia/addons/serializers.py:596
 msgid "Please add two-factor authentication to your account to submit extensions."
@@ -369,7 +369,7 @@ msgstr "%(app_name)s ne podržava %(addon_type_plural)s"
 #: src/olympia/addons/serializers.py:705 src/olympia/devhub/forms.py:963
 #, python-format
 msgid "Invalid version range. For Firefox for Android, you may only pick a range that starts with version %(max)s or higher, or ends with lower than version %(min)s."
-msgstr ""
+msgstr "Nevažeći raspon verzija. Za Firefox za Android možeš odabrati samo raspon koji počinje s verzijom %(max)s ili višom ili završava s verzijom nižom od %(min)s."
 
 #: src/olympia/addons/serializers.py:960
 msgid "Add-ons need at least one owner."
@@ -401,7 +401,7 @@ msgstr "Teme ne podržavaju ikone."
 
 #: src/olympia/addons/serializers.py:1975
 msgid "There is no rollback available in this channel."
-msgstr ""
+msgstr "Vraćanje na prethodno stanje nije dostupno u ovom kanalu."
 
 #: src/olympia/addons/serializers.py:1985
 #, python-format
@@ -410,7 +410,7 @@ msgstr "Vraćanje na prethodnu verziju je dostupno samo za verziju %s na ovom ka
 
 #: src/olympia/addons/serializers.py:1994
 msgid "Only approved versions can be rolled back, except the most recent version."
-msgstr ""
+msgstr "Na prethodnu verziju se mogu vratiti samo odobrene verzije, osim najnovije verzije."
 
 #: src/olympia/addons/utils.py:34
 msgid "This add-on summary or description cannot be used."
@@ -422,7 +422,7 @@ msgstr "Nazivi dodataka ne smiju sadržati zaštitne znakove Mozilla ili Firefox
 
 #: src/olympia/addons/validators.py:52
 msgid "Both `license` and `custom_license` cannot be provided together."
-msgstr ""
+msgstr "Vrijednosti `license` i `custom_license` se ne mogu navesti zajedno."
 
 #: src/olympia/addons/validators.py:75
 msgid "This field, or custom_license, is required for listed versions."
