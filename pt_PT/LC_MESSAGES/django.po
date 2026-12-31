@@ -2618,8 +2618,8 @@ msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
-"Use a funcionalidade <strong>Responder</strong> no Histórico de revisões. Na página do seu complemento na Central do programador, abra <strong>Gerir estado &amp; Versões</strong> e responda a partir"
-" do histórico de revisões da versão relevante."
+"Use a funcionalidade <strong>Responder</strong> no Histórico de revisões. Na página do seu complemento na Central do programador, abra <strong>Gerir estado e versões</strong> e responda a partir do "
+"histórico de revisões da versão relevante."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
@@ -2695,7 +2695,7 @@ msgstr "Crie uma nova conta Mozilla, confirme o respetivo endereço de e-mail e 
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr "Na Central do programador, abra a página de edição do seu complemento e aceda a <strong>Gerir autores &amp; Licença</strong>."
+msgstr "Na Central do programador, abra a página de edição do seu complemento e aceda a <strong>Gerir autores e licença</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
