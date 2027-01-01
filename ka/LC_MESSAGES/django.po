@@ -2587,10 +2587,12 @@ msgstr "ვერსიების უმეტესობა ავტომ�
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
 msgstr ""
+"მხოლოდ ის წარდგენილი მასალები, რომლებშიც გამოვლინდება ხარვეზები, გამოიყოფა ხელით შემოწმებისთვის. ახალი შემმუშავებლის პირველად წარდგენილი მასალა უფრო ხშირად ექვემდებარება ხოლმე ამგვარ შემოწმებას, "
+"ვიდრე შემდგომ დაგეგმილი განახლებები."
 
 #: src/olympia/devhub/templates/devhub/support.html:51
 msgid "Can I speed my review up?"
-msgstr ""
+msgstr "შემიძლია განხილვის დაჩქარება?"
 
 #: src/olympia/devhub/templates/devhub/support.html:53
 #, python-format
@@ -2598,10 +2600,12 @@ msgid ""
 "The one thing that genuinely helps is including your source code, with a build script the reviewer can run to reproduce your package exactly. This guide walks you through it: <a href=\"%(url)s\" "
 "%(external_link_attrs)s>Help our source code review process, add a build for AMO script</a>."
 msgstr ""
+"ერთადერთი, რაც ნამდვილად გვეხმარება, არის თქვენი საწყისი კოდის დართვა ანაწყობის სკრიპტთან ერთად, რომლის გაშვებითაც მიმომხილველი შეძლებს თქვენი კრებულის ზუსტად შედგენას. ამისთვის ეს სახელმძღვანელო "
+"გამოგადგებათ: <a href=\"%(url)s\" %(external_link_attrs)s>დაგვეხმარეთ საწყისი კოდის შემოწმებაში — დაამატეთ ანაწყობის სკრიპტი AMO-ს</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "ახალი ვერსიების ატვირთვა, ხელახლა წარდგენა ან განხილვის შესახებ განმეორებით მოკითხვა დამატებას რიგში წინ ვერ წასწევს."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
@@ -2612,14 +2616,16 @@ msgid ""
 "Use the <strong>Reply</strong> feature in the Review History. On your add-on's page in the Developer Hub, open <strong>Manage Status &amp; Versions</strong> and reply from the review history of the "
 "relevant version."
 msgstr ""
+"გამოიყენეთ <strong>პასუხის</strong> შესაძლებლობა მიმოხილვის ისტორიაში. თქვენი დამატების გვერდზე შემმუშავებელთა ერთობაში, გახსენით <strong>მდგომარეობის მართვა და ვერსიები</strong>, შემდეგ კი უპასუხეთ"
+" შესაბამისი ვერსიის მიმოხილვას ისტორიიდან."
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "შემმოწმებლები Discourse-სა და მხარდაჭერის სამსახურს თვალს არ ადევნებენ, ამიტომ იქ დატოვებული შეტყობინებები მათ ვერ მიაღწევს."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
-msgstr ""
+msgstr "ჩემი გამოქვეყნებული ვერსია არ მუშაობს, შესწორება კი განხილვის პროცესში შეფერხდა. რა შემიძლია გავაკეთო?"
 
 #: src/olympia/devhub/templates/devhub/support.html:71
 msgid ""
