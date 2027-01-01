@@ -2723,7 +2723,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
-msgstr ""
+msgstr "გათიშული, უარყოფილი დამატებები და საჩივრები"
 
 #: src/olympia/devhub/templates/devhub/support.html:126
 msgid "My add-on was disabled or rejected. How do I appeal?"
@@ -2735,7 +2735,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:129
 msgid "To send changes or notes for another review, use <strong>Manage Status &amp; Versions</strong> on your add-on's Developer Hub page."
-msgstr ""
+msgstr "ცვლილებების ან შენიშვნების სხვა შემმოწმებლისთვის გასაგზავნად თქვენი დამატების შემმუშავებლების ერთობის გვერდზე იხილეთ <strong>მდგომარეობის მართვა და ვერსიები</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
@@ -2750,18 +2750,21 @@ msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"შემდეგ შეამოწმეთ, ჩანს თუ არა შემმუშავებლების გვერდის ზედა ნაწილში შეტყობინება, რომ ჩვენი წერილები თქვენს მისამართზე ვერ აღწევს. თუ ასეთი შეტყობინება ჩანს, მიჰყევით მასში მოცემულ ბმულს და განაახლეთ "
+"ელფოსტის მისამართი. თუ შეტყობინება არ ჩანს, ჩვენი წერილები თქვენს მისამართზე წარმატებით გაიგზავნა. საკითხის დამატებით გამოსარკვევად შეგიძლიათ გამოიყენოთ ქვემოთ მოცემული საკონტაქტო ფორმა."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "ხელახლა წარდგენისას ვიღებ შეტყობინებას „აღმოჩენილია დამატების განმეორებული ID“"
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
 msgstr ""
+"ეს მოსალოდნელიცაა. სანამ თავდაპირველი დამატება გამორთულია, ახლის წარსადგენად იგივე ID ვეღარ გამოიყენება, ამიტომ ხელახლა წარდგენა შეზღუდვას გვერდს ვერ აუვლის. უფრო მართებულია საჩივრის გამოგზავნა."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
-msgstr ""
+msgstr "წაშლილი დამატების ID-ების ხელახლა გამოყენებაც შეუძლებელია. მანიფესტში გამოიყენეთ ახალი ID."
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
@@ -2785,11 +2788,11 @@ msgstr "ვერსია შეცდომით წავშალე. შ�
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
-msgstr ""
+msgstr "სამწუხაროდ, არა. AMO-ზე ვერსიის წაშლა შეუქცევადია, ამიტომ წაშლის პროცესში დადასტურებამდე ამის შესახებ ორჯერ გაფრთხილებთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:159
 msgid "The version number stays locked afterward, so you cannot re-upload it."
-msgstr ""
+msgstr "ამის შემდეგ ვერსიის ნომერი დაბლოკილი რჩება, ამიტომ ამ ნომრით ვერსიის ხელახლა ატვირთვას ვერ შეძლებთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
