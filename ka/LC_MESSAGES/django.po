@@ -2552,16 +2552,20 @@ msgid ""
 "All submissions go through automated checks that help keep our ecosystem secure. Some submissions are then added to the manual review queue for a real person to look at, for example when our checks "
 "find something that needs a closer look."
 msgstr ""
+"ყველა წარდგენილი მასალა ავტომატურ შემოწმებას გადის, რაც ჩვენი ეკოსისტემის უსაფრთხოების შენარჩუნებაში გვეხმარება. ზოგიერთ მასალას შემდეგ ხელით განსახილველ რიგში ვამატებთ, რათა ის ადამიანმა შეამოწმოს "
+"— მაგალითად, როცა ავტომატური შემოწმება აღმოაჩენს ისეთ რამეს, რაც უფრო დეტალურ განხილვას საჭიროებს."
 
 #: src/olympia/devhub/templates/devhub/support.html:37
 msgid "How long will a manual review take?"
-msgstr ""
+msgstr "რამდენ ხანს გაგრძელდება ხელით განხილვა?"
 
 #: src/olympia/devhub/templates/devhub/support.html:38
 msgid ""
 "We do not have a fixed turnaround time right now, and we are sorry about that. We are seeing a large influx of new submissions, many of them malicious, so a manual review can take anywhere from a "
 "few days to a few weeks."
 msgstr ""
+"ამჟამად განხილვის ზუსტ ვადას ვერ გეტყვით და ამის გამო ბოდიშს გიხდით. დიდი რაოდენობით ახალ მასალას გვიგზავნიან, რომელთაგან ბევრი მავნეა, ამიტომ ხელით განხილვას შეიძლება რამდენიმე დღიდან რამდენიმე "
+"კვირამდე დასჭირდეს."
 
 #: src/olympia/devhub/templates/devhub/support.html:40
 #, python-format
@@ -2569,14 +2573,16 @@ msgid ""
 "We cannot give a date for a specific add-on. We wrote about what is happening and what we are doing about it here: <a href=\"%(url)s\" %(external_link_attrs)s>Important update: Addressing the long "
 "manual review times</a>."
 msgstr ""
+"კონკრეტული დამატების განხილვის თარიღს ვერ გეტყვით. იმის შესახებ, თუ რა ხდება და როგორ ვაგვარებთ ამ საკითხს, აქ დავწერეთ: <a href=\"%(url)s\" %(external_link_attrs)s>მნიშვნელოვანი სიახლე: ხელით "
+"განხილვის ხანგრძლივი ვადების საკითხის მოგვარება</a>."
 
 #: src/olympia/devhub/templates/devhub/support.html:46
 msgid "Will every update I publish go through the manual review process?"
-msgstr ""
+msgstr "ჩემ მიერ გამოქვეყნებული ყველა განახლება ხელით განხილვას გაივლის?"
 
 #: src/olympia/devhub/templates/devhub/support.html:47
 msgid "Most versions are signed and published automatically, usually within minutes."
-msgstr ""
+msgstr "ვერსიების უმეტესობა ავტომატურად იღებს ციფრულ ხელმოწერას და ქვეყნდება, ჩვეულებრივ, რამდენიმე წუთში."
 
 #: src/olympia/devhub/templates/devhub/support.html:48
 msgid "Only submissions that our checks flag are set aside for a person. A first submission from a new developer is more likely to get that look than the routine updates that follow it."
