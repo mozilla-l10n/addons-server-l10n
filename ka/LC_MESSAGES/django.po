@@ -2759,13 +2759,15 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:145
 msgid "My add-on was hit by a flood of fake one-star reviews"
-msgstr ""
+msgstr "ჩემს დამატებას უამრავი ყალბი ერთვარსკვლავიანი შეფასება დაუწერეს"
 
 #: src/olympia/devhub/templates/devhub/support.html:147
 msgid ""
 "A sudden burst of near-identical negative reviews looks like a coordinated attack, not real feedback. Report each of them using the <strong>Flag</strong> option on the review, so they reach the "
 "right people."
 msgstr ""
+"თითქმის ერთნაირი უარყოფითი შეფასებების უეცარი მოზღვავება უფრო კოორდინირებულ თავდასხმას ჰგავს, ვიდრე რეალურ გამოხმაურებას. თითოეული შეფასების გასაჩივრებისთვის გამოიყენეთ მასთან არსებული "
+"<strong>მონიშვნა</strong>, რათა ინფორმაცია შესაბამის პირებს მიეწოდოთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
@@ -2793,16 +2795,18 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
-msgstr ""
+msgstr "ჩემი დამატება დავმალე და ახლა ვეღარ ვაჩენ"
 
 #: src/olympia/devhub/templates/devhub/support.html:167
 msgid ""
 "You can make an add-on visible only when it has an approved version in the listed channel. If your new version is still awaiting review, the option stays unavailable until that review completes."
 msgstr ""
+"დამატება ხილული მხოლოდ მაშინ შეგიძლიათ გახადოთ, როდესაც გამოქყვეყნებულ არხზე დამოწმებული ვერსიითაა წარმოდგენილი. თუ თქვენი ახალი ვერსია ჯერ კიდევ შემოწმების მოლოდინშია, ეს პარამეტრი განხილვის "
+"დასრულებამდე მიუწვდომელი დარჩება."
 
 #: src/olympia/devhub/templates/devhub/support.html:171
 msgid "My version has been approved, but it is not visible"
-msgstr ""
+msgstr "ჩემი ვერსია დამოწმებულია, მაგრამ არაა ხილული"
 
 #: src/olympia/devhub/templates/devhub/support.html:173
 msgid ""
@@ -2818,7 +2822,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:184
 msgid "The slug I want says it is taken, but its page is not found"
-msgstr ""
+msgstr "სასურველი მისამართის დაბოლოება დაკავებულია, მაგრამ შესაბამისი გვერდი ვერ მოიძებნა"
 
 #: src/olympia/devhub/templates/devhub/support.html:185
 msgid "A page that is not found does not mean the slug is free. Slugs stay reserved by whichever add-on holds them, including add-ons that are unlisted, incomplete, or disabled."
@@ -2826,7 +2830,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:186
 msgid "We generally do not take a slug away from another developer's add-on, even one that looks inactive."
-msgstr ""
+msgstr "როგორც წესი, სხვა შემმუშავებლის დამატებას არ ვართმევთ მის საცნობ დაბოლოებას მაშინაც კი, თუ უმოქმედო ჩანს."
 
 #: src/olympia/devhub/templates/devhub/support.html:189
 msgid "Users are not getting my new version yet"
