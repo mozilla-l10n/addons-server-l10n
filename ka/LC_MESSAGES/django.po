@@ -2533,19 +2533,19 @@ msgstr "მიიღეთ მხარდაჭერა გაფართო�
 
 #: src/olympia/devhub/templates/devhub/support.html:15
 msgid "Link to this question"
-msgstr ""
+msgstr "ამ შეკითხვის ბმული"
 
 #: src/olympia/devhub/templates/devhub/support.html:27
 msgid "Many questions have a quick answer. Please check the frequently asked questions below first. If yours is not covered, you can contact us using the form at the end of this page."
-msgstr ""
+msgstr "ბევრ კითხვას მოეპოვება სწრაფი პასუხი. გთხოვთ ჯერ გადახედოთ ხშირად დასმულ კითხვებს ქვემოთ. თუ თქვენს კითხვას არ მოიცავს, შეგიძლიათ დაგვიკავშირდეთ ამ გვერდის ბოლოს მოცემული ველით."
 
 #: src/olympia/devhub/templates/devhub/support.html:31
 msgid "Reviews and review times"
-msgstr ""
+msgstr "მიმოხილვები და მიმოხილვის დროები"
 
 #: src/olympia/devhub/templates/devhub/support.html:33
 msgid "Why is my add-on waiting for manual review?"
-msgstr ""
+msgstr "რატომ ელოდება ჩემი დამატება ხელით განხილვას?"
 
 #: src/olympia/devhub/templates/devhub/support.html:34
 msgid ""
