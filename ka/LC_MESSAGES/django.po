@@ -2659,11 +2659,13 @@ msgstr "API-გასაღების დასადასტურებე�
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
-msgstr ""
+msgstr "ერთხელ შეამოწმეთ სპამის საქაღალდე. თუ წერილს ვერ იპოვით, რამდენიმე საათს დაელოდეთ და შემდეგ ახალი მოითხოვეთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:88
 msgid "If you are using Apple's Hide My Email relay, our emails may not reach you. Change the email address on your Mozilla account to one that receives email directly, then request a new email."
 msgstr ""
+"თუ იყენებთ Apple-ის „დაფარული ელფოსტის“ მომსახურებას, ჩვენმა წერილებმა შეიძლება ვერ მოაღწიოს თქვენამდე. ჯერ შეცვალეთ Mozilla-ანგარიშის ელფოსტა ისეთით, რომელიც წერილებს პირდაპირ იღებს, შემდეგ კი "
+"ახალი წერილი მოითხოვეთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
@@ -2672,14 +2674,16 @@ msgstr "API-გასაღების მოთხოვნის გვერ
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
 msgstr ""
+"დაგვიანებული წერილის მოლოდინში განმეორებითი მცდელობები მოთხოვნების სიხშირის შეზღუდვას აამოქმედებს. გთხოვთ, შეწყვიტოთ ფორმის ხელახლა გაგზავნა, რადგან ყოველი მცდელობა ლოდინის დროს ახანგრძლივებს. "
+"დაელოდეთ რამდენიმე საათიდან ერთ დღემდე."
 
 #: src/olympia/devhub/templates/devhub/support.html:97
 msgid "Accounts"
-msgstr ""
+msgstr "ანგარიშები"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "როგორ გადავიტანო ჩემი დამატებები Mozilla-ს ახალ ანგარიშზე?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
@@ -2691,15 +2695,15 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "შემმუშავებლების გვერდზე გახსენით თქვენი დამატების რედაქტირების გვერდი და გადადით განყოფილებაში <strong>ავტორებისა და ლიცენზიის მართვა</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "ახალი ანგარიში ავტორად დაამატეთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "როგორც კი ახალი ანგარიში გამოჩნდება, ამოშალეთ ძველი ანგარიში."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
@@ -2714,6 +2718,8 @@ msgid ""
 "Some email domains are blocked from submitting. If you think yours was blocked by mistake, contact us using the <a href=\"#contact\">contact form below</a> with the address and your user ID, and we "
 "will look into it."
 msgstr ""
+"ელფოსტის ზოგიერთი დომენიდან დამატებების წარდგენა შეზღუდულია. თუ ფიქრობთ, რომ თქვენი დომენი შეცდომით დაიბლოკა, მოგვწერეთ <a href=\"#contact\">ქვემოთ მოცემული საკონტაქტო ფორმით</a> და მიუთითეთ "
+"ელფოსტის მისამართი და მომხმარებლის ID. ჩვენ საკითხს შევისწავლით."
 
 #: src/olympia/devhub/templates/devhub/support.html:124
 msgid "Disabled, rejected and appeals"
@@ -2771,11 +2777,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:155
 msgid "Listings, versions and slugs"
-msgstr ""
+msgstr "ჩამონათვალი, ვერსიები და დაბოლოებები"
 
 #: src/olympia/devhub/templates/devhub/support.html:157
 msgid "I deleted a version by mistake. Can you restore it?"
-msgstr ""
+msgstr "ვერსია შეცდომით წავშალე. შეგიძლიათ აღმიდგინოთ?"
 
 #: src/olympia/devhub/templates/devhub/support.html:158
 msgid "No, and we are sorry. Deleting a version on AMO is permanent, which is why the deletion flow warns about it twice before you confirm."
@@ -2787,11 +2793,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:162
 msgid "I uploaded to the private (unlisted) channel but wanted it public"
-msgstr ""
+msgstr "ავტვირთე პირად (გამოუქვეყნებელ) არხზე, მაგრამ მსურდა საჯაროდ დადება"
 
 #: src/olympia/devhub/templates/devhub/support.html:163
 msgid "An existing upload cannot be switched between channels. Upload a new version to the listed channel of the same add-on, and it will go public once it passes review."
-msgstr ""
+msgstr "უკვე ატვირთული ვერსიის ერთი არხიდან მეორეზე გადატანა შეუძლებელია. ატვირთეთ იმავე დამატების ახალი ვერსია საჯარო არხზე; განხილვის წარმატებით გავლის შემდეგ ის გამოქვეყნდება."
 
 #: src/olympia/devhub/templates/devhub/support.html:166
 msgid "I hid my add-on and now cannot make it visible again"
