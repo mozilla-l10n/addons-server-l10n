@@ -2632,18 +2632,22 @@ msgid ""
 "Use the <a href=\"#contact\">contact form below</a> to submit an expedited review request. Include the add-on ID, roughly how many users are affected, and what broke. We will make sure the impact is"
 " visible on our side and try to address the review as quickly as possible."
 msgstr ""
+"დაჩქარებული განხილვის მოსათხოვად გამოიყენეთ <a href=\"#contact\">ქვემოთ მოცემული საკონტაქტო ფორმა</a>. მიუთითეთ დამატების ID, დაახლოებით რამდენ მომხმარებელს შეეხო პრობლემა და რა აღარ მუშაობს. "
+"დავრწმუნდებით, რომ პრობლემის გავლენა ჩვენთვისაც ნათელია და შევეცდებით განხილვას რაც შეიძლება სწრაფად მივხედოთ."
 
 #: src/olympia/devhub/templates/devhub/support.html:77
 msgid "Is there a way to avoid the public review queue?"
-msgstr ""
+msgstr "შესაძლებელია საჯარო განხილვის რიგის თავიდან აცილება?"
 
 #: src/olympia/devhub/templates/devhub/support.html:78
 msgid "If your add-on is only for your own users, you can self-distribute it through the unlisted channel. Most unlisted submissions are signed straight away."
-msgstr ""
+msgstr "თუ დამატება მხოლოდ საკუთარი მომხმარებლებისთვისაა განკუთვნილი, შეგიძლიათ თვითგავრცელება გამოუქვეყნებელი არხით. გამოუქვეყნებლად წარდგენილების უმეტესობას ხელმოწერა დაერთვის დაუყოვნებლივ."
 
 #: src/olympia/devhub/templates/devhub/support.html:79
 msgid "Unlisted versions can still be picked up for manual review if our security scanners flag something, and signing waits in that case. Again, that is not a verdict on your add-on."
 msgstr ""
+"გამოუქვეყნებელი ვერსიებიც შეიძლება ხელით განხილვაზე გადავიდეს, თუ ჩვენი უსაფრთხოების შემოწმებები რამეს გამოავლენს, ასეთ შემთხვევაში ხელმოწერა გადაიდება. აქვე გავიმეორებთ, რომ ეს არაა თქვენი "
+"დამატების შესახებ საბოლოო გადაწყვეტილება."
 
 #: src/olympia/devhub/templates/devhub/support.html:84
 msgid "API keys, signing and uploads"
@@ -2651,7 +2655,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:86
 msgid "My API key confirmation email never arrived, or arrived without a link"
-msgstr ""
+msgstr "API-გასაღების დასადასტურებელი წერილი არ მომსვლია ან ბმულის გარეშე მოვიდა"
 
 #: src/olympia/devhub/templates/devhub/support.html:87
 msgid "Check your spam folder once. If you cannot find the email, wait a few hours and then request a new one."
@@ -2663,7 +2667,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:91
 msgid "The API key request page says: \"You have submitted this form too many times recently\""
-msgstr ""
+msgstr "API-გასაღების მოთხოვნის გვერდი გამცნობთ: „ეს შევსებული ველები ზედმეტად ბევრჯერ წარადგინეთ ახლახან“"
 
 #: src/olympia/devhub/templates/devhub/support.html:92
 msgid "Retrying while the email is slow trips a rate limit. Please stop resubmitting, since each attempt extends the wait. Wait from a few hours up to a day."
