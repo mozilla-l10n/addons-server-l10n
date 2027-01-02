@@ -2610,7 +2610,7 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:66
 msgid "Reviewers do not monitor Discourse or the support desk, so messages left there will not reach them."
-msgstr ""
+msgstr "Los revisores no monitorean Discourse o la mesa de ayuda, por lo que los mensajes que se dejen ahí no les llegarán."
 
 #: src/olympia/devhub/templates/devhub/support.html:69
 msgid "My live version is broken, and the fix is stuck in review. What can I do?"
