@@ -2667,35 +2667,35 @@ msgstr "Contos"
 
 #: src/olympia/devhub/templates/devhub/support.html:99
 msgid "How do I move my add-ons to a new Mozilla account?"
-msgstr ""
+msgstr "Como pote io mover mi additivos a un nove conto Mozilla?"
 
 #: src/olympia/devhub/templates/devhub/support.html:100
 msgid "You can do it yourself, as long as you can still sign in to the old account."
-msgstr ""
+msgstr "Tu pote facer lo tu mesme, dum tu pote ancora acceder al conto vetere."
 
 #: src/olympia/devhub/templates/devhub/support.html:102
 msgid "Create the new Mozilla account, verify its email address, and set a display name."
-msgstr ""
+msgstr "Crea le nove conto Mozilla, verifica su adresse de e-mail, e stabili un nomine a monstrar."
 
 #: src/olympia/devhub/templates/devhub/support.html:104
 msgid "In the Developer Hub, open your add-on's edit page and go to <strong>Manage Authors &amp; License</strong>."
-msgstr ""
+msgstr "In le Centro de disveloppamento, aperi tu pagina de redaction del additivos e va a <strong>Gerer autores e licentia</strong>."
 
 #: src/olympia/devhub/templates/devhub/support.html:108
 msgid "Add the new account as an author."
-msgstr ""
+msgstr "Adde le conto nove como autor."
 
 #: src/olympia/devhub/templates/devhub/support.html:109
 msgid "Once it shows up, remove the old account."
-msgstr ""
+msgstr "Un vice que illo apparera, remove le vetere conto."
 
 #: src/olympia/devhub/templates/devhub/support.html:110
 msgid "Repeat for each add-on."
-msgstr ""
+msgstr "Repete pro cata additivo."
 
 #: src/olympia/devhub/templates/devhub/support.html:114
 msgid "My email address is not allowed to submit add-ons"
-msgstr ""
+msgstr "A mi adresse de e-mail non es permittite inviar additivos"
 
 #: src/olympia/devhub/templates/devhub/support.html:116
 msgid ""
