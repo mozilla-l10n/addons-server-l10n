@@ -2599,11 +2599,11 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:57
 msgid "Uploading new versions, resubmitting, or following up repeatedly does not move an add-on up the queue."
-msgstr ""
+msgstr "Cargar nove versiones, reinviar, o sequer repetitemente non move un additivo al summitate del cauda."
 
 #: src/olympia/devhub/templates/devhub/support.html:60
 msgid "How do I message my reviewer?"
-msgstr ""
+msgstr "Como pote io contactar mi recensor?"
 
 #: src/olympia/devhub/templates/devhub/support.html:62
 msgid ""
