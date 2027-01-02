@@ -2721,25 +2721,27 @@ msgstr ""
 
 #: src/olympia/devhub/templates/devhub/support.html:135
 msgid "I received no email at all"
-msgstr ""
+msgstr "Io recipeva necun e-mail del toto"
 
 #: src/olympia/devhub/templates/devhub/support.html:136
 msgid "First, check that your email address receives other emails, and look in your spam folder."
-msgstr ""
+msgstr "Primo, verifica que tu adresse de e-mail recipe altere e-mails, e reguarda in tu plica de SPAM."
 
 #: src/olympia/devhub/templates/devhub/support.html:137
 msgid ""
 "Then check the Developer Hub for a banner at the top of the page saying that our emails cannot be delivered to your address. If you see it, follow its link to update your email address. If there is "
 "no banner, our emails were sent to your address successfully. You are welcome to use the contact form below to investigate the issue further."
 msgstr ""
+"Pois verifica le Centro de disveloppamento pro un bandiera al culmine del pagina dicente que nostre e-mails non pote esser livrate a tu adresse. Si tu vide illo, seque su ligamine a actualisa tu "
+"adresse de e-mail. Si il non ha bandiera, nostre e-mails era inviate a tu adresse con successo. Tu es benvenite in usar le formulario de contacto infra pro investigar le problema ulteriormente."
 
 #: src/olympia/devhub/templates/devhub/support.html:140
 msgid "Resubmitting gives me \"Duplicate add-on ID found\""
-msgstr ""
+msgstr "Reinviar da me \"ID del additivo duplicate trovate\""
 
 #: src/olympia/devhub/templates/devhub/support.html:141
 msgid "This is expected. While the original add-on is disabled, a new submission with the same ID is blocked, so resubmitting will not bypass it. The appeal is the right path."
-msgstr ""
+msgstr "Isto es expectate. Dum le additivo original es disactivate, un nove invio con le mesme ID es blocate, assi reinviar non lo derivara. Le appello es le route correcte."
 
 #: src/olympia/devhub/templates/devhub/support.html:142
 msgid "IDs that belonged to a deleted add-on cannot be reused either. Use a new ID in your manifest."
